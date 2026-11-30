@@ -40,8 +40,11 @@ if (!fs.existsSync(indexHtmlPath)) {
 
 const baseHtml = fs.readFileSync(indexHtmlPath, 'utf8');
 
-// 1. Keep dist/404.html as an exact byte-for-byte copy of dist/index.html
-fs.copyFileSync(indexHtmlPath, path.join(distDir, '404.html'));
+// 1. Preserve lightweight public/404.html (AdSense-free immediate redirect to /) in dist/404.html
+const public404Path = path.resolve(process.cwd(), 'public', '404.html');
+if (fs.existsSync(public404Path)) {
+  fs.copyFileSync(public404Path, path.join(distDir, '404.html'));
+}
 
 // 2. Ensure dist/_redirects contains /* /index.html 200 for static hosting environments
 const redirectsPath = path.join(distDir, '_redirects');

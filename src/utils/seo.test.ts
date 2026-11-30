@@ -1000,7 +1000,8 @@ test('static postbuild script, _redirects, and /guia-cambio-remessas canonical U
   assert.ok(postbuildScript.includes("'politica-monetaria-juros'"));
   assert.ok(postbuildScript.includes("'graficos'"));
   assert.ok(postbuildScript.includes("'noticias'"));
-  assert.ok(postbuildScript.includes("fs.copyFileSync(indexHtmlPath, path.join(distDir, '404.html'))"));
+  assert.ok(postbuildScript.includes("fs.copyFileSync(public404Path, path.join(distDir, '404.html'))"));
+  assert.ok(!postbuildScript.includes("fs.copyFileSync(indexHtmlPath, path.join(distDir, '404.html'))"));
   assert.ok(!postbuildScript.includes("'day-trade'"));
   assert.ok(!postbuildScript.includes("'fluxo-tape-reading'"));
 
@@ -1095,4 +1096,56 @@ test('dedicated /noticias/:slug article pages replace modal triggers with full-p
   assert.ok(detailViewSource.includes('Assuntos e Notícias Relacionadas'));
   assert.ok(detailViewSource.includes('tNews.editorialCriteria'));
   assert.ok(!forbiddenTerms.test(detailViewSource));
+});
+
+test('public/404.html redirects cleanly without AdSense scripts, unknown SPA routes fall back to "/", and ads.txt/robots.txt/index.html AdSense remain intact', async () => {
+  const fs = await import('node:fs');
+  const path = await import('node:path');
+  const { resolveInitialOrPopStateRoute } = await import('../context/MarketContext.tsx');
+
+  const html404 = fs.readFileSync(path.resolve(process.cwd(), 'public/404.html'), 'utf8');
+  assert.ok(html404.includes('<meta http-equiv="refresh" content="0;url=https://dinheuro.com/"'));
+  assert.ok(html404.includes('window.location.replace("https://dinheuro.com/")'));
+  assert.ok(!/adsbygoogle\.js|googlesyndication|google-adsense-account/i.test(html404));
+
+  const indexHtml = fs.readFileSync(path.resolve(process.cwd(), 'index.html'), 'utf8');
+  assert.ok(
+    indexHtml.includes(
+      'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7845011898892939'
+    )
+  );
+  assert.ok(indexHtml.includes('ca-pub-7845011898892939'));
+
+  const adsTxt = fs.readFileSync(path.resolve(process.cwd(), 'public/ads.txt'), 'utf8');
+  assert.equal(adsTxt.trim(), 'google.com, pub-7845011898892939, DIRECT, f08c47fec0942fa0');
+
+  const robotsTxt = fs.readFileSync(path.resolve(process.cwd(), 'public/robots.txt'), 'utf8');
+  assert.ok(robotsTxt.includes('Sitemap: https://dinheuro.com/sitemap.xml'));
+
+  // Wildcard / unknown routes resolve immediately to "/" (dashboard) with replacePath="/"
+  assert.deepEqual(resolveInitialOrPopStateRoute('/rota-antiga-que-nao-existe'), {
+    tab: 'dashboard',
+    articleSlug: null,
+    replacePath: '/',
+  });
+  assert.deepEqual(resolveInitialOrPopStateRoute('/noticias/slug-inexistente'), {
+    tab: 'dashboard',
+    articleSlug: null,
+    replacePath: '/',
+  });
+
+  // Known routes & articles stay untouched
+  assert.deepEqual(resolveInitialOrPopStateRoute('/mercados'), {
+    tab: 'mercados',
+    articleSlug: null,
+    replacePath: null,
+  });
+  assert.deepEqual(
+    resolveInitialOrPopStateRoute('/noticias/novo-governo-espanha-alerta-eixo-ue-mercosul-comercio-2026'),
+    {
+      tab: 'noticias',
+      articleSlug: 'novo-governo-espanha-alerta-eixo-ue-mercosul-comercio-2026',
+      replacePath: null,
+    }
+  );
 });

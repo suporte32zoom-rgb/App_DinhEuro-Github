@@ -10,7 +10,6 @@ import {
   Globe2,
   HelpCircle,
   Home,
-  Newspaper,
   ShieldCheck,
 } from 'lucide-react';
 import { useMarket } from '../context/MarketContext';
@@ -25,6 +24,7 @@ import {
 } from '../data/newsArticleDirectory';
 import { toInsightSchemaInput } from '../components/DailyInsightsSidebar';
 import { syncEditorialArticlesSchema } from '../utils/seo';
+import { DashboardView } from './DashboardView';
 
 interface NewsArticleDetailViewProps {
   slug: string;
@@ -129,38 +129,20 @@ export const NewsArticleDetailView: React.FC<NewsArticleDetailViewProps> = ({ sl
   }, [slug]);
 
   useEffect(() => {
-    if (!article) return;
+    if (!article) {
+      setActiveTab('dashboard');
+      return;
+    }
     const focused = toInsightSchemaInput(article, lang, '/noticias/');
     syncEditorialArticlesSchema(lang, [focused], focused);
-  }, [article, lang]);
+  }, [article, lang, setActiveTab]);
 
   const toggleFaq = (idx: number) => {
     setOpenFaqIndices((prev) => ({ ...prev, [idx]: !prev[idx] }));
   };
 
   if (!article) {
-    return (
-      <div className="max-w-4xl mx-auto pb-12 animate-in fade-in duration-200">
-        <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#0d1627] border border-[#E2E8F0] dark:border-slate-800 p-8 sm:p-10 text-center space-y-4 shadow-sm">
-          <Newspaper className="w-10 h-10 text-[#003399] dark:text-emerald-400 mx-auto" />
-          <h1 className="text-xl sm:text-2xl font-black text-[#0F172A] dark:text-white">
-            {ui.notFoundTitle}
-          </h1>
-          <p className="text-sm text-[#475569] dark:text-slate-300 max-w-lg mx-auto leading-relaxed">
-            {ui.notFoundDesc}
-          </p>
-          <button
-            type="button"
-            data-on-dark="true"
-            onClick={() => setActiveTab('noticias')}
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#003399] hover:bg-[#002266] dark:bg-emerald-600 dark:hover:bg-emerald-500 text-xs sm:text-sm font-bold text-white transition cursor-pointer"
-          >
-            <ArrowLeft className="w-4 h-4" />
-            <span>{ui.backToNewsLabel}</span>
-          </button>
-        </div>
-      </div>
-    );
+    return <DashboardView />;
   }
 
   const loc = article.translations[lang] || article.translations.pt;

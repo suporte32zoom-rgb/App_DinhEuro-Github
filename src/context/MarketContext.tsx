@@ -32,6 +32,52 @@ export function extractNewsArticleSlug(pathname: string): string | null {
   }
 }
 
+export interface ResolvedRouteState {
+  tab: NavigationTab;
+  articleSlug: string | null;
+  replacePath: string | null;
+}
+
+export function resolveInitialOrPopStateRoute(
+  pathname: string,
+  hashValue: string = ''
+): ResolvedRouteState {
+  const path = normalizeRoutePath(pathname);
+
+  const matchedArticleSlug = extractNewsArticleSlug(path);
+  if (matchedArticleSlug) {
+    return {
+      tab: 'noticias',
+      articleSlug: matchedArticleSlug,
+      replacePath: null,
+    };
+  }
+
+  if (ROUTE_TAB_MAP[path]) {
+    return {
+      tab: ROUTE_TAB_MAP[path],
+      articleSlug: null,
+      replacePath: LEGACY_ROUTE_REDIRECTS[path] ?? null,
+    };
+  }
+
+  const cleanHash = hashValue ? normalizeRoutePath('/' + hashValue.replace(/^#/, '')) : '';
+  if (cleanHash && ROUTE_TAB_MAP[cleanHash]) {
+    return {
+      tab: ROUTE_TAB_MAP[cleanHash],
+      articleSlug: null,
+      replacePath: LEGACY_ROUTE_REDIRECTS[cleanHash] ?? TAB_ROUTE_MAP[ROUTE_TAB_MAP[cleanHash]] ?? '/',
+    };
+  }
+
+  // Fallback para qualquer rota desconhecida ou inexistente (path="*"): redireciona para "/"
+  return {
+    tab: 'dashboard',
+    articleSlug: null,
+    replacePath: path !== '/' ? '/' : null,
+  };
+}
+
 export interface PortfolioPosition {
   id: string;
   symbol: string;
@@ -218,28 +264,16 @@ export const MarketProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     return { USD: 1.0 };
   });
   const [news, setNews] = useState<NewsItem[]>(INITIAL_NEWS);
-  // Active Tab & Article Slug State with URL routing support
-  const [activeArticleSlug, setActiveArticleSlug] = useState<string | null>(() => {
-    if (typeof window === 'undefined') return null;
-    return extractNewsArticleSlug(window.location.pathname);
-  });
+  // Active Tab & Article Slug State with URL routing support (unknown routes resolve to "/")
+  const initialRoute = useMemo(() => {
+    if (typeof window === 'undefined') {
+      return { tab: 'dashboard' as NavigationTab, articleSlug: null, replacePath: null };
+    }
+    return resolveInitialOrPopStateRoute(window.location.pathname, window.location.hash);
+  }, []);
 
-  const [activeTab, setActiveTabState] = useState<NavigationTab>(() => {
-    if (typeof window === 'undefined') return 'dashboard';
-    const path = normalizeRoutePath(window.location.pathname);
-    if (extractNewsArticleSlug(path) || path.startsWith('/noticias/')) {
-      return 'noticias';
-    }
-    if (ROUTE_TAB_MAP[path]) {
-      return ROUTE_TAB_MAP[path];
-    }
-    // Also check hash
-    const hash = normalizeRoutePath('/' + window.location.hash.replace('#', ''));
-    if (hash && ROUTE_TAB_MAP[hash]) {
-      return ROUTE_TAB_MAP[hash];
-    }
-    return 'dashboard';
-  });
+  const [activeArticleSlug, setActiveArticleSlug] = useState<string | null>(initialRoute.articleSlug);
+  const [activeTab, setActiveTabState] = useState<NavigationTab>(initialRoute.tab);
 
   const [selectedMarketCategory, setSelectedMarketCategory] = useState<MarketCategoryFilter>('all');
   const [selectedAcademyTarget, setSelectedAcademyTarget] = useState<{ courseId: string; moduleIndex?: number } | null>(null);
@@ -326,7 +360,7 @@ export const MarketProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     }
   }, [portfolio]);
 
-  // Dynamically synchronize <link rel="canonical"> in <head> and redirect legacy paths whenever route changes
+  // Dynamically synchronize <link rel="canonical"> in <head> and redirect legacy/unknown paths to "/" immediately
   useEffect(() => {
     const routePath =
       activeTab === 'noticias' && activeArticleSlug
@@ -334,11 +368,10 @@ export const MarketProvider: React.FC<{ children: React.ReactNode }> = ({ childr
         : TAB_ROUTE_MAP[activeTab] || '/';
     syncCanonicalLink(routePath);
     if (typeof window !== 'undefined') {
-      const currentPath = normalizeRoutePath(window.location.pathname);
-      const redirectTarget = LEGACY_ROUTE_REDIRECTS[currentPath];
-      if (redirectTarget && window.location.pathname !== redirectTarget) {
+      const resolved = resolveInitialOrPopStateRoute(window.location.pathname, window.location.hash);
+      if (resolved.replacePath && window.location.pathname !== resolved.replacePath) {
         try {
-          window.history.replaceState(null, '', redirectTarget);
+          window.history.replaceState(null, '', resolved.replacePath);
         } catch {
           // ignore in restricted environments
         }
@@ -349,44 +382,16 @@ export const MarketProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   // Listen to popstate for browser back/forward buttons
   useEffect(() => {
     const handlePopState = () => {
-      const path = normalizeRoutePath(window.location.pathname);
-      const redirectTarget = LEGACY_ROUTE_REDIRECTS[path];
-      if (redirectTarget) {
+      const resolved = resolveInitialOrPopStateRoute(window.location.pathname, window.location.hash);
+      if (resolved.replacePath && window.location.pathname !== resolved.replacePath) {
         try {
-          window.history.replaceState(null, '', redirectTarget);
+          window.history.replaceState(null, '', resolved.replacePath);
         } catch {
           // ignore
         }
       }
-      const matchedArticleSlug = extractNewsArticleSlug(path);
-      if (matchedArticleSlug) {
-        setActiveTabState('noticias');
-        setActiveArticleSlug(matchedArticleSlug);
-        return;
-      }
-      if (path.startsWith('/noticias/')) {
-        setActiveTabState('noticias');
-        setActiveArticleSlug(null);
-        return;
-      }
-      if (ROUTE_TAB_MAP[path]) {
-        setActiveTabState(ROUTE_TAB_MAP[path]);
-        setActiveArticleSlug(null);
-      } else {
-        const hash = normalizeRoutePath('/' + window.location.hash.replace('#', ''));
-        if (hash && ROUTE_TAB_MAP[hash]) {
-          const hashRedirect = LEGACY_ROUTE_REDIRECTS[hash];
-          if (hashRedirect) {
-            try {
-              window.history.replaceState(null, '', hashRedirect);
-            } catch {
-              // ignore
-            }
-          }
-          setActiveTabState(ROUTE_TAB_MAP[hash]);
-          setActiveArticleSlug(null);
-        }
-      }
+      setActiveTabState(resolved.tab);
+      setActiveArticleSlug(resolved.articleSlug);
     };
 
     window.addEventListener('popstate', handlePopState);
