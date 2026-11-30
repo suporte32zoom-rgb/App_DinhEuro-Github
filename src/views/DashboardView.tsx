@@ -7,7 +7,6 @@ import {
   Gauge,
   Flame,
   Globe,
-  ExternalLink,
   ChevronRight,
   ShieldCheck,
   RefreshCw,
@@ -18,7 +17,6 @@ import { getNumberLocale } from '../i18n/translations';
 import {
   getLocalizedAssetName,
   getLocalizedAssetSymbol,
-  localizeNewsItem,
 } from '../i18n/marketDataTranslations';
 import {
   formatCurrencyValue,
@@ -39,7 +37,7 @@ import { HomeSeoEditorialSection } from '../components/HomeSeoEditorialSection';
 import { DailyInsightsSidebar } from '../components/DailyInsightsSidebar';
 
 export const DashboardView: React.FC = () => {
-  const { assets, universalRates, news, setActiveTab, setSelectedAsset, openAssetDetail, refreshData, lastUpdated, isSyncing, apiSourceSummary, riskAppetite } =
+  const { assets, universalRates, setActiveTab, setSelectedAsset, openAssetDetail, refreshData, lastUpdated, isSyncing, apiSourceSummary, riskAppetite } =
     useMarket();
   const { t, lang } = useI18n();
   const numberLocale = getNumberLocale(lang);
@@ -675,79 +673,6 @@ export const DashboardView: React.FC = () => {
 
       {/* DinhEuro Academy — Cursos Gratuitos em Destaque */}
       <AcademyHighlightSection />
-
-      {/* Real-Time Financial News & External Analysis with mandatory "Ler matéria" */}
-      <section aria-label={t.dashboard.newsTitle} className="space-y-4 pt-2">
-        <div className="flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <h2 className="text-sm sm:text-base font-bold text-[#0F172A] dark:text-white">
-              {t.dashboard.newsTitle}
-            </h2>
-            <span className="text-[10px] px-2 py-0.5 rounded-full bg-[#E6EEFF] dark:bg-blue-500/10 text-[#003399] dark:text-blue-400 border border-[#6699CC]/40 dark:border-blue-500/20 font-bold">
-              {t.dashboard.verifiedFeed}
-            </span>
-          </div>
-
-          <button
-            type="button"
-            onClick={(e) => {
-              e.preventDefault();
-              e.stopPropagation();
-              setActiveTab('noticias');
-            }}
-            className="text-xs font-semibold text-[#003399] dark:text-emerald-400 hover:text-[#002266] dark:hover:text-emerald-300 transition cursor-pointer flex items-center gap-1"
-          >
-            <span>{t.dashboard.viewAllNews}</span>
-            <ArrowRight className="w-3.5 h-3.5" />
-          </button>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-          {news.slice(0, 3).map((rawItem) => {
-            const item = localizeNewsItem(rawItem, lang);
-            const safeUrl = item.url.startsWith('http://') || item.url.startsWith('https://') ? item.url : `https://${item.url}`;
-            return (
-              <div
-                key={item.id}
-                className="bg-[#FFFFFF] dark:bg-[#0d1627] rounded-xl border border-[#E2E8F0] dark:border-slate-800 hover:border-[#003399]/35 dark:hover:border-slate-700 p-4 transition shadow-md flex flex-col justify-between space-y-3 group"
-              >
-                <div className="space-y-2">
-                  <div className="flex items-center justify-between text-[11px]">
-                    <span className="font-semibold text-[#006B52] dark:text-emerald-400 bg-[#E3F7F2] dark:bg-emerald-500/10 px-2 py-0.5 rounded border border-[#009B77]/25 dark:border-emerald-500/20">
-                      {item.category}
-                    </span>
-                    <span className="text-[#475569] dark:text-slate-500">{item.datetime}</span>
-                  </div>
-
-                  <h3 className="text-xs sm:text-sm font-bold text-[#0F172A] dark:text-slate-100 group-hover:text-[#003399] dark:group-hover:text-white transition leading-snug line-clamp-2">
-                    {item.title}
-                  </h3>
-
-                  <p className="text-[11px] text-[#475569] dark:text-slate-400 line-clamp-3 leading-relaxed">
-                    {item.summary}
-                  </p>
-                </div>
-
-                {/* CRITICAL UX REQUIREMENT: External safe link with target="_blank" and rel="noopener noreferrer" */}
-                <div className="pt-2 border-t border-[#E2E8F0] dark:border-slate-800/80 flex items-center justify-between">
-                  <span className="text-[10px] font-semibold text-[#475569] dark:text-slate-400">{item.source}</span>
-                  <a
-                    href={safeUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`${t.dashboard.readArticle}: ${item.title}`}
-                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[#E6EEFF] dark:bg-slate-800 hover:bg-[#003399] dark:hover:bg-emerald-600/30 text-[#003399] dark:text-emerald-400 hover:text-white dark:hover:text-emerald-300 text-xs font-medium border border-[#6699CC]/40 dark:border-slate-700 hover:border-[#003399] dark:hover:border-emerald-500/40 transition"
-                    onClick={(e) => e.stopPropagation()}
-                  >
-                    <span>{t.dashboard.readArticle}</span>
-                    <ExternalLink className="w-3 h-3" />
-                  </a>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-      </section>
 
       {/* Long-Tail SEO Editorial Reference Summary above Footer */}
       <HomeSeoEditorialSection />
