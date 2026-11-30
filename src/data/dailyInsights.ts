@@ -60,6 +60,94 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'virada-politica-espanha-vitoria-pp-pedro-sanchez-2026',
+    isoDate: '2026-11-30',
+    imageUrl: '/assets/aistudio/image_a964d948.png',
+    translations: {
+      pt: {
+        tag: 'Europa & Política Econômica',
+        title:
+          'Virada Política na Espanha: Vitória do PP Encerra Ciclo de Pedro Sánchez e Abre Negociações para Coalizão em Madri',
+        summary:
+          'Partido Popular (PP), de Alberto Núñez Feijóo, garante a maior bancada nas eleições de 29/11 e encerra ciclo iniciado em 2018; Pedro Sánchez renuncia ao comando do PSOE e ao mandato, enquanto o mercado monitora coalizão com o Vox, agenda fiscal e impactos na Zona do Euro e no acordo UE–Mercosul.',
+        dateAuthor: '30/11/2026 • Redação DinhEuro',
+        source:
+          'Registros eleitorais oficiais da Espanha e comunicados institucionais (Congresso dos Deputados, PP e PSOE)',
+        readingTime: '4 min',
+        keywords: [
+          'eleicoes espanha pp alberto nunez feijoo',
+          'pedro sanchez renuncia psoe 2026',
+          'coalizao pp vox congresso espanhol',
+          'zona do euro politica fiscal madri',
+          'acordo uniao europeia mercosul espanha',
+        ],
+        imageAlt:
+          'Alberto Núñez Feijóo, líder do Partido Popular (PP), discursando em Madri após a vitória eleitoral na Espanha diante das bandeiras da Espanha e da União Europeia',
+        fullContent: [
+          'O cenário político e institucional da quarta maior economia da Zona do Euro passou por uma inflexão decisiva neste fim de semana. Com o encerramento da apuração das eleições gerais realizadas no domingo (29), o Partido Popular (PP), legenda de centro-direita liderada por Alberto Núñez Feijóo, garantiu a maior bancada do Congresso dos Deputados, impondo uma derrota ao premiê socialista Pedro Sánchez — no poder desde 2018 — e redesenhando a correlação de forças em Madri.',
+          '## O xadrez parlamentar e a matemática da governabilidade',
+          'No sistema parlamentarista espanhol, alcançar maioria absoluta exige ao menos 176 das 350 cadeiras. O PP conquistou a maior bancada, o PSOE ficou em segundo lugar após oito anos no Executivo e o Vox consolidou-se como terceira força. Sem atingir sozinho os 176 assentos, Feijóo precisará negociar apoio parlamentar, colocando o Vox no centro das articulações — combinação que supera a maioria absoluta e pode marcar o retorno da ultradireita à esfera de governo nacional pela primeira vez desde 1975.',
+          '## Moderação institucional, renúncia no PSOE e foco econômico',
+          'Na sede do PP, Feijóo conteve gritos da militância contra Sánchez e garantiu uma gestão sem revanchismo político. Ainda no domingo, Sánchez reconheceu a derrota sem ressalvas e, nesta segunda-feira (30), renunciou à secretaria-geral do PSOE e ao mandato parlamentar. Os mercados acompanham de perto a futura pauta fiscal e tributária em Madri, a coesão com Bruxelas sobre metas fiscais e imigração, além de reflexos sobre o comércio exterior e o eixo União Europeia–Mercosul.',
+        ],
+      },
+      en: {
+        tag: 'Europe & Economic Policy',
+        title:
+          'Political Shift in Spain: PP Victory Ends Pedro Sánchez Era and Opens Coalition Talks in Madrid',
+        summary:
+          'Alberto Núñez Feijóo’s center-right People’s Party (PP) secures the largest bloc in Nov 29 elections, ending an era begun in 2018; Sánchez steps down from PSOE leadership and Parliament as markets weigh a PP–Vox coalition, fiscal reforms, Eurozone cohesion, and EU–Mercosur trade ties.',
+        dateAuthor: 'Nov 30, 2026 • DinhEuro Editorial',
+        source:
+          'Official Spanish election records and institutional statements (Congress of Deputies, PP, and PSOE)',
+        readingTime: '4 min read',
+        keywords: [
+          'spain general election pp feijoo 2026',
+          'pedro sanchez resignation psoe',
+          'madrid coalition pp vox 176 seats',
+          'eurozone fiscal policy spain',
+          'eu mercosur trade relations',
+        ],
+        imageAlt:
+          'People’s Party (PP) leader Alberto Núñez Feijóo speaking in Madrid before the Spanish and European Union flags after the election victory',
+        fullContent: [
+          'The political and institutional landscape of the Eurozone’s fourth-largest economy underwent a decisive turning point this weekend. Following Sunday’s (Nov 29) general election count, Alberto Núñez Feijóo’s center-right People’s Party (PP) secured the largest bloc in the Congress of Deputies, unseating Socialist Prime Minister Pedro Sánchez—in office since 2018—and reshaping power dynamics in Madrid.',
+          '## Parliamentary arithmetic and coalition talks',
+          'Under Spain’s parliamentary system, an absolute majority requires at least 176 of the 350 seats. With the PP finishing first, PSOE slipping to second after eight years in power, and Vox cementing third place, Feijóo must negotiate parliamentary backing. Together, PP and Vox exceed the 176-seat threshold, potentially bringing a far-right partner into Spain’s national governing sphere for the first time since 1975.',
+          '## Institutional restraint, Sánchez’s resignation, and market watchpoints',
+          'During victory celebrations, Feijóo immediately tempered partisan chants from supporters and pledged steady governance free of political retaliation. Sánchez conceded on Sunday night and announced Monday (Nov 30) his resignation from both PSOE leadership and his parliamentary seat. Financial markets now focus on Spain’s upcoming tax and public-debt agenda, fiscal alignment with Brussels, and trade posture regarding the European Union–Mercosur axis.',
+        ],
+      },
+      es: {
+        tag: 'Europa y Política Económica',
+        title:
+          'Giro Político en España: La Victoria del PP Cierra el Ciclo de Pedro Sánchez y Abre Negociaciones de Coalición en Madrid',
+        summary:
+          'El Partido Popular (PP), liderado por Alberto Núñez Feijóo, logra la mayor bancada el 29/11 y cierra el ciclo iniciado en 2018; Sánchez renuncia al liderazgo del PSOE y a su escaño mientras los mercados vigilan una coalición con Vox, la agenda fiscal y su impacto en la Eurozona y UE–Mercosur.',
+        dateAuthor: '30/11/2026 • Redacción DinhEuro',
+        source:
+          'Registros electorales oficiales de España y comunicados institucionales (Congreso de los Diputados, PP y PSOE)',
+        readingTime: '4 min',
+        keywords: [
+          'elecciones espana pp alberto nunez feijoo',
+          'pedro sanchez dimision psoe 2026',
+          'coalicion pp vox mayoria absoluta',
+          'zona euro politica fiscal madrid',
+          'acuerdo union europea mercosur espana',
+        ],
+        imageAlt:
+          'Alberto Núñez Feijóo, líder del Partido Popular (PP), durante su intervención en Madrid ante las banderas de España y la Unión Europea tras la victoria electoral',
+        fullContent: [
+          'El escenario político e institucional de la cuarta mayor economía de la Zona Euro experimentó un punto de inflexión decisivo este fin de semana. Con el escrutinio de las elecciones generales del domingo (29), el Partido Popular (PP), formación de centroderecha encabezada por Alberto Núñez Feijóo, obtuvo la mayor bancada del Congreso de los Diputados, derrotando al presidente socialista Pedro Sánchez —en el poder desde 2018— y reconfigurando el tablero en Madrid.',
+          '## El tablero parlamentario y la aritmética de investidura',
+          'En el sistema parlamentario español, la mayoría absoluta exige al menos 176 de los 350 escaños. Con el PP en primer lugar, el PSOE en segundo tras ocho años de gobierno y Vox consolidado como tercera fuerza, Feijóo deberá negociar respaldos para su investidura. Sumados, PP y Vox superan con holgura los 176 asientos, abriendo la puerta al regreso de una fuerza ultraconservadora al gobierno nacional por primera vez desde 1975.',
+          '## Moderación institucional, renuncia en el PSOE y foco del mercado',
+          'Ante consignas de parte de la militancia contra Sánchez, Feijóo intervino de inmediato para exigir moderación y prometer una gestión firme sin revanchismo. Sánchez reconoció la derrota el domingo por la noche y este lunes (30) renunció a la secretaría general del PSOE y a su acta parlamentaria. Los inversores siguen de cerca la revisión tributaria y fiscal en Madrid, la sintonía con Bruselas sobre reglas presupuestarias y las implicaciones comerciales para la relación Unión Europea–Mercosur.',
+        ],
+      },
+    },
+  },
+  {
     id: 'luiz-trabuco-novo-ministro-fazenda-lula-4-2026',
     isoDate: '2026-11-26',
     imageUrl: '/assets/aistudio/image_e784f533.png',

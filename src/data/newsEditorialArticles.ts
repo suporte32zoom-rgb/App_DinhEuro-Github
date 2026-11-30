@@ -13,6 +13,134 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'virada-politica-espanha-vitoria-pp-pedro-sanchez-2026',
+    isoDate: '2026-11-30',
+    imageUrl: '/assets/aistudio/image_a964d948.png',
+    categories: ['Política & Fiscal', 'Macro & Câmbio', 'Mercados & B3'],
+    translations: {
+      pt: {
+        tag: 'Política Internacional & Zona do Euro',
+        title:
+          'Virada Política na Espanha: Vitória do PP Encerra Ciclo de Pedro Sánchez e Abre Negociações para Coalizão em Madri',
+        summary:
+          'Partido Popular (PP), de Alberto Núñez Feijóo, conquista a maior bancada no Congresso dos Deputados em 29/11 e encerra gestão iniciada em 2018; Pedro Sánchez renuncia ao PSOE e ao mandato parlamentar enquanto mercados avaliam coalizão com o Vox, pauta fiscal e reflexos sobre a Zona do Euro e o acordo UE–Mercosul.',
+        dateAuthor: '30/11/2026 • Redação DinhEuro',
+        source:
+          'Fontes de referência: Registros eleitorais oficiais da Espanha e comunicados institucionais (Congresso dos Deputados, PP e PSOE)',
+        readingTime: '6 min',
+        keywords: [
+          'virada politica espanha vitoria pp 2026',
+          'alberto nunez feijoo pedro sanchez renuncia',
+          'coalizao pp vox 176 cadeiras congresso',
+          'zona do euro politica fiscal bruxelas',
+          'uniao europeia mercosul comercio exterior',
+        ],
+        imageAlt:
+          'Alberto Núñez Feijóo, líder do Partido Popular (PP), discursando em Madri após a vitória eleitoral na Espanha diante das bandeiras da Espanha e da União Europeia',
+        fullContent: [
+          'Por Redação DinhEuro — O cenário político e institucional da quarta maior economia da Zona do Euro passou por uma inflexão decisiva neste fim de semana. Com o encerramento da apuração das eleições gerais realizadas no domingo (29), o Partido Popular (PP), legenda de centro-direita liderada por Alberto Núñez Feijóo, garantiu a maior bancada do Congresso dos Deputados, impondo uma derrota ao premiê socialista Pedro Sánchez — no poder desde 2018 — e redesenhando a correlação de forças em Madri.',
+          '## O Xadrez Parlamentar e a Matemática da Governabilidade',
+          'No sistema parlamentarista espanhol, vencer nas urnas em número de votos não garante automaticamente a formação do Executivo; o novo chefe de governo precisa comprovar sustentação no Congresso dos Deputados, onde a maioria absoluta exige ao menos 176 das 350 cadeiras.',
+          'A composição saída das urnas deixou o Parlamento dividido da seguinte forma:',
+          '• Partido Popular (PP — Centro-Direita): Conquistou a liderança da disputa, garantindo a maior bancada da Casa para iniciar as tratativas de investidura.',
+          '• Partido Socialista Operário Espanhol (PSOE — Centro-Esquerda): Ficou na segunda colocação, registrando retração parlamentar após oito anos à frente do Executivo.',
+          '• Vox (Direita / Ultraconservador): Consolidou-se como a terceira força política do país, tornando-se peça-chave na aritmética parlamentar.',
+          'Sem atingir sozinho os 176 assentos necessários, Feijóo precisará negociar apoio parlamentar — cenário que coloca o Vox no centro das articulações. Juntas, as duas legendas superam confortavelmente a linha de maioria absoluta, o que pode marcar o retorno de uma força ultraconservadora à esfera do governo nacional espanhol pela primeira vez desde o fim do regime de Francisco Franco, em 1975.',
+          '## Sinais de Moderação Institucional no Discurso de Vitória',
+          'Durante a celebração na sede do Partido Popular, em Madri, parte da militância entoou gritos pedindo a prisão de Pedro Sánchez. Diante da plateia, Alberto Núñez Feijóo interveio imediatamente para conter o tom de confrontação e sinalizar previsibilidade institucional — um recado acompanhado de perto por agentes financeiros e parceiros europeus.',
+          'O líder conservador afirmou que o novo ciclo não será pautado por revanchismo político, destacando que o foco de sua gestão será administrar com firmeza, sem medo e sem perda de tempo, governando para todos os espanhóis independentemente de suas escolhas nas urnas.',
+          '## Reconhecimento Democrático e Renúncia no PSOE',
+          'Ainda na noite de domingo, Pedro Sánchez telefonou para Feijóo para parabenizá-lo pela vitória e reconhecer o resultado das urnas. Em pronunciamento na sede do PSOE, o premiê lamentou o revés para o campo progressista, mas enfatizou o compromisso com as instituições democráticas ao afirmar que aceitava o veredito eleitoral sem suspeitas, ressalvas ou teorias conspiratórias.',
+          'Nesta segunda-feira (30), o desfecho ganhou um novo capítulo com a decisão de Sánchez de renunciar ao comando da secretaria-geral do PSOE e ao seu mandato parlamentar. Ao comunicar sua saída, o dirigente destacou que o partido centenário já superou crises históricas e que retorna agora à condição de militante de base para abrir espaço à renovação interna da legenda.',
+          '## Por que o mercado acompanha Madri de perto?',
+          '• Política Fiscal e Reformas: Uma eventual administração liderada pelo PP tende a priorizar revisão tributária, controle da dívida pública e medidas de estímulo ao setor privado e habitacional, alterando a agenda econômica vigente desde 2018. Mesas de renda fixa europeias monitoram como eventuais cortes seletivos de impostos serão compensados por contenção de gastos correntes para preservar a trajetória dos títulos soberanos espanhóis.',
+          '• Estabilidade na Zona do Euro: A velocidade e os termos do acordo entre PP e Vox definirão o grau de coesão do próximo governo junto a Bruxelas, especialmente em temas como metas fiscais europeias, regras orçamentárias comunitárias, imigração e comércio exterior — pautas sensíveis também para as relações entre a União Europeia e o Mercosul, nas quais a Espanha historicamente atua como ponte estratégica.',
+          '• Termômetro Político Europeu: O resultado na Espanha inaugura um calendário eleitoral intenso na Europa, servindo de indicador antecipado para o comportamento do eleitorado antes das próximas votações relevantes no bloco. Para investidores que acompanham o par EUR/BRL e ações europeias, a formação célere de uma coalizão estável tende a reduzir prêmios de risco político e oferecer maior clareza regulatória já no início de 2027.',
+        ],
+      },
+      en: {
+        tag: 'International Politics & Eurozone',
+        title:
+          'Political Shift in Spain: PP Victory Ends Pedro Sánchez Era and Opens Coalition Talks in Madrid',
+        summary:
+          'Alberto Núñez Feijóo’s center-right People’s Party (PP) secures the largest parliamentary bloc on Nov 29, ending Pedro Sánchez’s tenure since 2018; Sánchez resigns from PSOE leadership and his seat as markets monitor PP–Vox coalition talks, fiscal discipline, and Eurozone–Mercosur trade impacts.',
+        dateAuthor: 'Nov 30, 2026 • DinhEuro Editorial',
+        source:
+          'Reference sources: Official Spanish electoral records and institutional statements (Congress of Deputies, PP, and PSOE)',
+        readingTime: '6 min read',
+        keywords: [
+          'spain election victory pp feijoo 2026',
+          'pedro sanchez resigns psoe seat',
+          'pp vox coalition 176 seats madrid',
+          'eurozone fiscal discipline brussels',
+          'eu mercosur relations spain',
+        ],
+        imageAlt:
+          'People’s Party (PP) leader Alberto Núñez Feijóo speaking in Madrid before the Spanish and European Union flags after the election victory',
+        fullContent: [
+          'By DinhEuro Editorial — The political and institutional landscape of the Eurozone’s fourth-largest economy underwent a decisive turning point this weekend. Following completion of the general election count from Sunday (November 29), the center-right People’s Party (PP), led by Alberto Núñez Feijóo, secured the largest bloc in the Congress of Deputies, defeating Socialist Prime Minister Pedro Sánchez—in office since 2018—and reshaping the balance of power in Madrid.',
+          '## Parliamentary Chessboard and Governing Math',
+          'Under Spain’s parliamentary system, winning a plurality of votes does not automatically establish an administration; the incoming head of government must demonstrate backing inside the Congress of Deputies, where an absolute majority requires at least 176 of the 350 seats.',
+          'The distribution emerging from the ballot box left Parliament divided as follows:',
+          '• People’s Party (PP — Center-Right): Captured the lead in the race, securing the chamber’s largest caucus to initiate investiture negotiations.',
+          '• Spanish Socialist Workers’ Party (PSOE — Center-Left): Placed second, suffering a parliamentary setback after eight consecutive years leading the national executive.',
+          '• Vox (Right / Ultraconservative): Cemented its position as the country’s third political force, becoming a decisive player in parliamentary arithmetic.',
+          'Without reaching the 176-seat threshold on its own, Feijóo will need to negotiate legislative support—a dynamic placing Vox at the center of coalition talks. Combined, the two parties comfortably clear the absolute majority line, potentially returning an ultraconservative force to Spain’s national governing sphere for the first time since the end of Francisco Franco’s regime in 1975.',
+          '## Signals of Institutional Restraint in Victory Remarks',
+          'During victory celebrations at PP headquarters in Madrid, segments of the crowd chanted calls demanding Pedro Sánchez’s imprisonment. Addressing supporters directly, Alberto Núñez Feijóo intervened immediately to curb confrontational rhetoric and project institutional predictability—a signal closely watched by financial desks and European partners.',
+          'The conservative leader declared that the new political cycle will not be driven by partisan retaliation, stressing that his administration’s mandate will be to govern firmly, without fear and without wasting time, serving all Spaniards regardless of how they voted.',
+          '## Democratic Concession and Resignation Within PSOE',
+          'On Sunday night, Pedro Sánchez telephoned Feijóo to congratulate him on his victory and formally concede the election. Speaking at PSOE headquarters, the outgoing prime minister lamented the setback for Spain’s progressive camp while underscoring respect for democratic institutions by accepting the electorate’s verdict without suspicion, caveats, or conspiracy theories.',
+          'On Monday (November 30), the transition took another decisive step as Sánchez announced his resignation both as PSOE Secretary-General and from his seat in Parliament. Communicating his departure, the outgoing leader noted that the century-old party has weathered historic crises before and stated that he is returning to rank-and-file membership to allow internal renewal.',
+          '## Why Markets Are Watching Madrid Closely',
+          '• Fiscal Policy and Structural Reforms: A PP-led administration is expected to prioritize tax reviews, public debt containment, and private-sector and housing incentives, pivoting away from the economic agenda maintained since 2018. European sovereign bond desks are evaluating how targeted tax relief would be paired with expenditure discipline to keep Spanish yields anchored.',
+          '• Eurozone Stability and Brussels Alignment: The pace and terms of a PP–Vox agreement will determine how smoothly Spain’s next government coordinates with Brussels on European fiscal targets, budgetary frameworks, immigration, and external trade—areas carrying direct sensitivity for European Union–Mercosur relations, where Spain traditionally plays a strategic transatlantic bridging role.',
+          '• European Political Bellwether: Spain’s outcome opens an intense European electoral calendar, acting as an early barometer of voter sentiment ahead of major votes across the bloc. For global investors tracking EUR/BRL and European equity benchmarks, swift coalition formation would help compress political risk premia entering 2027.',
+        ],
+      },
+      es: {
+        tag: 'Política Internacional y Eurozona',
+        title:
+          'Giro Político en España: La Victoria del PP Cierra el Ciclo de Pedro Sánchez y Abre Negociaciones de Coalición en Madrid',
+        summary:
+          'El Partido Popular (PP) de Alberto Núñez Feijóo obtiene la mayor bancada del Congreso el 29/11 y pone fin al ciclo iniciado en 2018; Pedro Sánchez renuncia al liderazgo del PSOE y a su escaño mientras los mercados evalúan la coalición con Vox, la agenda fiscal y su impacto en la Eurozona y el eje UE–Mercosur.',
+        dateAuthor: '30/11/2026 • Redacción DinhEuro',
+        source:
+          'Fuentes de referencia: Registros electorales oficiales de España y comunicados institucionales (Congreso de los Diputados, PP y PSOE)',
+        readingTime: '6 min',
+        keywords: [
+          'giro politico espana victoria pp 2026',
+          'alberto nunez feijoo pedro sanchez renuncia',
+          'coalicion pp vox 176 escanos congreso',
+          'zona euro politica fiscal bruselas',
+          'relacion union europea mercosur espana',
+        ],
+        imageAlt:
+          'Alberto Núñez Feijóo, líder del Partido Popular (PP), durante su discurso en Madrid tras la victoria electoral frente a las banderas de España y de la Unión Europea',
+        fullContent: [
+          'Por Redacción DinhEuro — El escenario político e institucional de la cuarta mayor economía de la Zona Euro experimentó una inflexión decisiva este fin de semana. Con el cierre del escrutinio de las elecciones generales celebradas el domingo (29), el Partido Popular (PP), formación de centroderecha liderada por Alberto Núñez Feijóo, aseguró la mayor bancada del Congreso de los Diputados, propinando una derrota al presidente socialista Pedro Sánchez —en el poder desde 2018— y reconfigurando el equilibrio de fuerzas en Madrid.',
+          '## El Tablero Parlamentario y la Matemática de la Gobernabilidad',
+          'En el sistema parlamentario español, imponerse en las urnas en número de votos no garantiza de forma automática la formación del Ejecutivo; el próximo jefe de gobierno debe acreditar respaldo efectivo en el Congreso de los Diputados, donde la mayoría absoluta exige al menos 176 de los 350 escaños.',
+          'La composición surgida de las urnas dejó el Parlamento distribuido de la siguiente manera:',
+          '• Partido Popular (PP — Centroderecha): Se alzó con el liderazgo de los comicios, asegurando la mayor bancada de la Cámara para encabezar las conversaciones de investidura.',
+          '• Partido Socialista Obrero Español (PSOE — Centroizquierda): Quedó en segunda posición, acusando un retroceso parlamentario tras ocho años consecutivos al frente del Gobierno.',
+          '• Vox (Derecha / Ultraconservador): Se consolidó como tercera fuerza política nacional, convirtiéndose en pieza determinante dentro de la aritmética parlamentaria.',
+          'Sin alcanzar en solitario los 176 asientos requeridos, Feijóo deberá negociar apoyos parlamentarios, un escenario que sitúa a Vox en el centro de las articulaciones. Juntas, ambas formaciones superan holgadamente el umbral de la mayoría absoluta, lo que podría marcar el regreso de una fuerza ultraconservadora a la esfera del gobierno nacional español por primera vez desde el fin del régimen de Francisco Franco en 1975.',
+          '## Señales de Moderación Institucional en el Discurso de Victoria',
+          'Durante la celebración en la sede nacional del Partido Popular en Madrid, sectores de la militancia corearon consignas pidiendo el encarcelamiento de Pedro Sánchez. Ante la multitud, Alberto Núñez Feijóo intervino de inmediato para contener el tono de confrontación y proyectar previsibilidad institucional, un mensaje observado con atención por operadores financieros y socios europeos.',
+          'El dirigente conservador afirmó que la nueva etapa no estará guiada por el revanchismo político, subrayando que su mandato buscará gobernar con firmeza, sin miedo y sin pérdida de tiempo, trabajando para todos los españoles con independencia de su voto en las urnas.',
+          '## Reconocimiento Democrático y Renuncia en el PSOE',
+          'Ya en la noche del domingo, Pedro Sánchez llamó por teléfono a Feijóo para felicitarlo por la victoria y reconocer formalmente el resultado electoral. En comparecencia desde la sede del PSOE, el mandatario saliente lamentó el revés para el bloque progresista, pero reafirmó su compromiso democrático al aceptar el veredicto ciudadano sin sospechas, reservas ni teorías conspirativas.',
+          'Este lunes (30), el desenlace sumó un capítulo clave con la decisión de Sánchez de renunciar a la secretaría general del PSOE y a su acta de diputado. Al comunicar su salida, destacó que el centenario partido ya superó crisis históricas en el pasado y señaló que regresa a la condición de militante de base para facilitar la renovación interna.',
+          '## ¿Por qué el mercado sigue de cerca a Madrid?',
+          '• Política Fiscal y Reformas: Una administración encabezada por el PP tiende a priorizar revisiones tributarias, contención de la deuda pública e incentivos al sector privado y residencial, modificando la orientación vigente desde 2018. Las mesas de renta fija europea evalúan cómo se equilibrarán eventuales rebajas fiscales con disciplina de gasto para preservar la estabilidad de la deuda soberana española.',
+          '• Estabilidad en la Zona Euro: La rapidez y los términos de un entendimiento entre PP y Vox determinarán el grado de sintonía del próximo Ejecutivo con Bruselas en materias como metas fiscales comunitarias, inmigración y comercio exterior, asuntos igualmente sensibles para los lazos entre la Unión Europea y el Mercosur.',
+          '• Termómetro Político Europeo: El desenlace en España inaugura un exigente calendario electoral en Europa y actúa como indicador adelantado del pulso ciudadano antes de próximas citas clave en el bloque. Para quienes siguen la cotización EUR/BRL y la renta variable europea, una investidura ordenada contribuiría a moderar primas de riesgo hacia 2027.',
+        ],
+      },
+    },
+  },
+  {
     id: 'luiz-trabuco-novo-ministro-fazenda-lula-4-2026',
     isoDate: '2026-11-26',
     imageUrl: '/assets/aistudio/image_e784f533.png',
