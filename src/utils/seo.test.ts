@@ -158,7 +158,9 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   );
   assert.ok(source.includes('export const MAX_DAILY_INSIGHTS = 12;'));
   const idMatches = source.match(/^\s+id:\s*'[^']+',/gm) || [];
-  assert.equal(idMatches.length, 17);
+  assert.equal(idMatches.length, 18);
+  assert.ok(source.includes("id: 'novo-governo-espanha-alerta-eixo-ue-mercosul-comercio-2026'"));
+  assert.ok(source.includes("imageUrl: '/assets/aistudio/image_758d98e6.png'"));
   assert.ok(source.includes("id: 'virada-politica-espanha-vitoria-pp-pedro-sanchez-2026'"));
   assert.ok(source.includes("imageUrl: '/assets/aistudio/image_a964d948.png'"));
   assert.ok(source.includes("id: 'luiz-trabuco-novo-ministro-fazenda-lula-4-2026'"));
@@ -215,8 +217,9 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   assert.ok(newsViewSource.includes('tNews.editorialCriteria.title'));
 
   const { NEWS_EDITORIAL_ARTICLES } = await import('../data/newsEditorialArticles.ts');
-  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 14);
+  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 15);
   const expectedNewsIds = [
+    'novo-governo-espanha-alerta-eixo-ue-mercosul-comercio-2026',
     'virada-politica-espanha-vitoria-pp-pedro-sanchez-2026',
     'luiz-trabuco-novo-ministro-fazenda-lula-4-2026',
     'politica-fiscal-monetaria-brasil-equilibrio-credito-2026',
@@ -1020,7 +1023,11 @@ test('dedicated /noticias/:slug article pages replace modal triggers with full-p
   const { extractNewsArticleSlug } = await import('../context/MarketContext.tsx');
   const { syncArticleHeadMetadata } = await import('./seo.ts');
 
-  assert.equal(PUBLISHED_ARTICLES.length, 21);
+  assert.equal(PUBLISHED_ARTICLES.length, 22);
+  assert.equal(
+    extractNewsArticleSlug('/noticias/novo-governo-espanha-alerta-eixo-ue-mercosul-comercio-2026/'),
+    'novo-governo-espanha-alerta-eixo-ue-mercosul-comercio-2026'
+  );
   assert.equal(
     extractNewsArticleSlug('/noticias/virada-politica-espanha-vitoria-pp-pedro-sanchez-2026/'),
     'virada-politica-espanha-vitoria-pp-pedro-sanchez-2026'

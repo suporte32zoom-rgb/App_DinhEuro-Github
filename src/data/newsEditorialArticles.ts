@@ -13,6 +13,125 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'novo-governo-espanha-alerta-eixo-ue-mercosul-comercio-2026',
+    isoDate: '2026-11-30',
+    imageUrl: '/assets/aistudio/image_758d98e6.png',
+    categories: ['Política & Fiscal', 'Macro & Câmbio', 'Mercados & B3'],
+    translations: {
+      pt: {
+        tag: 'Comércio Exterior & Eixo UE–Mercosul',
+        title:
+          'Novo Governo na Espanha Acende Alerta no Eixo União Europeia – Mercosul: O Que Muda para o Comércio?',
+        summary:
+          'Vitória da direita na Espanha altera o equilíbrio diplomático na Europa. Entenda como o novo governo de Alberto Núñez Feijóo e o peso do Vox impactam o acordo União Europeia – Mercosul.',
+        dateAuthor: '30/11/2026 • Redação DinhEuro',
+        source:
+          'Fontes de referência: Registros diplomáticos bilaterais, textos institucionais do Acordo UE–Mercosul e estatísticas oficiais de comércio exterior e investimento direto',
+        readingTime: '6 min',
+        keywords: [
+          'novo governo espanha eixo ue mercosul',
+          'alberto nunez feijoo acordo mercosul 2026',
+          'vox protecionismo agricola europa',
+          'aplicacao provisoria ratificacao ue mercosul',
+          'clausulas espelho comercio exterior eur brl',
+        ],
+        imageAlt:
+          'Representantes da União Europeia, Brasil e Espanha reunidos diante de mapa estratégico de comércio exterior sobre os impactos da transição em Madri no Acordo UE–Mercosul',
+        fullContent: [
+          'Por Redação DinhEuro — A vitória do Partido Popular (PP) nas eleições gerais espanholas e a iminente negociação para formar maioria com o partido de direita nacionalista Vox alteram o equilíbrio diplomático de um dos principais aliados históricos da América do Sul dentro da União Europeia. Para o Acordo Comercial União Europeia – Mercosul, a mudança em Madri não significa um bloqueio automático imediato, mas transforma a Espanha de entusiasta incondicional em uma apoiadora condicional.',
+          '## De Principal Defensor a "Apoiador Condicional"',
+          'Durante os oito anos de governo do socialista Pedro Sánchez, a Espanha atuou como a principal ponte política e econômica entre Bruxelas e os países sul-americanos, defendendo ativamente a conclusão e a entrada em vigor do tratado birregional. Com a chegada de Alberto Núñez Feijóo ao comando das negociações de investidura, o tom muda:',
+          '• A postura do Partido Popular (PP): Legenda tradicional de centro-direita, o PP não é contrário por princípio ao livre comércio nem à integração europeia. No entanto, Feijóo enfrenta forte pressão interna do setor rural espanhol e tende a usar o acordo como moeda de barganha para exigir de Bruxelas salvaguardas ambientais, sanitárias e compensações financeiras mais rígidas para os produtores locais.',
+          '• O fator Vox na coalizão: Como o PP precisará do apoio parlamentar do Vox para alcançar a maioria absoluta no Congresso dos Deputados, o peso da agenda protecionista aumenta. O Vox opõe-se frontalmente ao tratado com o Mercosul, argumentando que a entrada de produtos agropecuários sul-americanos gera concorrência assimétrica para os agricultores espanhóis.',
+          '## O Acordo Corre Risco de Ser Derrubado?',
+          'Na avaliação de analistas de comércio internacional, o cenário ficou mais desfavorável no campo político, mas protegido no curto prazo pelos mecanismos institucionais já em andamento:',
+          '• Aplicação provisória em curso: A vertente estritamente comercial do tratado entre União Europeia e Mercosul já opera em regime de aplicação provisória desde maio de 2026. Uma troca de comando em Madri não interrompe automaticamente os fluxos tarifários que já estão em vigor, preservando os cronogramas iniciais de desgravação aduaneira.',
+          '• O gargalo da ratificação definitiva: O ponto de maior sensibilidade está nas próximas etapas: a votação definitiva no Conselho da União Europeia e a ratificação do acordo completo de parceria pelos parlamentos nacionais dos Estados-membros. Como a Espanha representa quase 11% da população do bloco europeu, qualquer hesitação de Madri pode reequilibrar a aritmética de votos caso países tradicionalmente resistentes — como França, Polônia e Áustria — busquem formar uma minoria de bloqueio.',
+          '• Interesses empresariais e investimentos bilaterais: Apesar do discurso protecionista no campo, a Espanha permanece como um dos maiores investidores estrangeiros diretos no Brasil e na América Latina, com forte presença em energia, telecomunicações, infraestrutura e setor bancário. Em mensagem oficial nesta segunda-feira (30), o governo brasileiro cumprimentou Feijóo pela vitória e destacou a solidez da parceria estratégica e as oportunidades abertas pelo pacto comercial para ampliar os fluxos bilaterais.',
+          '## O Que Observar nos Próximos Meses (Radar DinhEuro)',
+          'Para exportadores, importadores e investidores que acompanham a paridade EUR/BRL e o comércio exterior, três sinais definirão o ritmo real da relação comercial nos próximos trimestres:',
+          '• O desenho do ministério da Agricultura em Madri: Se o Vox assumir pastas ligadas ao agronegócio ou ao comércio em troca de apoio parlamentar, o endurecimento nas exigências técnicas e fitossanitárias será imediato, elevando custos de conformidade para embarques sul-americanos.',
+          '• Cláusulas espelho e salvaguardas: Feijóo deve alinhar-se a outras capitais europeias na cobrança de reciprocidade ambiental ("cláusulas espelho") como condição para destravar a ratificação parlamentar sem desgaste interno diante de confederações rurais.',
+          '• Aproximação com o calendário eleitoral europeu: O avanço de forças nacionalistas em Madri serve de termômetro antes das eleições na França em 2027, fator que mantém a diplomacia sul-americana e as mesas de câmbio em estado de atenção redobrada sobre o futuro do comércio transatlântico.',
+        ],
+      },
+      en: {
+        tag: 'Foreign Trade & EU–Mercosur Axis',
+        title:
+          'New Government in Spain Raises Alert Along the EU–Mercosur Axis: What Changes for Trade?',
+        summary:
+          'Right-wing election victory in Spain shifts Europe’s diplomatic balance. Understand how Alberto Núñez Feijóo’s incoming government and Vox’s leverage impact the European Union–Mercosur agreement.',
+        dateAuthor: 'Nov 30, 2026 • DinhEuro Editorial',
+        source:
+          'Reference sources: Bilateral diplomatic records, EU–Mercosur institutional texts, and official foreign trade and direct investment statistics',
+        readingTime: '6 min read',
+        keywords: [
+          'new spanish government eu mercosur axis',
+          'alberto nunez feijoo mercosur trade 2026',
+          'vox agricultural protectionism europe',
+          'eu mercosur provisional application ratification',
+          'mirror clauses eur brl foreign trade',
+        ],
+        imageAlt:
+          'European Union, Brazilian, and Spanish representatives meeting in front of a transatlantic trade map assessing Madrid’s shift for the EU–Mercosur agreement',
+        fullContent: [
+          'By DinhEuro Editorial — The victory of the People’s Party (PP) in Spain’s general elections and imminent negotiations to secure a parliamentary majority with nationalist right-wing party Vox alter the diplomatic balance of one of South America’s most consequential historical allies inside the European Union. For the European Union–Mercosur Trade Agreement, Madrid’s leadership shift does not trigger an automatic freeze, but transforms Spain from an unconditional champion into a conditional backer.',
+          '## From Staunch Champion to “Conditional Supporter”',
+          'Throughout Socialist Prime Minister Pedro Sánchez’s eight years in office, Spain served as the foremost political and economic bridge between Brussels and South America, actively advocating conclusion and implementation of the bi-regional pact. With Alberto Núñez Feijóo assuming leadership of coalition talks, the tone in Madrid is shifting:',
+          '• The People’s Party (PP) Stance: As a traditional center-right party, the PP does not oppose free trade or European integration on principle. However, Feijóo faces intense domestic pressure from Spanish farming groups and is expected to leverage the treaty to demand stricter environmental and sanitary safeguards alongside financial compensation from Brussels for local producers.',
+          '• The Vox Factor in Coalition Math: Because the PP needs Vox’s parliamentary backing to achieve an absolute majority in the Congress of Deputies, protectionist priorities carry greater leverage. Vox firmly opposes the Mercosur accord, arguing that South American agricultural inflows create asymmetric competition for Spanish farmers.',
+          '## Could the Agreement Be Derailed?',
+          'In the assessment of international trade analysts, political headwinds have intensified, yet near-term trade flows remain cushioned by institutional mechanisms already underway:',
+          '• Provisional Application Already Underway: The strictly commercial pillar of the EU–Mercosur treaty has been operating under provisional application since May 2026. A change of administration in Madrid does not automatically halt tariff schedules already in force across customs authorities.',
+          '• The Final Ratification Bottleneck: The sharpest vulnerability lies ahead—specifically in final Council of the European Union votes and full partnership ratification across member states’ national parliaments. Because Spain represents nearly 11% of the EU population, hesitation from Madrid could shift voting arithmetic if traditionally skeptical capitals—such as France, Poland, and Austria—seek to assemble a blocking minority.',
+          '• Corporate Stakes and Bilateral Investment: Despite agricultural protectionist rhetoric, Spain remains one of the largest sources of foreign direct investment in Brazil and Latin America, anchoring major operations across energy, telecommunications, infrastructure, and banking. In an official message on Monday (November 30), Brazil’s government congratulated Feijóo on his election win, underscoring the strength of bilateral ties and opportunities opened by the pact.',
+          '## What to Watch Over Coming Months (DinhEuro Radar)',
+          'For exporters, importers, and investors tracking the EUR/BRL exchange rate and transatlantic commerce, three signals will shape the practical pace of trade relations:',
+          '• Composition of Madrid’s Agriculture Portfolio: Should Vox secure ministries tied to agribusiness or trade in exchange for parliamentary support, stricter technical and phytosanitary checks could be enforced promptly, increasing compliance costs for South American shipments.',
+          '• Mirror Clauses and Safeguards: Feijóo is likely to align with peer European capitals in demanding environmental reciprocity (“mirror clauses”) as a precondition for clearing parliamentary ratification without domestic backlash.',
+          '• Proximity to Europe’s 2027 Electoral Calendar: Gains by nationalist forces in Madrid act as an early bellwether ahead of France’s 2027 elections, keeping South American diplomacy and FX desks closely focused on European trade policy.',
+        ],
+      },
+      es: {
+        tag: 'Comercio Exterior y Eje UE–Mercosur',
+        title:
+          'El Nuevo Gobierno en España Enciende Alerta en el Eje Unión Europea – Mercosur: ¿Qué Cambia para el Comercio?',
+        summary:
+          'La victoria de la derecha en España altera el equilibrio diplomático en Europa. Descubre cómo el nuevo gobierno de Alberto Núñez Feijóo y el peso de Vox impactan en el acuerdo Unión Europea – Mercosur.',
+        dateAuthor: '30/11/2026 • Redacción DinhEuro',
+        source:
+          'Fuentes de referencia: Registros diplomáticos bilaterales, textos institucionales del Acuerdo UE–Mercosur y estadísticas oficiales de comercio exterior e inversión directa',
+        readingTime: '6 min',
+        keywords: [
+          'nuevo gobierno espana eje ue mercosur',
+          'alberto nunez feijoo acuerdo mercosur 2026',
+          'vox proteccionismo agricola europa',
+          'aplicacion provisional ratificacion ue mercosur',
+          'clausulas espejo comercio exterior eur brl',
+        ],
+        imageAlt:
+          'Representantes de la Unión Europea, Brasil y España reunidos ante un mapa estratégico comercial sobre los efectos del relevo en Madrid para el Acuerdo UE–Mercosur',
+        fullContent: [
+          'Por Redacción DinhEuro — La victoria del Partido Popular (PP) en las elecciones generales españolas y la inminente negociación para conformar mayoría junto al partido nacionalista Vox alteran el equilibrio diplomático de uno de los principales aliados históricos de América del Sur dentro de la Unión Europea. Para el Acuerdo Comercial Unión Europea – Mercosur, el relevo en Madrid no implica un bloqueo automático inmediato, pero transforma a España de entusiasta incondicional en un socio de respaldo condicional.',
+          '## De Principal Defensor a «Socio Condicional»',
+          'Durante los ocho años de mandato del socialista Pedro Sánchez, España ejerció como el principal puente político y económico entre Bruselas y los países sudamericanos, impulsando activamente la conclusión y entrada en vigor del tratado birregional. Con la llegada de Alberto Núñez Feijóo al liderazgo de las conversaciones de investidura, el tono en Madrid cambia:',
+          '• La postura del Partido Popular (PP): Formación tradicional de centroderecha, el PP no se opone por principio al libre comercio ni a la integración europea. Sin embargo, Feijóo enfrenta una intensa presión interna del sector agrario español y tiende a emplear el acuerdo como baza negociadora para exigir a Bruselas salvaguardas ambientales, sanitarias y compensaciones financieras más estrictas para los productores locales.',
+          '• El factor Vox en la coalición: Dado que el PP necesitará el respaldo parlamentario de Vox para alcanzar la mayoría absoluta en el Congreso de los Diputados, el peso de la agenda proteccionista cobra fuerza. Vox rechaza frontalmente el tratado con el Mercosur al sostener que la entrada de bienes agropecuarios sudamericanos genera competencia asimétrica para los agricultores españoles.',
+          '## ¿Corre Riesgo de Caer el Acuerdo?',
+          'Según analistas de comercio internacional, el panorama político se ha vuelto más exigente, aunque en el corto plazo los intercambios cuentan con resguardo institucional:',
+          '• Aplicación provisional en marcha: La vertiente estrictamente comercial del tratado entre la Unión Europea y el Mercosur ya opera bajo aplicación provisional desde mayo de 2026. Un cambio de gobierno en Madrid no interrumpe automáticamente los cronogramas arancelarios vigentes.',
+          '• El cuello de botella de la ratificación definitiva: El punto más delicado radica en las próximas etapas: la votación definitiva en el Consejo de la Unión Europea y la ratificación integral por los parlamentos nacionales de los Estados miembros. Como España representa cerca del 11% de la población del bloque, cualquier vacilación de Madrid puede alterar la aritmética si socios tradicionalmente reticentes —como Francia, Polonia y Austria— intentan articular una minoría de bloqueo.',
+          '• Intereses empresariales e inversión bilateral: Pese al discurso proteccionista en el campo, España continúa siendo uno de los mayores inversores extranjeros directos en Brasil y América Latina, con fuerte presencia en energía, telecomunicaciones, infraestructura y banca. En mensaje oficial este lunes (30), el gobierno brasileño felicitó a Feijóo y destacó la solidez estratégica y las oportunidades del pacto comercial.',
+          '## Qué Vigilar en los Próximos Meses (Radar DinhEuro)',
+          'Para exportadores, importadores e inversores que siguen la paridad EUR/BRL y el comercio exterior, tres señales marcarán el pulso real del intercambio bilateral:',
+          '• El diseño de la cartera de Agricultura en Madrid: Si Vox asume áreas vinculadas al agronegocio o comercio dentro del acuerdo parlamentario, el endurecimiento de requisitos técnicos y fitosanitarios sería inmediato, elevando costos de cumplimiento.',
+          '• Cláusulas espejo y salvaguardas: Feijóo previsiblemente se alineará con otras capitales europeas en la exigencia de reciprocidad ambiental («cláusulas espejo») como condición para destrabar la ratificación parlamentaria sin desgaste rural.',
+          '• Cercanía al calendario electoral europeo: El avance nacionalista en Madrid sirve de termómetro antes de las elecciones en Francia en 2027, manteniendo en alerta a la diplomacia sudamericana y a las mesas cambiarias.',
+        ],
+      },
+    },
+  },
+  {
     id: 'virada-politica-espanha-vitoria-pp-pedro-sanchez-2026',
     isoDate: '2026-11-30',
     imageUrl: '/assets/aistudio/image_a964d948.png',

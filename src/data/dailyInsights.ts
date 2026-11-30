@@ -60,6 +60,94 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'novo-governo-espanha-alerta-eixo-ue-mercosul-comercio-2026',
+    isoDate: '2026-11-30',
+    imageUrl: '/assets/aistudio/image_758d98e6.png',
+    translations: {
+      pt: {
+        tag: 'Comércio Exterior & UE–Mercosul',
+        title:
+          'Novo Governo na Espanha Acende Alerta no Eixo União Europeia – Mercosul: O Que Muda para o Comércio?',
+        summary:
+          'Vitória da direita na Espanha altera o equilíbrio diplomático na Europa. Entenda como o novo governo de Alberto Núñez Feijóo e o peso do Vox impactam o acordo União Europeia – Mercosul.',
+        dateAuthor: '30/11/2026 • Redação DinhEuro',
+        source:
+          'Registros diplomáticos bilaterais, textos institucionais do Acordo UE–Mercosul e estatísticas de investimento estrangeiro direto',
+        readingTime: '4 min',
+        keywords: [
+          'novo governo espanha ue mercosul 2026',
+          'alberto nunez feijoo acordo mercosul',
+          'peso do vox comercio exterior europa',
+          'ratificacao conselho uniao europeia espanha',
+          'clausulas espelho salvaguardas mercosul',
+        ],
+        imageAlt:
+          'Representantes da União Europeia, Brasil e Espanha reunidos diante de mapa estratégico de comércio exterior sobre os impactos da transição em Madri no Acordo UE–Mercosul',
+        fullContent: [
+          'A vitória do Partido Popular (PP) nas eleições gerais espanholas e a iminente negociação para formar maioria com o partido de direita nacionalista Vox alteram o equilíbrio diplomático de um dos principais aliados históricos da América do Sul dentro da União Europeia. Para o Acordo Comercial União Europeia – Mercosul, a mudança em Madri não significa um bloqueio automático imediato, mas transforma a Espanha de entusiasta incondicional em uma apoiadora condicional.',
+          '## De principal defensor a "apoiador condicional"',
+          'Durante os oito anos de governo de Pedro Sánchez, a Espanha atuou como ponte central entre Bruxelas e a América do Sul. Sob Alberto Núñez Feijóo, o PP não rejeita o livre comércio por princípio, mas sofre pressão do campo espanhol para exigir salvaguardas e compensações, enquanto o Vox adota postura protecionista frontal contra produtos agropecuários sul-americanos.',
+          '## Aplicação provisória, ratificação definitiva e sinais no radar',
+          'Embora a parte estritamente comercial do tratado opere em aplicação provisória desde maio de 2026, a ratificação definitiva no Conselho da UE e nos parlamentos nacionais ganha sensibilidade com os quase 11% de peso populacional da Espanha. Ainda assim, fortes interesses espanhóis em energia, bancos, infraestrutura e telecomunicações no Brasil sustentam o diálogo bilateral — reforçado por cumprimentos oficiais de Brasília a Feijóo nesta segunda (30).',
+        ],
+      },
+      en: {
+        tag: 'Foreign Trade & EU–Mercosur',
+        title:
+          'New Government in Spain Raises Alert Along the EU–Mercosur Axis: What Changes for Trade?',
+        summary:
+          'Right-wing election victory in Spain shifts Europe’s diplomatic balance. Understand how Alberto Núñez Feijóo’s incoming government and Vox’s leverage impact the European Union–Mercosur agreement.',
+        dateAuthor: 'Nov 30, 2026 • DinhEuro Editorial',
+        source:
+          'Bilateral diplomatic records, EU–Mercosur treaty texts, and foreign direct investment statistics',
+        readingTime: '4 min read',
+        keywords: [
+          'spain new government eu mercosur trade 2026',
+          'alberto nunez feijoo mercosur agreement',
+          'vox agriculture safeguards europe',
+          'eu council ratification spain blocking minority',
+          'mirror clauses mercosur brazil spain',
+        ],
+        imageAlt:
+          'European Union, Brazilian, and Spanish representatives meeting in front of a transatlantic trade map assessing Madrid’s shift for the EU–Mercosur agreement',
+        fullContent: [
+          'The People’s Party (PP) election victory in Spain and imminent coalition talks with nationalist right-wing party Vox alter the diplomatic posture of South America’s key historical ally inside the European Union. For the EU–Mercosur trade agreement, Madrid’s transition does not trigger an automatic immediate freeze, but turns Spain from an unconditional champion into a conditional supporter.',
+          '## From staunch advocate to conditional backer',
+          'Across Pedro Sánchez’s eight-year tenure, Spain acted as Brussels’ main diplomatic bridge to South America. Under Alberto Núñez Feijóo, the PP does not oppose free trade in principle, yet faces domestic agricultural pressure for tighter environmental safeguards and compensation, while Vox firmly opposes Mercosur farm imports.',
+          '## Provisional application, ratification hurdles, and market watchpoints',
+          'While the trade pillar has operated under provisional application since May 2026, full ratification at the EU Council and national parliaments becomes more sensitive given Spain’s nearly 11% share of EU population. Still, major Spanish investments in Brazilian energy, banking, telecom, and infrastructure underpin bilateral momentum—echoed by Brasília’s official congratulations to Feijóo on Monday (Nov 30).',
+        ],
+      },
+      es: {
+        tag: 'Comercio Exterior y UE–Mercosur',
+        title:
+          'El Nuevo Gobierno en España Enciende Alerta en el Eje Unión Europea – Mercosur: ¿Qué Cambia para el Comercio?',
+        summary:
+          'La victoria de la derecha en España altera el equilibrio diplomático en Europa. Descubre cómo el nuevo gobierno de Alberto Núñez Feijóo y el peso de Vox impactan en el acuerdo Unión Europea – Mercosur.',
+        dateAuthor: '30/11/2026 • Redacción DinhEuro',
+        source:
+          'Registros diplomáticos bilaterales, textos institucionales del Acuerdo UE–Mercosur y estadísticas de inversión extranjera directa',
+        readingTime: '4 min',
+        keywords: [
+          'nuevo gobierno espana ue mercosur 2026',
+          'alberto nunez feijoo acuerdo mercosur',
+          'vox salvaguardas agricolas europa',
+          'ratificacion consejo union europea espana',
+          'clausulas espejo mercosul brasil espana',
+        ],
+        imageAlt:
+          'Representantes de la Unión Europea, Brasil y España reunidos ante un mapa estratégico comercial sobre los efectos del relevo en Madrid para el Acuerdo UE–Mercosur',
+        fullContent: [
+          'La victoria del Partido Popular (PP) en las elecciones generales españolas y la inminente negociación para formar mayoría con el partido nacionalista Vox alteran el equilibrio diplomático de uno de los principales aliados históricos de Sudamérica en la Unión Europea. Para el Acuerdo Comercial UE–Mercosur, el relevo en Madrid no supone un bloqueo automático inmediato, pero transforma a España de entusiasta incondicional en socio condicional.',
+          '## De principal defensor a socio condicional',
+          'Durante los ocho años de mandato de Pedro Sánchez, España ejerció de puente clave entre Bruselas y Sudamérica. Con Alberto Núñez Feijóo, el PP no rechaza el libre comercio por principio, pero afronta presiones rurales para exigir salvaguardas y compensaciones, mientras Vox mantiene un rechazo frontal al tratado agropecuario.',
+          '## Aplicación provisional, ratificación definitiva y señales clave',
+          'Aunque la vertiente comercial ya opera en aplicación provisional desde mayo de 2026, la votación definitiva en el Consejo de la UE y parlamentos nacionales gana sensibilidad con el casi 11% del peso poblacional español. Pese a ello, fuertes inversiones españolas en energía, banca, infraestructura y telecomunicaciones en Brasil sostienen el vínculo bilateral, ratificado por los saludos oficiales de Brasilia a Feijóo este lunes (30).',
+        ],
+      },
+    },
+  },
+  {
     id: 'virada-politica-espanha-vitoria-pp-pedro-sanchez-2026',
     isoDate: '2026-11-30',
     imageUrl: '/assets/aistudio/image_a964d948.png',
