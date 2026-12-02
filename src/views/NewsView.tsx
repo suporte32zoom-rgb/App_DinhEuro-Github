@@ -23,8 +23,6 @@ import {
   getInstitutionalDossiersSchemaInputs,
   syncEditorialArticlesSchema,
 } from '../utils/seo';
-import fiscalVolatilityChartImg from '../assets/images/fiscal_volatility_chart_1795620665511.jpg';
-
 const FEATURED_FISCAL_EDITORIAL_NOTE: Record<
   SupportedLanguage,
   {
@@ -38,47 +36,41 @@ const FEATURED_FISCAL_EDITORIAL_NOTE: Record<
 > = {
   pt: {
     badge: 'Nota Editorial • Política & Fiscal',
-    dateLabel: '25/11/2026 • Redação DinhEuro',
-    title:
-      'Pacote Fiscal, Dólar e Dívida Pública: Por que o Câmbio Oscilou Após a Votação na Câmara',
+    dateLabel: '02/12/2026 • Redação DinhEuro',
+    title: 'O PIB do 3º Trimestre e o Fim da "Lua de Mel" Econômica',
     chartAlt:
-      'Gráfico de Volatilidade Fiscal e Câmbio USD/BRL em 24/11/2026 mostrando recuo para R$ 5,80 pela manhã após votação de 353 a 128 e fechamento a R$ 5,91',
-    chartCaption:
-      'Gráfico de Volatilidade Fiscal • USD/BRL intradiário (24/11/2026) e indicadores fiscais de referência',
+      'Variação do PIB Brasileiro frente ao trimestre anterior (%) segundo o IBGE, destacando 2T21 (-0,7%), 1T26 (1,0%), 2T26 (0,3%) e 3T26 (-0,4%)',
+    chartCaption: 'Variação do PIB Brasileiro frente ao trimestre anterior (%) • Fonte: IBGE',
     paragraphs: [
-      'O mercado financeiro brasileiro viveu uma sessão de forte volatilidade nesta terça-feira (24) após a aprovação, na Câmara dos Deputados, do texto do pacote de ajuste fiscal por 353 votos a 128. Na abertura dos negócios, o alívio político impulsionou o Ibovespa e levou o dólar comercial a recuar para perto de R$ 5,80 — após ter superado a marca de R$ 6,00 na véspera. Ao longo da tarde, porém, os agentes financeiros reavaliaram o alcance estrutural das medidas: a moeda norte-americana encerrou o pregão em leve queda de 0,3%, cotada a R$ 5,91, enquanto o principal índice da B3 devolveu os ganhos e fechou no campo negativo.',
-      'Do ponto de vista quantitativo, o plano aprovado projeta uma economia estimada entre R$ 38 bilhões e R$ 56 bilhões para 2027, buscando viabilizar um superávit primário de R$ 18,7 bilhões após um déficit previsto de R$ 52 bilhões neste ano. No radar fiscal, o mercado também acompanha a articulação de uma Proposta de Emenda à Constituição (PEC) voltada às despesas obrigatórias — que hoje consomem cerca de 92% do Orçamento federal — com potencial de impacto adicional de R$ 20 bilhões em 2027, além das próximas indicações para a diretoria do Banco Central.',
-      'Para investidores e operadores de câmbio, o foco central permanece na trajetória da dívida bruta do governo geral, que atingiu 82,9% do PIB (R$ 11,1 trilhões) e tem projeção oficial de alcançar 83,7% ao fim de 2026 e 86,5% em 2027, pressionada pelo custo elevado dos juros (R$ 1,2 trilhão acumulados em 12 meses). Enquanto o alívio imediato reduz o temor de paralisia fiscal no curto prazo, a consolidação de uma queda sustentável no dólar e nas taxas de juros futuras dependerá da continuidade das reformas estruturais e da previsibilidade na condução da política monetária.',
+      'A divulgação do Produto Interno Bruto (PIB) referente ao terceiro trimestre de 2026, com uma retração de 0,4% na comparação com o trimestre anterior, não é apenas um número estatístico: é a confirmação de que o país entrou em um ciclo de desaceleração econômica, interrompendo uma sequência de cinco trimestres de crescimento. O dado, que veio abaixo das expectativas e que também revisou para baixo o desempenho do segundo trimestre (de 0,5% para 0,3%), impõe um novo cenário para o debate político e fiscal e coloca em xeque as projeções de um soft landing suave.',
+      'Apesar da recente e bem-vinda nomeação de Luiz Carlos Trabuco para o Ministério da Fazenda — que trouxe um alívio momentâneo ao mercado de capitais devido ao seu perfil ortodoxo e ao compromisso com a responsabilidade fiscal —, o fato é que a economia real sente o peso da política monetária restritiva. Com a taxa Selic mantida em 13,75% ao ano, o consumo das famílias e a Formação Bruta de Capital Fixo (investimento produtivo) já apresentam quedas consecutivas, evidenciando o estrangulamento do crédito e a cautela dos agentes econômicos.',
+      'Para o DinhEuro, o grande risco agora é a paralisia ou a adoção de medidas contraditórias. O governo se vê obrigado a conciliar a necessidade de um ajuste fiscal crível com a urgência de medidas que estimulem a atividade — sob pena de aprofundar a recessão e, consequentemente, deteriorar ainda mais as contas públicas. O Banco Central terá uma missão difícil na próxima reunião do Copom: equilibrar a inflação persistente com um PIB em contração. No câmbio, a fragilidade doméstica tende a manter o Euro (EUR/BRL) e o Dólar (USD/BRL) em patamares elevados, refletindo o aumento do prêmio de risco. A lua de mel entre o mercado e o novo ministro pode ser curta se os dados econômicos continuarem a surpreender negativamente.',
     ],
   },
   en: {
     badge: 'Editorial Note • Policy & Fiscal',
-    dateLabel: 'Nov 25, 2026 • DinhEuro Editorial',
-    title:
-      'Fiscal Package, Dollar, and Public Debt: Why FX Swung After the Lower House Vote',
+    dateLabel: 'Dec 02, 2026 • DinhEuro Editorial',
+    title: 'Q3 GDP and the End of the Economic "Honeymoon"',
     chartAlt:
-      'Fiscal volatility and USD/BRL chart for Nov 24, 2026 illustrating the morning drop to R$ 5.80 after the 353–128 vote and the R$ 5.91 close',
-    chartCaption:
-      'Fiscal Volatility Chart • Intraday USD/BRL (Nov 24, 2026) and benchmark fiscal metrics',
+      'Brazilian quarterly GDP variation (%) versus the prior quarter per IBGE, highlighting Q2 2021 (-0.7%), Q1 2026 (1.0%), Q2 2026 (0.3%), and Q3 2026 (-0.4%)',
+    chartCaption: 'Brazilian GDP Variation vs. Prior Quarter (%) • Source: IBGE',
     paragraphs: [
-      'Brazilian financial markets experienced heightened volatility on Tuesday (24) following the Chamber of Deputies’ 353–128 approval of the fiscal adjustment package. At the open, political relief lifted the Ibovespa and pushed commercial USD/BRL down toward R$ 5.80 after breaking above R$ 6.00 the prior session. During the afternoon, however, investors reassessed the structural scope of the measures: the U.S. dollar finished down just 0.3% at R$ 5.91, while Brazil’s benchmark B3 equity index erased gains to close in negative territory.',
-      'Quantitatively, the approved plan projects savings between R$ 38 billion and R$ 56 billion in 2027, aiming to enable a R$ 18.7 billion primary surplus after an expected R$ 52 billion deficit this year. Markets are also tracking a proposed Constitutional Amendment (PEC) addressing mandatory spending—currently around 92% of the federal budget—that could add R$ 20 billion in 2027 savings, alongside upcoming Central Bank board nominations.',
-      'For investors and FX desks, the core anchor remains gross general government debt, which reached 82.9% of GDP (R$ 11.1 trillion) and is officially projected to hit 83.7% by end-2026 and 86.5% in 2027 amid R$ 1.2 trillion in trailing 12-month interest costs. While immediate passage eases short-term gridlock fears, sustaining lower dollar levels and forward yields depends on continued structural reforms and monetary predictability.',
+      'The release of Gross Domestic Product (GDP) figures for the third quarter of 2026, showing a 0.4% contraction compared with the previous quarter, is not merely a statistical print: it confirms that Brazil has entered an economic slowdown cycle, ending a five-quarter expansion streak. The reading, which fell short of consensus expectations and accompanied a downward revision to second-quarter growth (from 0.5% to 0.3%), reshapes the political and fiscal debate while challenging projections of a smooth soft landing.',
+      'Despite the recent and welcome appointment of Luiz Carlos Trabuco as Minister of Finance—which brought momentary relief to capital markets given his orthodox profile and commitment to fiscal responsibility—the real economy is visibly feeling the weight of restrictive monetary policy. With the Selic benchmark held at 13.75% per year, household consumption and Gross Fixed Capital Formation (productive investment) have now posted consecutive declines, underscoring tight credit conditions and heightened caution among economic agents.',
+      'For DinhEuro, the primary risk ahead is policy paralysis or contradictory measures. The government is compelled to reconcile the need for a credible fiscal adjustment with urgent steps to revive economic activity—or else risk deepening the downturn and further straining public accounts. The Central Bank faces a delicate balancing act at next week’s Copom meeting between persistent inflation and a contracting GDP. In FX markets, domestic fragility tends to keep the Euro (EUR/BRL) and U.S. Dollar (USD/BRL) at elevated levels, reflecting higher risk premia. The honeymoon between financial markets and the incoming minister could prove short-lived if economic indicators continue to disappoint.',
     ],
   },
   es: {
     badge: 'Nota Editorial • Política y Fiscal',
-    dateLabel: '25/11/2026 • Redacción DinhEuro',
-    title:
-      'Paquete Fiscal, Dólar y Deuda Pública: Por qué Osciló el Cambio Tras la Votación en la Cámara',
+    dateLabel: '02/12/2026 • Redacción DinhEuro',
+    title: 'El PIB del 3º Trimestre y el Fin de la "Luna de Miel" Económica',
     chartAlt:
-      'Gráfico de volatilidad fiscal y USD/BRL del 24/11/2026 mostrando el retroceso matutino a R$ 5,80 tras la votación 353 a 128 y el cierre en R$ 5,91',
-    chartCaption:
-      'Gráfico de Volatilidad Fiscal • USD/BRL intradiario (24/11/2026) e indicadores fiscales de referencia',
+      'Variación del PIB Brasileño frente al trimestre anterior (%) según el IBGE, destacando 2T21 (-0,7%), 1T26 (1,0%), 2T26 (0,3%) y 3T26 (-0,4%)',
+    chartCaption: 'Variación del PIB Brasileño frente al trimestre anterior (%) • Fuente: IBGE',
     paragraphs: [
-      'El mercado financiero brasileño vivió una sesión de fuerte volatilidad este martes (24) tras aprobarse en la Cámara de Diputados el paquete de ajuste fiscal por 353 votos frente a 128. En la apertura, el alivio político impulsó al Ibovespa y llevó al dólar comercial cerca de R$ 5,80 luego de haber superado los R$ 6,00 la víspera. Durante la tarde, los operadores reevaluaron el alcance estructural de las medidas: la divisa cerró con leve baja del 0,3% en R$ 5,91 y el índice de B3 terminó en terreno negativo.',
-      'En términos cuantitativos, el plan proyecta un ahorro estimado de entre R$ 38.000 millones y R$ 56.000 millones para 2027, apuntando a un superávit primario de R$ 18.700 millones tras el déficit previsto de R$ 52.000 millones este año, junto con la discusión de una PEC sobre gastos obligatorios —cercanos al 92% del presupuesto federal— con potencial de R$ 20.000 millones adicionales en 2027 y futuras designaciones para el Banco Central.',
-      'El foco central sigue puesto en la trayectoria de la deuda bruta del gobierno general, que alcanzó el 82,9% del PIB (R$ 11,1 billones) con proyección oficial del 83,7% al cierre de 2026 y del 86,5% en 2027 ante costos financieros de R$ 1,2 billón en 12 meses. Aunque la votación reduce temores inmediatos de parálisis, consolidar un descenso sostenido del dólar y de las tasas futuras dependerá de nuevas reformas y previsibilidad monetaria.',
+      'La divulgación del Producto Interno Bruto (PIB) correspondiente al tercer trimestre de 2026, con una contracción del 0,4% frente al trimestre anterior, no es un mero dato estadístico: confirma que el país entró en un ciclo de desaceleración económica, interrumpiendo una racha de cinco trimestres consecutivos de crecimiento. La cifra, por debajo de las expectativas y acompañada de una revisión a la baja del segundo trimestre (del 0,5% al 0,3%), impone un nuevo escenario para el debate político y fiscal y pone en entredicho las previsiones de un soft landing suave.',
+      'Pese al reciente y bien recibido nombramiento de Luiz Carlos Trabuco al frente del Ministerio de Hacienda —que aportó un alivio momentáneo al mercado de capitales por su perfil ortodoxo y su compromiso con la responsabilidad fiscal—, la economía real acusa el peso de una política monetaria restrictiva. Con la tasa Selic mantenida en el 13,75% anual, el consumo de los hogares y la Formación Bruta de Capital Fijo (inversión productiva) ya acumulan caídas consecutivas, reflejando el estrechamiento del crédito y la cautela de los agentes económicos.',
+      'Para DinhEuro, el mayor riesgo ahora radica en la parálisis o en la adopción de medidas contradictorias. El gobierno está obligado a conciliar la exigencia de un ajuste fiscal creíble con la urgencia de estímulos para la actividad, bajo pena de profundizar la recesión y deteriorar aún más las cuentas públicas. El Banco Central afrontará una difícil misión en la próxima reunión del Copom: equilibrar una inflación persistente con un PIB en contracción. En el mercado cambiario, la fragilidad doméstica tiende a sostener al Euro (EUR/BRL) y al Dólar (USD/BRL) en niveles elevados ante una mayor prima de riesgo. La luna de miel entre el mercado y el nuevo ministro podría ser breve si los datos siguen sorprendiendo a la baja.',
     ],
   },
 };
@@ -146,6 +138,7 @@ export const NewsView: React.FC = () => {
     const matchesCategory =
       filterCategory === 'all' ||
       filterCategory === 'Macro & Câmbio' ||
+      filterCategory === 'Macro & Bancos Centrais' ||
       filterCategory === 'Política & Fiscal';
     if (!matchesCategory) return false;
     const searchLower = newsSearch.trim().toLowerCase();
@@ -247,7 +240,7 @@ export const NewsView: React.FC = () => {
         )}
       </div>
 
-      {/* Nota Editorial em Destaque (25/11/2026) no Topo da Lista */}
+      {/* Nota Editorial em Destaque (02/12/2026) no Topo da Lista */}
       {showFeaturedFiscalNote && (
         <article
           aria-labelledby="featured-fiscal-note-title"
@@ -272,7 +265,7 @@ export const NewsView: React.FC = () => {
 
           <figure className="rounded-xl border border-[#E2E8F0] dark:border-slate-700/80 bg-[#FFFFFF] overflow-hidden p-3 sm:p-4">
             <img
-              src={fiscalVolatilityChartImg}
+              src="/assets/aistudio/image_abb8fb10.png"
               alt={featuredFiscalNote.chartAlt}
               referrerPolicy="no-referrer"
               className="w-full max-w-3xl mx-auto h-auto object-contain bg-white rounded-lg"
