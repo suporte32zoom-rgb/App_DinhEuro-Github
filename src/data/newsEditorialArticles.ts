@@ -13,6 +13,119 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'pib-brasil-recua-3-trimestre-2026-juros-cambio-copom',
+    isoDate: '2026-12-02',
+    imageUrl: '/assets/aistudio/image_1ef270d8.png',
+    categories: ['Macro & Câmbio', 'Macro & Bancos Centrais', 'Política & Fiscal'],
+    translations: {
+      pt: {
+        tag: 'Macroeconomia & Câmbio',
+        title:
+          'PIB do Brasil recua 0,4% no 3º trimestre de 2026 e acende alerta sobre juros, câmbio e atividade econômica',
+        summary:
+          'Primeira retração trimestral desde 2021 veio acompanhada de revisão para baixo no 2º trimestre e pressiona o debate antes da próxima reunião do Copom, com a Selic em 13,75% ao ano.',
+        dateAuthor: '02/12/2026 • Redação DinhEuro',
+        source:
+          'Fonte dos dados estatísticos: Contas Nacionais Trimestrais — Instituto Brasileiro de Geografia e Estatística (IBGE)',
+        readingTime: '5 min',
+        keywords: [
+          'pib brasil 3 trimestre 2026 ibge',
+          'retracao 0,4 por cento pib 2026',
+          'selic 13,75 copom banco central',
+          'cambio eur brl usd brl atividade economica',
+          'servicos industria agropecuaria fbcf',
+        ],
+        imageAlt:
+          'Gráfico da variação do PIB brasileiro frente ao trimestre anterior segundo o IBGE, destacando avanço de 1,0% no 1T26, revisão para 0,3% no 2T26 e recuo de 0,4% no 3T26',
+        fullContent: [
+          'Por Redação DinhEuro — A economia brasileira registrou retração de 0,4% no terceiro trimestre de 2026 na comparação com os três meses imediatamente anteriores, na série com ajuste sazonal divulgada nesta quarta-feira (2) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). O resultado veio abaixo das projeções médias do mercado e marca a primeira queda trimestral do Produto Interno Bruto (PIB) desde o segundo trimestre de 2021.',
+          'Para reforçar o sinal de perda de fôlego da atividade doméstica, o IBGE também revisou para baixo o desempenho do segundo trimestre de 2026, que passou de alta de 0,5% para avanço de 0,3% (após expansão de 1,0% observada no primeiro trimestre do ano). Na comparação interanual — frente ao terceiro trimestre de 2025 —, o PIB apresentou crescimento de 1,1%, acumulando alta de 1,9% no ano até setembro e de 2,0% na janela de quatro trimestres.',
+          '## Serviços recuam e puxam desaceleração; indústria sustenta alta',
+          'Pelo lado da oferta, o principal vetor negativo veio do setor de serviços, que representa cerca de 70% da economia brasileira e recuou 0,4% no trimestre. Dentro do segmento, pesaram as retrações em comércio (-1,3%), informação e comunicação, e administração pública.',
+          'Na direção oposta, a indústria avançou 1,0% frente ao trimestre anterior, acelerando em relação às altas de 0,4% e 0,6% registradas no primeiro e no segundo trimestres. Já a agropecuária cresceu 0,6%, mostrando forte desaceleração após expandir 4,1% e 2,5% nos dois primeiros trimestres de 2026.',
+          '## Investimentos e consumo das famílias sentem juros a 13,75%',
+          'Sob a ótica da demanda, os números confirmam o efeito da política monetária restritiva sobre o crédito e a decisão de investimento das empresas:',
+          '• Formação Bruta de Capital Fixo (FBCF): indicador que mede os investimentos produtivos no país, caiu 0,7% no terceiro trimestre, revertendo o desempenho positivo do primeiro semestre.',
+          '• Consumo das famílias: recuou 0,1%, engatando o segundo trimestre consecutivo de retração em meio ao elevado nível de endividamento e ao encarecimento do financiamento.',
+          '• Setor externo: as exportações de bens e serviços subiram 0,3%, voltando ao campo positivo após dois trimestres de queda, enquanto as importações recuaram 1,3% depois de avançarem na primeira metade do ano.',
+          '## O que muda para o câmbio (EUR/BRL e USD/BRL) e para a decisão do Copom',
+          'A leitura do PIB do terceiro trimestre ocorre às vésperas da reunião do Comitê de Política Monetária (Copom) do Banco Central, marcada para a próxima semana. Em novembro, a autoridade monetária interrompeu o ciclo de cortes e manteve a taxa Selic em 13,75% ao ano, sinalizando cautela diante das projeções de inflação mais elevada para os próximos anos, dos choques externos sobre o petróleo ligados ao conflito no Irã e dos riscos climáticos associados a um El Niño mais intenso.',
+          'No front fiscal e institucional, a recente confirmação de Luiz Carlos Trabuco para o comando do Ministério da Fazenda no novo mandato presidencial ajudou a reduzir parte do prêmio de risco nos ativos locais. Ainda assim, a combinação de atividade mais fraca com juros elevados mantém o mercado cambial sensível: para investidores e empresas com exposição ao corredor União Europeia – Mercosul, o diferencial de juros entre a Selic (13,75%) e a taxa básica do Banco Central Europeu (BCE) segue como o principal amortecedor contra pressões mais fortes sobre o Euro (EUR/BRL) e o Dólar (USD/BRL) no curto prazo.',
+        ],
+      },
+      en: {
+        tag: 'Macroeconomics & FX',
+        title:
+          'Brazil’s GDP Contracts 0.4% in Q3 2026, Raising Alerts on Interest Rates, FX, and Economic Activity',
+        summary:
+          'The first quarterly contraction since 2021 came alongside a downward Q2 revision and intensifies debate ahead of the upcoming Copom meeting, with the Selic benchmark at 13.75% per year.',
+        dateAuthor: 'Dec 02, 2026 • DinhEuro Editorial',
+        source:
+          'Statistical data source: Quarterly National Accounts — Brazilian Institute of Geography and Statistics (IBGE)',
+        readingTime: '5 min read',
+        keywords: [
+          'brazil gdp q3 2026 ibge contraction',
+          'selic 13.75 copom central bank',
+          'eur brl usd brl exchange rate activity',
+          'services industry agriculture gdp 2026',
+          'gross fixed capital formation household consumption',
+        ],
+        imageAlt:
+          'Chart of Brazilian quarterly GDP variation versus the prior quarter per IBGE, showing 1.0% growth in Q1 2026, a revised 0.3% gain in Q2 2026, and a 0.4% contraction in Q3 2026',
+        fullContent: [
+          'By DinhEuro Editorial — The Brazilian economy recorded a 0.4% contraction in the third quarter of 2026 compared with the immediately preceding three months, according to the seasonally adjusted series released on Wednesday (December 2) by the Brazilian Institute of Geography and Statistics (IBGE). The outcome came in below average market projections and marks the first quarterly drop in Gross Domestic Product (GDP) since the second quarter of 2021.',
+          'Reinforcing signs that domestic activity is losing momentum, IBGE also revised downward its reading for the second quarter of 2026, from an expansion of 0.5% to a 0.3% gain (following the 1.0% growth observed in the first quarter of the year). On a year-over-year basis—compared with the third quarter of 2025—GDP expanded 1.1%, bringing cumulative growth to 1.9% through September and 2.0% over the trailing four-quarter window.',
+          '## Services Decline and Drive the Slowdown; Industry Sustains Growth',
+          'On the supply side, the primary negative driver came from the services sector, which accounts for roughly 70% of Brazil’s economy and contracted 0.4% in the quarter. Within that segment, declines weighed heavily across commerce (-1.3%), information and communications, and public administration.',
+          'Moving in the opposite direction, industry rose 1.0% compared with the previous quarter, accelerating from the 0.4% and 0.6% increases recorded in the first and second quarters. Agriculture and livestock grew 0.6%, displaying a sharp deceleration after expanding 4.1% and 2.5% during the first two quarters of 2026.',
+          '## Investment and Household Consumption Feel 13.75% Interest Rates',
+          'From the demand perspective, the figures confirm the transmission of restrictive monetary policy onto credit availability and corporate capital expenditure decisions:',
+          '• Gross Fixed Capital Formation (GFCF): the gauge measuring productive investment in the country fell 0.7% in the third quarter, reversing the positive performance achieved during the first half of the year.',
+          '• Household Consumption: edged down 0.1%, marking a second consecutive quarter of contraction amid elevated household debt burdens and higher financing costs.',
+          '• External Sector: exports of goods and services rose 0.3%, returning to positive territory after two quarters of decline, while imports dropped 1.3% after expanding in the first half of the year.',
+          '## What Changes for FX (EUR/BRL and USD/BRL) and the Copom Decision',
+          'The third-quarter GDP readout arrives on the eve of next week’s meeting of the Central Bank’s Monetary Policy Committee (Copom). In November, policymakers paused the easing cycle and held the Selic benchmark rate at 13.75% per year, signaling caution in light of higher inflation forecasts for coming years, external oil shocks linked to the conflict in Iran, and weather risks tied to a stronger El Niño cycle.',
+          'On the fiscal and institutional front, the recent confirmation of Luiz Carlos Trabuco to lead the Ministry of Finance in the upcoming presidential term helped trim part of the risk premium embedded in local assets. Even so, the combination of softer economic activity and elevated borrowing costs keeps currency markets sensitive: for investors and businesses exposed to the European Union–Mercosur corridor, the interest-rate differential between the Selic (13.75%) and the European Central Bank (ECB) policy rate remains the primary buffer against stronger upward pressure on EUR/BRL and USD/BRL in the near term.',
+        ],
+      },
+      es: {
+        tag: 'Macroeconomía y Tipo de Cambio',
+        title:
+          'El PIB de Brasil cae 0,4% en el 3º trimestre de 2026 y enciende alertas sobre tasas, cambio y actividad económica',
+        summary:
+          'La primera contracción trimestral desde 2021 llegó acompañada de una revisión a la baja en el 2º trimestre y presiona el debate antes de la próxima reunión del Copom, con la Selic en 13,75% anual.',
+        dateAuthor: '02/12/2026 • Redacción DinhEuro',
+        source:
+          'Fuente de datos estadísticos: Cuentas Nacionales Trimestrales — Instituto Brasileño de Geografía y Estadística (IBGE)',
+        readingTime: '5 min',
+        keywords: [
+          'pib brasil tercer trimestre 2026 ibge',
+          'contraccion 0,4 por ciento pib 2026',
+          'selic 13,75 copom banco central',
+          'tipo de cambio eur brl usd brl actividad',
+          'servicios industria agropecuaria inversion consumo',
+        ],
+        imageAlt:
+          'Gráfico de la variación del PIB brasileño frente al trimestre anterior según el IBGE, destacando avance de 1,0% en el 1T26, revisión a 0,3% en el 2T26 y caída de 0,4% en el 3T26',
+        fullContent: [
+          'Por Redacción DinhEuro — La economía brasileña registró una contracción del 0,4% en el tercer trimestre de 2026 en la comparación con los tres meses inmediatamente anteriores, según la serie desestacionalizada divulgada este miércoles (2) por el Instituto Brasileño de Geografía y Estadística (IBGE). El resultado se ubicó por debajo de las proyecciones promedio del mercado y marca la primera caída trimestral del Producto Interno Bruto (PIB) desde el segundo trimestre de 2021.',
+          'Para reforzar la señal de pérdida de dinamismo de la actividad interna, el IBGE también revisó a la baja el desempeño del segundo trimestre de 2026, que pasó de un alza del 0,5% a un avance del 0,3% (tras la expansión del 1,0% observada en el primer trimestre del año). En la comparación interanual —frente al tercer trimestre de 2025—, el PIB mostró un crecimiento del 1,1%, acumulando un alza del 1,9% en el año hasta septiembre y del 2,0% en la ventana de cuatro trimestres.',
+          '## Los servicios retroceden e impulsan la desaceleración; la industria sostiene el alza',
+          'Por el lado de la oferta, el principal vector negativo provino del sector servicios, que representa cerca del 70% de la economía brasileña y retrocedió un 0,4% en el trimestre. Dentro del segmento pesaron las caídas en comercio (-1,3%), información y comunicación, y administración pública.',
+          'En sentido opuesto, la industria avanzó un 1,0% frente al trimestre anterior, acelerando respecto a las subas del 0,4% y del 0,6% registradas en el primer y segundo trimestre. En tanto, la agropecuaria creció un 0,6%, mostrando una fuerte desaceleración tras expandirse un 4,1% y un 2,5% en los dos primeros trimestres de 2026.',
+          '## Inversión y consumo de los hogares acusan tasas en 13,75%',
+          'Desde la óptica de la demanda, las cifras confirman el impacto de la política monetaria restrictiva sobre el crédito y las decisiones de inversión de las empresas:',
+          '• Formación Bruta de Capital Fijo (FBCF): indicador que mide la inversión productiva en el país, cayó un 0,7% en el tercer trimestre, revirtiendo el desempeño positivo del primer semestre.',
+          '• Consumo de los hogares: retrocedió un 0,1%, encadenando su segundo trimestre consecutivo de contracción en medio de elevados niveles de endeudamiento y encarecimiento del financiamiento.',
+          '• Sector externo: las exportaciones de bienes y servicios subieron un 0,3%, volviendo a terreno positivo tras dos trimestres de caídas, mientras que las importaciones descendieron un 1,3% después de haber avanzado en la primera mitad del año.',
+          '## Qué cambia para el tipo de cambio (EUR/BRL y USD/BRL) y la decisión del Copom',
+          'La lectura del PIB del tercer trimestre llega en la víspera de la reunión del Comité de Política Monetaria (Copom) del Banco Central, prevista para la próxima semana. En noviembre, la autoridad monetaria interrumpió el ciclo de recortes y mantuvo la tasa Selic en el 13,75% anual, señalizando cautela frente a proyecciones de inflación más elevadas para los próximos años, choques externos sobre el petróleo ligados al conflicto en Irán y riesgos climáticos asociados a un fenómeno de El Niño más intenso.',
+          'En el frente fiscal e institucional, la reciente confirmación de Luiz Carlos Trabuco al frente del Ministerio de Hacienda en el nuevo mandato presidencial ayudó a reducir parte de la prima de riesgo en los activos locales. Aun así, la combinación de menor actividad y tasas altas mantiene sensible al mercado cambiario: para inversores y empresas expuestas al corredor Unión Europea – Mercosur, el diferencial entre la Selic (13,75%) y la tasa de referencia del Banco Central Europeo (BCE) continúa actuando como el principal amortiguador frente a presiones más fuertes sobre el Euro (EUR/BRL) y el Dólar (USD/BRL) en el corto plazo.',
+        ],
+      },
+    },
+  },
+  {
     id: 'novo-governo-espanha-alerta-eixo-ue-mercosul-comercio-2026',
     isoDate: '2026-11-30',
     imageUrl: '/assets/aistudio/image_758d98e6.png',

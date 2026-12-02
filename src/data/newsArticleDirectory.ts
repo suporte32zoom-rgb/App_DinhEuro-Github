@@ -127,7 +127,12 @@ function detectTopicBucket(article: PublishedNewsArticle): TopicBucket {
   if (id.includes('tarifas') || id.includes('salvaguardas') || id.includes('terras-raras')) {
     return 'trade_tariffs';
   }
-  if (id.includes('politica-fiscal-monetaria') || id.includes('selic-focus')) {
+  if (
+    id.includes('politica-fiscal-monetaria') ||
+    id.includes('selic-focus') ||
+    id.includes('pib-brasil') ||
+    id.includes('copom')
+  ) {
     return 'monetary_rates';
   }
   if (id.includes('cambio-comercial') || id.includes('aladi')) return 'fx_trade';
