@@ -158,7 +158,9 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   );
   assert.ok(source.includes('export const MAX_DAILY_INSIGHTS = 12;'));
   const idMatches = source.match(/^\s+id:\s*'[^']+',/gm) || [];
-  assert.equal(idMatches.length, 19);
+  assert.equal(idMatches.length, 20);
+  assert.ok(source.includes("id: 'efeito-trabuco-ibovespa-200-mil-pontos-2027-ajuste-fiscal'"));
+  assert.ok(source.includes("imageUrl: '/assets/aistudio/image_14f4bd19.png'"));
   assert.ok(source.includes("id: 'pib-brasil-recua-3-trimestre-2026-juros-cambio-copom'"));
   assert.ok(source.includes("imageUrl: '/assets/aistudio/image_1ef270d8.png'"));
   assert.ok(source.includes("id: 'novo-governo-espanha-alerta-eixo-ue-mercosul-comercio-2026'"));
@@ -219,8 +221,9 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   assert.ok(newsViewSource.includes('tNews.editorialCriteria.title'));
 
   const { NEWS_EDITORIAL_ARTICLES } = await import('../data/newsEditorialArticles.ts');
-  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 16);
+  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 17);
   const expectedNewsIds = [
+    'efeito-trabuco-ibovespa-200-mil-pontos-2027-ajuste-fiscal',
     'pib-brasil-recua-3-trimestre-2026-juros-cambio-copom',
     'novo-governo-espanha-alerta-eixo-ue-mercosul-comercio-2026',
     'virada-politica-espanha-vitoria-pp-pedro-sanchez-2026',
@@ -1027,7 +1030,11 @@ test('dedicated /noticias/:slug article pages replace modal triggers with full-p
   const { extractNewsArticleSlug } = await import('../context/MarketContext.tsx');
   const { syncArticleHeadMetadata } = await import('./seo.ts');
 
-  assert.equal(PUBLISHED_ARTICLES.length, 23);
+  assert.equal(PUBLISHED_ARTICLES.length, 24);
+  assert.equal(
+    extractNewsArticleSlug('/noticias/efeito-trabuco-ibovespa-200-mil-pontos-2027-ajuste-fiscal/'),
+    'efeito-trabuco-ibovespa-200-mil-pontos-2027-ajuste-fiscal'
+  );
   assert.equal(
     extractNewsArticleSlug('/noticias/pib-brasil-recua-3-trimestre-2026-juros-cambio-copom/'),
     'pib-brasil-recua-3-trimestre-2026-juros-cambio-copom'

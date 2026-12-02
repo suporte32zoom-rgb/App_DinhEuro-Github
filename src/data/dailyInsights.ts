@@ -60,6 +60,94 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'efeito-trabuco-ibovespa-200-mil-pontos-2027-ajuste-fiscal',
+    isoDate: '2026-12-02',
+    imageUrl: '/assets/aistudio/image_14f4bd19.png',
+    translations: {
+      pt: {
+        tag: 'Mercados & B3 • Política Fiscal',
+        title:
+          'Efeito Trabuco: Analistas projetam Ibovespa acima de 200 mil pontos em 2027 com ajuste fiscal',
+        summary:
+          'A nomeação do executivo do Bradesco para o Ministério da Fazenda no novo governo Lula gera otimismo no mercado, que aposta em um compromisso crível com a responsabilidade fiscal para destravar o valor da bolsa e permitir a queda dos juros.',
+        dateAuthor: '02/12/2026 • Redação DinhEuro',
+        source:
+          'Relatórios XP Investimentos e Itaú BBA; análises de Bravomonte Capital, Forum Investimentos, Valor Investimentos, Banco Pine, AW Capital e Global 360 Invest',
+        readingTime: '4 min',
+        keywords: [
+          'efeito trabuco ibovespa 2027',
+          'ibovespa acima 200 mil pontos',
+          'xp investimentos itau bba 2027',
+          'luiz carlos trabuco ajuste fiscal',
+          'selic ipos 2027 bolsa brasileira',
+        ],
+        imageAlt:
+          'Analistas em mesa de operações observando gráfico de projeção do Ibovespa para 2027 acima de 200 mil pontos diante do cenário de ajuste fiscal e Luiz Carlos Trabuco na Fazenda',
+        fullContent: [
+          'A confirmação de Luiz Carlos Trabuco, presidente do Conselho de Administração do Bradesco, para chefiar o Ministério da Fazenda no quarto mandato de Lula reacendeu projeções de forte valorização para a bolsa brasileira. Casas de análise consultadas apontam que um ajuste fiscal crível pode estabilizar a dívida pública, aliviar o dólar (USD/BRL) e abrir espaço para cortes estruturais na Selic a partir de 2027.',
+          '## XP eleva meta-base para 205,5 mil pontos e Itaú BBA vê 195 mil',
+          'A XP Investimentos elevou seu cenário-base de fim de 2027 para 205.561 pontos — assumindo juro real de 7,4% ao ano —, com teto otimista em 240.969 pontos (juro real de 6%) e piso pessimista em 152.183 pontos (8,5%). A Bravomonte Capital projeta até 230 mil pontos caso avancem reformas estruturais, enquanto o Itaú BBA manteve postura mais cautelosa ao elevar seu alvo de 185 mil para 195 mil pontos diante do custo de capital global.',
+          '## Selic a 13,75%, janela para IPOs e competição externa',
+          'Com a Selic mantida em 13,75% ao ano, gestores reforçam que a consolidação de medidas de contenção de despesas já no primeiro trimestre de 2027 será decisiva para destravar cortes de juros e reabrir ofertas iniciais de ações (IPOs) em infraestrutura, saneamento, energia, finanças e agronegócio — em meio à disputa por capital frente aos juros americanos, ao desempenho da China e às commodities.',
+        ],
+      },
+      en: {
+        tag: 'Markets & B3 • Fiscal Policy',
+        title:
+          'Trabuco Effect: Analysts Project Ibovespa Above 200,000 Points in 2027 on Fiscal Adjustment',
+        summary:
+          'The appointment of the Bradesco chairman to lead Brazil’s Ministry of Finance in Lula’s next term fuels market optimism, betting on credible fiscal discipline to unlock equity valuations and allow interest rate cuts.',
+        dateAuthor: 'Dec 02, 2026 • DinhEuro Editorial',
+        source:
+          'XP Investimentos and Itaú BBA reports; commentary from Bravomonte Capital, Forum Investimentos, Valor Investimentos, Banco Pine, AW Capital, and Global 360 Invest',
+        readingTime: '4 min read',
+        keywords: [
+          'trabuco effect ibovespa 2027',
+          'ibovespa 200000 points fiscal adjustment',
+          'xp investimentos itau bba brazil stocks',
+          'luiz carlos trabuco finance ministry selic',
+          'brazil ipos 2027 real interest rates',
+        ],
+        imageAlt:
+          'Equity trading desk analysts reviewing a 2027 Ibovespa forecast chart pointing above 200,000 points under fiscal adjustment and Luiz Carlos Trabuco at Finance',
+        fullContent: [
+          'The confirmation of Bradesco chairman Luiz Carlos Trabuco to head Brazil’s Finance Ministry in President Luiz Inácio Lula da Silva’s upcoming fourth term has reignited bullish forecasts for Brazilian equities. Analysts note that credible spending discipline could stabilize public debt, ease USD/BRL pressure, and reopen room for structural Selic cuts starting in 2027.',
+          '## XP lifts 2027 base target to 205,561; Itaú BBA moves to 195,000',
+          'XP Investimentos raised its year-end 2027 base case from 200,000 to 205,561 points assuming a 7.4% real interest rate, alongside a 240,969-point bull case (6% real rate) and a 152,183-point bear case (8.5%). Bravomonte Capital sees scope for 230,000 points if structural reforms advance, whereas Itaú BBA struck a more cautious note while lifting its target from 185,000 to 195,000.',
+          '## Selic at 13.75%, potential IPO revival, and global competition',
+          'With the Copom holding the Selic benchmark at 13.75%, strategists emphasize that concrete debt-containment bills in Q1 2027 will be vital to enable rate easing and revive IPOs in infrastructure, sanitation, power, financial services, and agribusiness—even as Brazil competes against U.S. rates, AI inflows, and commodity cycles.',
+        ],
+      },
+      es: {
+        tag: 'Mercados y B3 • Política Fiscal',
+        title:
+          'Efecto Trabuco: Analistas proyectan el Ibovespa por encima de 200 mil puntos en 2027 con ajuste fiscal',
+        summary:
+          'El nombramiento del presidente del consejo de Bradesco para el Ministerio de Hacienda en el nuevo gobierno de Lula impulsa el optimismo del mercado, que apuesta por un compromiso fiscal creíble para destrabar la bolsa y permitir bajas de tasas.',
+        dateAuthor: '02/12/2026 • Redacción DinhEuro',
+        source:
+          'Informes de XP Investimentos e Itaú BBA; análisis de Bravomonte Capital, Forum Investimentos, Valor Investimentos, Banco Pine, AW Capital y Global 360 Invest',
+        readingTime: '4 min',
+        keywords: [
+          'efecto trabuco ibovespa 2027',
+          'ibovespa 200 mil puntos ajuste fiscal',
+          'xp investimentos itau bba bolsa brasil',
+          'luiz carlos trabuco hacienda selic',
+          'opos ipos 2027 tasa real brasil',
+        ],
+        imageAlt:
+          'Analistas en mesa de operaciones observando un gráfico de proyección del Ibovespa para 2027 sobre 200 mil puntos con ajuste fiscal y Luiz Carlos Trabuco en Hacienda',
+        fullContent: [
+          'La confirmación de Luiz Carlos Trabuco, presidente del Consejo de Bradesco, para dirigir el Ministerio de Hacienda en el cuarto mandato de Lula reactivó proyecciones alcistas para la bolsa brasileña. Analistas señalan que un ajuste fiscal creíble puede estabilizar la deuda pública, moderar el dólar (USD/BRL) y abrir espacio para recortes estructurales de la Selic desde 2027.',
+          '## XP eleva su escenario base a 205.561 puntos e Itaú BBA apunta a 195 mil',
+          'XP Investimentos elevó su meta base de cierre de 2027 de 200 mil a 205.561 puntos bajo una tasa real del 7,4%, con un escenario optimista de 240.969 puntos (6%) y uno pesimista de 152.183 puntos (8,5%). Bravomonte Capital vislumbra hasta 230 mil puntos con reformas estructurales, mientras Itaú BBA mantuvo mayor cautela al subir su objetivo de 185 mil a 195 mil puntos.',
+          '## Selic en 13,75%, ventana para salidas a bolsa y competencia global',
+          'Con la Selic sostenida en 13,75% anual, gestores subrayan que medidas creíbles para desacelerar la deuda ya en el primer trimestre de 2027 serán clave para retomar recortes de tasas y reactivar IPOs en infraestructura, saneamiento, energía, finanzas y agroindustria frente a la competencia por capital externo.',
+        ],
+      },
+    },
+  },
+  {
     id: 'pib-brasil-recua-3-trimestre-2026-juros-cambio-copom',
     isoDate: '2026-12-02',
     imageUrl: '/assets/aistudio/image_1ef270d8.png',

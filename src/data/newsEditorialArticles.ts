@@ -13,6 +13,131 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'efeito-trabuco-ibovespa-200-mil-pontos-2027-ajuste-fiscal',
+    isoDate: '2026-12-02',
+    imageUrl: '/assets/aistudio/image_14f4bd19.png',
+    categories: ['Mercados & B3', 'Política & Fiscal', 'Macro & Câmbio'],
+    translations: {
+      pt: {
+        tag: 'Mercados & B3 • Política Fiscal',
+        title:
+          'Efeito Trabuco: Analistas projetam Ibovespa acima de 200 mil pontos em 2027 com ajuste fiscal',
+        summary:
+          'A nomeação do executivo do Bradesco para o Ministério da Fazenda no novo governo Lula gera otimismo no mercado, que aposta em um compromisso crível com a responsabilidade fiscal para destravar o valor da bolsa e permitir a queda dos juros.',
+        dateAuthor: '02/12/2026 • Redação DinhEuro',
+        source:
+          'Fontes de referência: Relatórios da XP Investimentos e Itaú BBA; avaliações de Bravomonte Capital, Forum Investimentos, Valor Investimentos, Banco Pine, AW Capital e Global 360 Invest',
+        readingTime: '6 min',
+        keywords: [
+          'efeito trabuco ibovespa 2027',
+          'ibovespa acima 200 mil pontos ajuste fiscal',
+          'xp investimentos 205561 pontos itau bba 195 mil',
+          'selic 13,75 ipos 2027 bolsa brasileira',
+          'luiz carlos trabuco fazenda dolar juros reais',
+        ],
+        imageAlt:
+          'Analistas em mesa de operações exibindo projeção do Ibovespa para 2027 acima de 200 mil pontos diante de cenário de ajuste fiscal e Luiz Carlos Trabuco na Fazenda',
+        fullContent: [
+          'Por Redação DinhEuro — O Ibovespa tem potencial para voltar a subir e se aproximar — ou até mesmo superar — a marca histórica dos 200 mil pontos a partir do ano que vem. Esse é o consenso que emerge das recentes revisões de casas de investimento e das avaliações de analistas consultados pelo DinhEuro, impulsionado por uma mudança fundamental no cenário político-econômico.',
+          'O otimismo generalizado no mercado financeiro brasileiro tem um nome e sobrenome: Luiz Carlos Trabuco. A confirmação do atual presidente do Conselho de Administração do Bradesco para chefiar o Ministério da Fazenda no quarto mandato do presidente Luiz Inácio Lula da Silva, anunciada na última semana, foi recebida como um sinal claro de pragmatismo.',
+          'Para investidores e analistas, a escolha de Trabuco — um nome respeitado pelo setor financeiro e visto como um fiador da ortodoxia — dá a força necessária para o esperado ajuste fiscal. A expectativa é que a nova equipe econômica adote medidas concretas para conter o crescimento das despesas e estabilizar a dívida pública, impactando diretamente na queda do dólar (USD/BRL) e na abertura de uma nova janela de corte estrutural dos juros (Selic).',
+          '## XP lidera otimismo com cenário-base de 205 mil pontos',
+          'A XP Investimentos divulgou nesta semana um relatório que revisou para cima sua projeção para o principal índice da bolsa brasileira em 2027. Segundo a instituição, o cenário-base para o fim de 2027 passou de 200 mil para 205.561 pontos. Essa meta coloca o Ibovespa muito próximo de sua máxima histórica de 209 mil pontos, atingida momentaneamente após o primeiro turno das eleições de 2026.',
+          'A projeção otimista da XP considera uma taxa de juro real de 7,4% ao ano em 2027, patamar significativamente abaixo dos atuais 9,49%. Em cenários extremos da avaliação, a XP trabalha com duas faixas:',
+          '• Cenário Otimista: Com juros reais de 6% ao ano, o Ibovespa poderia atingir 240.969 pontos.',
+          '• Cenário Pessimista: Com juros reais de 8,5% ao ano, o índice recuaria para 152.183 pontos.',
+          'Eduardo Velho, economista-chefe da Bravomonte Capital, também corrobora a visão de um preço-alvo mais ambicioso. "Em um cenário de ajuste fiscal com medidas estruturais robustas a partir do ano que vem, uma valorização de 30% do Ibovespa é plausível, levando o índice para 230 mil pontos", afirmou.',
+          'Entre as medidas necessárias para alcançar esse patamar, Velho destaca a urgência de reformas como o aumento da idade mínima para aposentadoria, a desvinculação dos gastos com educação e saúde do orçamento, a desindexação do salário mínimo e a redução dos incentivos tributários.',
+          'Bruno Perri, economista-chefe e sócio-fundador da Forum Investimentos, também vê a possibilidade de o Ibovespa voltar a superar os 200 mil pontos, mas condiciona esse movimento à apresentação de um pacote de ajuste fiscal crível pelo governo, à profundidade das medidas e à sua tramitação no Congresso.',
+          '## O desafio da Selic e o cenário externo',
+          'Embora haja euforia com a nova equipe econômica, o Itaú BBA mantém uma postura mais conservadora. A instituição elevou seu preço-alvo para o fim de 2027 de 185 mil para 195 mil pontos. Essa cautela se justifica pelo aumento do custo de capital em um contexto de deterioração das perspectivas macroeconômicas globais, com projeções de menor crescimento do PIB, inflação mais elevada, dólar mais forte e a taxa Selic ainda em patamares elevados.',
+          'O impacto da taxa básica de juros sobre a bolsa brasileira é um ponto de atenção recorrente. Davi Lelis, sócio da Valor Investimentos, aponta que a Selic — atualmente em 13,75%, após nova manutenção pelo Copom — continua sendo o maior adversário do Ibovespa, drenando investimentos e encarecendo o crédito corporativo.',
+          'Apesar disso, a indicação de Trabuco altera as perspectivas para a trajetória dos juros. "Se a nova equipe apresentar medidas críveis para desacelerar o crescimento da dívida já no primeiro trimestre de 2027, haverá espaço para discutir a retomada dos cortes", pontua Cristiano Oliveira, diretor de pesquisa econômica do Banco Pine. O próprio futuro ministro afirmou nesta terça-feira (1º) que a harmonia entre as políticas fiscal e monetária será fundamental para dar suporte à queda dos juros a partir do ano que vem.',
+          'Caso o cenário de juros mais baixos se concretize, os analistas veem potencial para uma retomada dos IPOs (ofertas públicas iniciais) em 2027. Lelis prevê que, se a Selic chegar perto de 7% ou 8% ao ano, o mercado poderá ver rodadas fortes de IPOs, especialmente nos setores de infraestrutura, saneamento, energia e serviços financeiros. Bruno Perri aposta ainda no complexo agroindustrial e nos setores defensivos como segmentos com potencial para atrair demanda.',
+          'Por fim, os especialistas alertam para o cenário externo. Lucas Xavier, head da mesa de renda variável da AW Capital, destaca a competição por capital: "A alocação em renda variável no Brasil está competindo com ativos no exterior, aquecidos por investimentos em inteligência artificial e renda fixa americana, impulsionados pela postura mais dura do Federal Reserve (Fed) em relação à política monetária dos EUA". Para Dyego Galdino, CEO da Global 360 Invest, o comportamento do dólar, o ritmo de crescimento da China e os preços das commodities (como o petróleo) também serão determinantes para o desempenho do mercado brasileiro em 2027.',
+        ],
+      },
+      en: {
+        tag: 'Markets & B3 • Fiscal Policy',
+        title:
+          'Trabuco Effect: Analysts Project Ibovespa Above 200,000 Points in 2027 on Fiscal Adjustment',
+        summary:
+          'The appointment of the Bradesco executive to lead Brazil’s Ministry of Finance in Lula’s new term sparks market optimism, betting on a credible commitment to fiscal responsibility to unlock stock valuations and allow interest rate cuts.',
+        dateAuthor: 'Dec 02, 2026 • DinhEuro Editorial',
+        source:
+          'Reference sources: XP Investimentos and Itaú BBA reports; assessments from Bravomonte Capital, Forum Investimentos, Valor Investimentos, Banco Pine, AW Capital, and Global 360 Invest',
+        readingTime: '6 min read',
+        keywords: [
+          'trabuco effect ibovespa 2027',
+          'ibovespa above 200000 points fiscal',
+          'xp investimentos 205561 itau bba 195000',
+          'selic 13.75 brazil ipos 2027',
+          'luiz carlos trabuco finance ministry real rates',
+        ],
+        imageAlt:
+          'Equity desk analysts observing a 2027 Ibovespa projection chart above 200,000 points under fiscal adjustment and Luiz Carlos Trabuco at Finance',
+        fullContent: [
+          'By DinhEuro Editorial — Brazil’s benchmark Ibovespa index has the potential to rebound and approach—or even surpass—the historic 200,000-point mark starting next year. That consensus emerges from recent revisions by investment houses and evaluations from analysts consulted by DinhEuro, driven by a fundamental shift in the political and economic landscape.',
+          'Broad optimism across Brazilian financial markets carries a clear name: Luiz Carlos Trabuco. Confirmation last week that the current chairman of Bradesco’s Board of Directors will head the Ministry of Finance in President Luiz Inácio Lula da Silva’s fourth term was welcomed as an unmistakable signal of pragmatism.',
+          'For investors and strategists, choosing Trabuco—a figure widely respected across the financial sector and regarded as a guarantor of policy orthodoxy—supplies the political weight needed for a long-awaited fiscal adjustment. Market participants expect the incoming economic team to enact concrete measures curbing expenditure growth and stabilizing public debt, directly easing the U.S. dollar (USD/BRL) and opening a new window for structural Selic rate cuts.',
+          '## XP Leads Optimism With a 205,000-Point Base Case',
+          'XP Investimentos released a report this week revising upward its year-end 2027 projection for Brazil’s flagship equity index. According to the brokerage, its base-case target for late 2027 moved from 200,000 to 205,561 points—placing the Ibovespa very close to its all-time intraday peak of 209,000 points touched briefly after the first round of Brazil’s 2026 elections.',
+          'XP’s constructive forecast assumes a real interest rate of 7.4% per year in 2027, markedly below the current 9.49% level. At the extremes of its valuation sensitivity matrix, XP models two bounding paths:',
+          '• Bullish Scenario: With real interest rates falling to 6% per year, the Ibovespa could climb to 240,969 points.',
+          '• Bearish Scenario: With real interest rates holding at 8.5% per year, the benchmark index would pull back to 152,183 points.',
+          'Eduardo Velho, chief economist at Bravomonte Capital, likewise endorses a more ambitious fair-value target. “Under a fiscal adjustment scenario featuring robust structural measures starting next year, a 30% rally in the Ibovespa is plausible, taking the index toward 230,000 points,” he stated.',
+          'Among the policy steps required to unlock that level, Velho underscores reforms such as raising the minimum retirement age, delinking mandatory education and healthcare floors from rigid budget rules, ending automatic minimum-wage indexation, and trimming tax expenditures.',
+          'Bruno Perri, chief economist and founding partner at Forum Investimentos, also sees room for the Ibovespa to break back above 200,000 points, though he conditions that trajectory on the government unveiling a credible adjustment package, the depth of its measures, and smooth passage through Congress.',
+          '## The Selic Hurdle and Global Backdrop',
+          'Despite enthusiasm surrounding the incoming economic leadership, Itaú BBA retains a more measured stance. The institution lifted its year-end 2027 target from 185,000 to 195,000 points, citing a higher cost of capital amid softer global macroeconomic projections, slower GDP growth, sticky inflation, a firmer U.S. dollar, and still-elevated domestic interest rates.',
+          'The weight of Brazil’s benchmark policy rate on local equities remains a recurring focal point. Davi Lelis, partner at Valor Investimentos, notes that the Selic—currently at 13.75% following another hold by Copom—remains the Ibovespa’s fiercest headwind, drawing liquidity away from stocks and raising corporate borrowing costs.',
+          'Even so, Trabuco’s appointment alters expectations for the monetary path. “If the new team presents credible measures to slow debt growth as early as the first quarter of 2027, there will be room to discuss resuming rate cuts,” argues Cristiano Oliveira, director of economic research at Banco Pine. The incoming minister himself affirmed on Tuesday (December 1) that harmony between fiscal and monetary policy will be essential to support lower interest rates starting next year.',
+          'Should borrowing costs come down, analysts anticipate a revival in initial public offerings (IPOs) in 2027. Lelis estimates that if the Selic approaches 7% or 8% per year, Brazil could see vigorous IPO waves, notably across infrastructure, sanitation, energy, and financial services, while Bruno Perri also highlights agribusiness and defensive sectors as strong demand magnets.',
+          'Finally, strategists caution against overlooking external headwinds. Lucas Xavier, head of equities at AW Capital, points to global capital competition: “Equity allocation in Brazil is competing directly with foreign assets fueled by artificial intelligence investment and U.S. fixed income, supported by a firmer Federal Reserve stance.” For Dyego Galdino, CEO of Global 360 Invest, dollar direction, China’s growth pace, and commodity prices such as crude oil will also prove decisive for Brazilian equities in 2027.',
+        ],
+      },
+      es: {
+        tag: 'Mercados y B3 • Política Fiscal',
+        title:
+          'Efecto Trabuco: Analistas proyectan el Ibovespa por encima de 200 mil puntos en 2027 con ajuste fiscal',
+        summary:
+          'El nombramiento del ejecutivo de Bradesco para el Ministerio de Hacienda en el nuevo gobierno de Lula despierta optimismo en el mercado, que apuesta por un compromiso creíble con la responsabilidad fiscal para destrabar el valor de la bolsa y permitir la caída de las tasas.',
+        dateAuthor: '02/12/2026 • Redacción DinhEuro',
+        source:
+          'Fuentes de referencia: Informes de XP Investimentos e Itaú BBA; evaluaciones de Bravomonte Capital, Forum Investimentos, Valor Investimentos, Banco Pine, AW Capital y Global 360 Invest',
+        readingTime: '6 min',
+        keywords: [
+          'efecto trabuco ibovespa 2027',
+          'ibovespa sobre 200 mil puntos ajuste fiscal',
+          'xp investimentos 205561 itau bba 195 mil',
+          'selic 13,75 ipos 2027 bolsa brasil',
+          'luiz carlos trabuco hacienda tasas reales',
+        ],
+        imageAlt:
+          'Analistas en mesa de operaciones observando una proyección del Ibovespa para 2027 sobre 200 mil puntos ante el escenario de ajuste fiscal y Luiz Carlos Trabuco en Hacienda',
+        fullContent: [
+          'Por Redacción DinhEuro — El Ibovespa tiene potencial para volver a subir y acercarse —o incluso superar— la marca histórica de los 200 mil puntos a partir del próximo año. Ese es el consenso que emerge de las recientes revisiones de casas de inversión y de las evaluaciones de analistas consultados por DinhEuro, impulsado por un giro relevante en el escenario político-económico.',
+          'El optimismo generalizado en el mercado financiero brasileño tiene nombre y apellido: Luiz Carlos Trabuco. La confirmación del actual presidente del Consejo de Administración de Bradesco para encabezar el Ministerio de Hacienda en el cuarto mandato del presidente Luiz Inácio Lula da Silva, anunciada la última semana, fue recibida como una señal clara de pragmatismo.',
+          'Para inversores y analistas, la elección de Trabuco —una figura respetada por el sector financiero y vista como garante de la ortodoxia— aporta el respaldo necesario para el esperado ajuste fiscal. La expectativa es que el nuevo equipo económico adopte medidas concretas para contener el avance del gasto y estabilizar la deuda pública, favoreciendo una caída del dólar (USD/BRL) y abriendo una nueva ventana de recortes estructurales en la tasa Selic.',
+          '## XP lidera el optimismo con escenario base de 205 mil puntos',
+          'XP Investimentos publicó esta semana un informe que revisó al alza su proyección para el principal índice bursátil brasileño en 2027. Según la entidad, el escenario base para el cierre de 2027 pasó de 200 mil a 205.561 puntos, ubicando al Ibovespa muy cerca de su máximo histórico de 209 mil puntos alcanzado tras la primera vuelta electoral de 2026.',
+          'La estimación optimista de XP contempla una tasa de interés real del 7,4% anual en 2027, muy por debajo del 9,49% actual. En los extremos de su análisis de sensibilidad, XP trabaja con dos rangos:',
+          '• Escenario Optimista: Con tasas reales del 6% anual, el Ibovespa podría alcanzar los 240.969 puntos.',
+          '• Escenario Pesimista: Con tasas reales del 8,5% anual, el índice retrocedería hasta 152.183 puntos.',
+          'Eduardo Velho, economista jefe de Bravomonte Capital, también respalda una meta más ambiciosa. «En un escenario de ajuste fiscal con medidas estructurales sólidas a partir del año próximo, una valorización del 30% del Ibovespa resulta plausible, llevando el índice hacia los 230 mil puntos», afirmó.',
+          'Entre las medidas indispensables para alcanzar ese nivel, Velho subraya reformas como elevar la edad mínima de jubilación, desvincular del presupuesto los pisos de gasto en educación y salud, desindexar el salario mínimo y recortar incentivos tributarios.',
+          'Bruno Perri, economista jefe y socio fundador de Forum Investimentos, coincide en la posibilidad de que el Ibovespa supere nuevamente los 200 mil puntos, pero condiciona ese movimiento a la presentación de un paquete fiscal creíble, al alcance de las medidas y a su trámite en el Congreso.',
+          '## El desafío de la Selic y el frente externo',
+          'Aunque predomina el entusiasmo con la nueva conducción económica, Itaú BBA mantiene una postura más conservadora y elevó su precio objetivo para finales de 2027 de 185 mil a 195 mil puntos. Esa cautela responde al mayor costo de capital ante perspectivas globales más exigentes, menor crecimiento del PIB, inflación persistente, dólar firme y tasas aún elevadas.',
+          'El peso de la tasa básica sobre la bolsa es un punto de atención constante. Davi Lelis, socio de Valor Investimentos, advierte que la Selic —ubicada en 13,75% tras la última decisión del Copom— sigue siendo el principal adversario del Ibovespa al drenar liquidez y encarecer el crédito corporativo.',
+          'Aun así, la designación de Trabuco modifica el horizonte monetario. «Si el nuevo equipo presenta medidas creíbles para frenar el crecimiento de la deuda ya en el primer trimestre de 2027, habrá espacio para discutir la reanudación de los recortes», señala Cristiano Oliveira, director de investigación económica de Banco Pine. El propio futuro ministro afirmó este martes (1º) que la sintonía entre las políticas fiscal y monetaria será esencial para respaldar menores tasas desde el próximo año.',
+          'De concretarse un ciclo de descenso de tasas, los especialistas anticipan una reactivación de las ofertas públicas iniciales (IPOs) en 2027. Lelis proyecta que, con una Selic cercana al 7% u 8% anual, podrían verse fuertes rondas de IPOs en infraestructura, saneamiento, energía y servicios financieros, mientras Bruno Perri destaca el potencial del complejo agroindustrial y los sectores defensivos.',
+          'Por último, los analistas subrayan los riesgos externos. Lucas Xavier, responsable de renta variable en AW Capital, resalta la competencia por flujos: «La renta variable en Brasil compite con activos en el exterior impulsados por inversiones en inteligencia artificial y renta fija estadounidense ante una postura más firme de la Reserva Federal». Para Dyego Galdino, CEO de Global 360 Invest, el desempeño del dólar, el ritmo de crecimiento de China y los precios de materias primas como el petróleo también serán determinantes en 2027.',
+        ],
+      },
+    },
+  },
+  {
     id: 'pib-brasil-recua-3-trimestre-2026-juros-cambio-copom',
     isoDate: '2026-12-02',
     imageUrl: '/assets/aistudio/image_1ef270d8.png',
