@@ -146,6 +146,12 @@ export const NewsArticleDetailView: React.FC<NewsArticleDetailViewProps> = ({ sl
   }
 
   const loc = article.translations[lang] || article.translations.pt;
+  const normalizedSource = (loc.source || '')
+    .replace(
+      /^\s*(?:fontes?\s+de\s+refer[êe]ncia|reference\s+sources?|fuentes?\s+de\s+referencia)\s*:\s*/i,
+      ''
+    )
+    .trim();
 
   return (
     <div className="max-w-5xl mx-auto pb-12 space-y-8 animate-in fade-in duration-200">
@@ -235,7 +241,7 @@ export const NewsArticleDetailView: React.FC<NewsArticleDetailViewProps> = ({ sl
                   <strong className="text-[#0F172A] dark:text-slate-200 font-semibold">
                     {insightsCopy.sourceLabel}:
                   </strong>{' '}
-                  {loc.source}
+                  {normalizedSource}
                 </span>
               </span>
             </div>
