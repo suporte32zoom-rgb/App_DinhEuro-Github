@@ -60,6 +60,94 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'euro-hoje-forum-mercosul-uniao-europeia-leiloes-bc-2026',
+    isoDate: '2026-12-02',
+    imageUrl: '/assets/aistudio/image_d95b9f70.png',
+    translations: {
+      pt: {
+        tag: 'Câmbio EUR/BRL & Eixo UE–Mercosul',
+        title:
+          'Euro hoje (02/12): moeda opera a R$ 6,04 com Fórum Mercosul–União Europeia e leilões do BC no radar',
+        summary:
+          'Divisa europeia recua diante do real em meio à atuação do Banco Central no câmbio e à abertura do encontro de negócios entre os dois blocos no Uruguai.',
+        dateAuthor: '02/12/2026 • Redação DinhEuro',
+        source:
+          'Banco Central do Brasil (leilões de linha), cotações de câmbio comercial EUR/BRL e USD/BRL, índice DXY e 1º Fórum Empresarial Mercosul–União Europeia (Punta del Este)',
+        readingTime: '4 min',
+        keywords: [
+          'euro hoje 02 dezembro 2026 r$ 6,04',
+          'forum empresarial mercosul uniao europeia punta del este',
+          'leiloes de linha banco central 2 bilhoes',
+          'dolar comercial r$ 5,57 dxy 104,87',
+          'eliminacao tarifas 92 por cento mercosul 2027',
+        ],
+        imageAlt:
+          'Painel do 1º Fórum Empresarial Mercosul–União Europeia em Punta del Este sobre oportunidades de comércio e investimento em 2 de dezembro de 2026, com delegação brasileira da CNI na plateia',
+        fullContent: [
+          'O euro comercial opera em leve queda nesta quarta-feira (2), negociado na faixa de R$ 6,04 (variação de -0,54%), acompanhando o movimento de ajuste cambial no mercado doméstico após ter aberto o pregão próximo de R$ 6,07. No mesmo horário, o dólar comercial também cede terreno frente ao real, cotado ao redor de R$ 5,57 a R$ 5,58 (-0,32%), mesmo com a valorização da moeda americana no exterior (índice DXY aos 104,87 pontos).',
+          '## Leilões do Banco Central e liquidez em dezembro',
+          'O alívio nas cotações ocorre após o Banco Central anunciar a oferta de até US$ 2 bilhões em dois leilões de linha para garantir liquidez no mercado de câmbio neste início de dezembro. A atuação mitiga pressões sazonais típicas de fechamento de balanços e remessas corporativas de fim de ano.',
+          '## 1º Fórum Empresarial Mercosul–União Europeia em Punta del Este',
+          'No front externo, mais de 500 empresários e autoridades econômicas se reúnem em Punta del Este, no Uruguai, para o 1º Fórum Empresarial Mercosul–União Europeia. Em vigor provisório desde maio de 2026, o acordo comercial prevê a eliminação de tarifas para 92% das exportações do Mercosul — cerca de US$ 61 bilhões —, consolidando o corredor Brasil–Zona do Euro como vetor estratégico de fluxo cambial para 2027.',
+        ],
+      },
+      en: {
+        tag: 'EUR/BRL FX & EU–Mercosur Axis',
+        title:
+          'Euro Today (Dec 2): Currency Trades at R$ 6.04 With Mercosur–EU Forum and Central Bank Auctions in Focus',
+        summary:
+          'The European currency retreats against the Brazilian real amid Central Bank FX liquidity operations and the opening of the bi-regional business summit in Uruguay.',
+        dateAuthor: 'Dec 02, 2026 • DinhEuro Editorial',
+        source:
+          'Central Bank of Brazil (FX credit line auctions), EUR/BRL and USD/BRL commercial rates, DXY index, and 1st Mercosur–European Union Business Forum (Punta del Este)',
+        readingTime: '4 min read',
+        keywords: [
+          'euro today dec 2 2026 r$ 6.04',
+          'mercosur eu business forum punta del este',
+          'brazil central bank 2 billion fx line auctions',
+          'usd brl 5.57 dxy 104.87',
+          'eu mercosur tariff elimination 92 percent 2027',
+        ],
+        imageAlt:
+          'Panel at the 1st Mercosur–European Union Business Forum in Punta del Este on trade and investment opportunities on December 2, 2026, with the Brazilian CNI delegation in attendance',
+        fullContent: [
+          'Commercial EUR/BRL trades slightly lower on Wednesday (Dec 2) around R$ 6.04 (-0.54%), tracking domestic FX adjustments after opening near R$ 6.07. Simultaneously, commercial USD/BRL softens to R$ 5.57–5.58 (-0.32%) even as the U.S. dollar strengthens globally with the DXY index at 104.87 points.',
+          '## Central Bank line auctions ease year-end liquidity pressure',
+          'The relief across currency desks follows the Central Bank of Brazil’s announcement of up to US$ 2 billion across two FX line auctions to reinforce early-December market liquidity and smooth seasonal corporate remittance flows.',
+          '## 1st Mercosur–EU Business Forum opens in Punta del Este',
+          'In Uruguay, over 500 executives and economic officials convene for the 1st Mercosur–European Union Business Forum. Operating under provisional application since May 2026, the accord eliminates tariffs on 92% of Mercosur exports—roughly US$ 61 billion—anchoring Brazil–Eurozone FX inflows heading into 2027.',
+        ],
+      },
+      es: {
+        tag: 'Cambio EUR/BRL y Eje UE–Mercosur',
+        title:
+          'Euro hoy (02/12): la moneda opera a R$ 6,04 con el Foro Mercosur–UE y subastas del Banco Central en foco',
+        summary:
+          'La divisa europea retrocede frente al real brasileño en medio de la intervención cambiaria del Banco Central y la apertura del encuentro empresarial birregional en Uruguay.',
+        dateAuthor: '02/12/2026 • Redacción DinhEuro',
+        source:
+          'Banco Central de Brasil (subastas de línea cambiaria), cotizaciones comerciales EUR/BRL y USD/BRL, índice DXY y 1º Foro Empresarial Mercosur–Unión Europea (Punta del Este)',
+        readingTime: '4 min',
+        keywords: [
+          'euro hoy 02 diciembre 2026 r$ 6,04',
+          'foro empresarial mercosur union europea punta del este',
+          'subastas linea banco central brasil 2 mil millones',
+          'dolar comercial r$ 5,57 dxy 104,87',
+          'eliminacion aranceles 92 por ciento mercosur 2027',
+        ],
+        imageAlt:
+          'Panel del 1º Foro Empresarial Mercosur–Unión Europea en Punta del Este sobre oportunidades de comercio e inversión el 2 de diciembre de 2026, con la delegación brasileña de la CNI en el auditorio',
+        fullContent: [
+          'El euro comercial opera con leve baja este miércoles (2), negociado en torno a R$ 6,04 (-0,54%), acompañando el ajuste cambiario doméstico tras abrir cerca de R$ 6,07. En paralelo, el dólar comercial también cede frente al real hacia R$ 5,57–5,58 (-0,32%), pese al fortalecimiento global reflejado en un índice DXY de 104,87 puntos.',
+          '## Subastas del Banco Central refuerzan la liquidez de diciembre',
+          'La distensión cambiaria llega tras anunciar el Banco Central la oferta de hasta US$ 2.000 millones en dos subastas de línea con pacto de recompra para asegurar liquidez a comienzos de diciembre frente a remesas corporativas estacionales.',
+          '## 1º Foro Empresarial Mercosur–Unión Europea en Punta del Este',
+          'Más de 500 empresarios y autoridades económicas se reúnen en Punta del Este, Uruguay, en el 1º Foro Empresarial Mercosur–UE. En aplicación provisional desde mayo de 2026, el tratado elimina aranceles para el 92% de las exportaciones del Mercosur —unos US$ 61.000 millones—, consolidando el flujo cambiario Brasil–Eurozona hacia 2027.',
+        ],
+      },
+    },
+  },
+  {
     id: 'efeito-trabuco-ibovespa-200-mil-pontos-2027-ajuste-fiscal',
     isoDate: '2026-12-02',
     imageUrl: '/assets/aistudio/image_14f4bd19.png',

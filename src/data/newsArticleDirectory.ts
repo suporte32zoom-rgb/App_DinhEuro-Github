@@ -138,7 +138,13 @@ function detectTopicBucket(article: PublishedNewsArticle): TopicBucket {
   if (id.includes('cambio-comercial') || id.includes('aladi')) return 'fx_trade';
   if (id.includes('b3-commodities')) return 'b3_commodities';
   if (id.includes('drex')) return 'digital_drex';
-  if (id.includes('mercosul-ue') || id.includes('ue-mercosul')) return 'mercosur_eu';
+  if (
+    id.includes('mercosul-ue') ||
+    id.includes('ue-mercosul') ||
+    id.includes('mercosul-uniao-europeia')
+  ) {
+    return 'mercosur_eu';
+  }
   if (id.includes('nvidia') || id.includes('anthropic')) return 'tech_ai';
   if (id.includes('cop31')) return 'climate_energy';
   if (id.includes('coinbase') || id.includes('deribit')) return 'crypto_infra';
