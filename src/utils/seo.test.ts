@@ -158,7 +158,9 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   );
   assert.ok(source.includes('export const MAX_DAILY_INSIGHTS = 12;'));
   const idMatches = source.match(/^\s+id:\s*'[^']+',/gm) || [];
-  assert.equal(idMatches.length, 23);
+  assert.equal(idMatches.length, 24);
+  assert.ok(source.includes("id: 'eua-servicos-aceleram-novembro-ism-55-8-fed-2026'"));
+  assert.ok(source.includes("imageUrl: '/assets/aistudio/image_42070b15.png'"));
   assert.ok(source.includes("id: 'ppi-zona-do-euro-sobe-13-1-outubro-energia-bce-2026'"));
   assert.ok(source.includes("imageUrl: '/assets/aistudio/image_a22c60fa.png'"));
   assert.ok(
@@ -229,8 +231,9 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   assert.ok(newsViewSource.includes('tNews.editorialCriteria.title'));
 
   const { NEWS_EDITORIAL_ARTICLES } = await import('../data/newsEditorialArticles.ts');
-  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 20);
+  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 21);
   const expectedNewsIds = [
+    'eua-servicos-aceleram-novembro-ism-55-8-fed-2026',
     'ppi-zona-do-euro-sobe-13-1-outubro-energia-bce-2026',
     'conselho-mercosul-uniao-europeia-montevideu-cambio-exportacoes-2026',
     'euro-hoje-forum-mercosul-uniao-europeia-leiloes-bc-2026',
@@ -1041,7 +1044,11 @@ test('dedicated /noticias/:slug article pages replace modal triggers with full-p
   const { extractNewsArticleSlug } = await import('../context/MarketContext.tsx');
   const { syncArticleHeadMetadata } = await import('./seo.ts');
 
-  assert.equal(PUBLISHED_ARTICLES.length, 27);
+  assert.equal(PUBLISHED_ARTICLES.length, 28);
+  assert.equal(
+    extractNewsArticleSlug('/noticias/eua-servicos-aceleram-novembro-ism-55-8-fed-2026/'),
+    'eua-servicos-aceleram-novembro-ism-55-8-fed-2026'
+  );
   assert.equal(
     extractNewsArticleSlug('/noticias/ppi-zona-do-euro-sobe-13-1-outubro-energia-bce-2026/'),
     'ppi-zona-do-euro-sobe-13-1-outubro-energia-bce-2026'

@@ -132,7 +132,9 @@ function detectTopicBucket(article: PublishedNewsArticle): TopicBucket {
     id.includes('selic-focus') ||
     id.includes('pib-brasil') ||
     id.includes('copom') ||
-    id.includes('ppi-zona-do-euro')
+    id.includes('ppi-zona-do-euro') ||
+    id.includes('ism-55-8') ||
+    id.includes('fed-2026')
   ) {
     return 'monetary_rates';
   }

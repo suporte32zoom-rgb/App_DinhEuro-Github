@@ -60,6 +60,91 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'eua-servicos-aceleram-novembro-ism-55-8-fed-2026',
+    isoDate: '2026-12-03',
+    imageUrl: '/assets/aistudio/image_42070b15.png',
+    translations: {
+      pt: {
+        tag: 'EUA & Federal Reserve',
+        title:
+          'Setor de serviços dos EUA acelera em novembro com forte alta em novos pedidos; índice ISM sobe para 55,8',
+        summary:
+          'Principal motor da maior economia do mundo registra expansão pelo 11º mês consecutivo, impulsionado por demanda robusta e investimentos, embora contratação de mão de obra mostre sinais de fadiga.',
+        dateAuthor: '03/12/2026 • Redação DinhEuro',
+        source: 'Institute for Supply Management (ISM), Reuters e agências internacionais',
+        readingTime: '4 min',
+        keywords: [
+          'ism servicos eua novembro 55,8',
+          'novos pedidos eua 61,9 maxima cinco anos',
+          'emprego servicos eua 48,9 contracao',
+          'federal reserve juros 4,00 4,25 por cento',
+          'usd brl dolar hoje economia americana 2026',
+        ],
+        imageAlt:
+          'Painel editorial do DinhEuro com cena de executivos em centro financeiro nos Estados Unidos e indicadores de novembro: Índice ISM em 55,8, Novos Pedidos em 61,9 e Emprego em 48,9',
+        fullContent: [
+          'WASHINGTON — A atividade no setor de serviços dos Estados Unidos acelerou em novembro, alcançando o 11º mês consecutivo de expansão. O PMI não manufatureiro do Institute for Supply Management (ISM) subiu para 55,8, superando os 54,5 de outubro e a projeção de estabilidade do consenso de mercado.',
+          '## Novos pedidos atingem máxima em quase cinco anos',
+          'O subíndice de novos pedidos saltou de 55,9 para 61,9, maior nível desde dezembro de 2021, sustentado por recomposição de estoques, consumo doméstico firme e investimentos corporativos ligados à inteligência artificial. Após o PIB anualizado de 4,3% no terceiro trimestre, os preços pagos recuaram de 73,0 para 68,5, embora tarifas e tensões geopolíticas sigam no radar.',
+          '## Contratação recua para 48,9 e amplia dilema do Fed',
+          'Na ponta do trabalho, o índice de emprego caiu de 51,4 para 48,9, entrando em território de contração abaixo de 50. Mesmo assim, a força da demanda sustenta expectativas de que a inflação siga acima de 2% no próximo ano e reforça apostas de alta de 0,25 ponto percentual pelo Federal Reserve na próxima semana, para a faixa de 4,00% a 4,25%.',
+        ],
+      },
+      en: {
+        tag: 'United States & Federal Reserve',
+        title:
+          'US Services Sector Accelerates in November on Surge in New Orders; ISM Index Climbs to 55.8',
+        summary:
+          'The main engine of the world’s largest economy expands for an 11th straight month on strong demand and corporate investment, even as hiring shows signs of fatigue.',
+        dateAuthor: 'Dec 03, 2026 • DinhEuro Editorial',
+        source: 'Institute for Supply Management (ISM), Reuters, and international wire agencies',
+        readingTime: '4 min read',
+        keywords: [
+          'us ism services november 55.8',
+          'us new orders 61.9 five year high',
+          'us services employment 48.9 contraction',
+          'federal reserve interest rates 4.00 4.25 percent',
+          'usd brl dollar macro us economy 2026',
+        ],
+        imageAlt:
+          'DinhEuro editorial visual featuring a US financial district street scene and November metrics: ISM Index at 55.8, New Orders at 61.9, and Employment at 48.9',
+        fullContent: [
+          'WASHINGTON — Activity in the U.S. services sector accelerated notably in November, marking its 11th consecutive month of expansion. The Institute for Supply Management (ISM) non-manufacturing PMI rose to 55.8 from 54.5 in October, beating consensus expectations for an unchanged reading.',
+          '## New orders hit a nearly five-year peak',
+          'The new orders sub-index surged from 55.9 to 61.9—its highest level since December 2021—buoyed by inventory restocking, resilient household demand, and AI-driven capital spending following 4.3% annualized Q3 GDP growth. Meanwhile, the prices paid gauge eased from 73.0 to 68.5, though tariff and geopolitical cost pressures linger.',
+          '## Employment slips to 48.9, sharpening the Fed’s dilemma',
+          'In contrast, the services employment index dropped from 51.4 to 48.9, crossing back below the 50 threshold into contraction. Still, robust demand keeps inflation projected above 2% next year and reinforces consensus calls for a 25-basis-point Federal Reserve rate hike next week to a 4.00%–4.25% range.',
+        ],
+      },
+      es: {
+        tag: 'EE. UU. y Reserva Federal',
+        title:
+          'El sector servicios de EE. UU. acelera en noviembre con fuerte alza en nuevos pedidos; el índice ISM sube a 55,8',
+        summary:
+          'El principal motor de la mayor economía mundial encadena su 11.º mes seguido de expansión impulsado por la demanda y la inversión, aunque la contratación muestra señales de fatiga.',
+        dateAuthor: '03/12/2026 • Redacción DinhEuro',
+        source: 'Institute for Supply Management (ISM), Reuters y agencias internacionales',
+        readingTime: '4 min',
+        keywords: [
+          'ism servicios eeuu noviembre 55,8',
+          'nuevos pedidos eeuu 61,9 maximo cinco anos',
+          'empleo servicios eeuu 48,9 contraccion',
+          'reserva federal tasas interes 4,00 4,25',
+          'usd brl dolar economia estadounidense 2026',
+        ],
+        imageAlt:
+          'Panel editorial de DinhEuro con escena financiera en Estados Unidos e indicadores de noviembre: Índice ISM en 55,8, Nuevos Pedidos en 61,9 y Empleo en 48,9',
+        fullContent: [
+          'WASHINGTON — La actividad del sector servicios en Estados Unidos aceleró en noviembre y sumó 11 meses consecutivos de expansión. El PMI no manufacturero del Institute for Supply Management (ISM) subió a 55,8 desde 54,5 en octubre, superando la previsión de estabilidad del consenso.',
+          '## Los nuevos pedidos alcanzan máximo en casi cinco años',
+          'El subíndice de nuevos pedidos saltó de 55,9 a 61,9 —su mayor nivel desde diciembre de 2021—, impulsado por la reposición de inventarios, el consumo interno y la inversión corporativa en inteligencia artificial tras el PIB anualizado del 4,3% en el tercer trimestre. Los precios pagados cedieron de 73,0 a 68,5, aunque persisten riesgos arancelarios y geopolíticos.',
+          '## El empleo retrocede a 48,9 y agudiza el dilema de la Fed',
+          'En el mercado laboral, el indicador de empleo cayó de 51,4 a 48,9, entrando en zona de contracción por debajo de 50. Aun así, la fortaleza de la demanda respalda proyecciones de inflación superior al 2% el próximo año y refuerza expectativas de un alza de 25 puntos básicos por parte de la Reserva Federal la próxima semana, al rango de 4,00%–4,25%.',
+        ],
+      },
+    },
+  },
+  {
     id: 'ppi-zona-do-euro-sobe-13-1-outubro-energia-bce-2026',
     isoDate: '2026-12-03',
     imageUrl: '/assets/aistudio/image_a22c60fa.png',

@@ -13,6 +13,113 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'eua-servicos-aceleram-novembro-ism-55-8-fed-2026',
+    isoDate: '2026-12-03',
+    imageUrl: '/assets/aistudio/image_42070b15.png',
+    categories: ['Macro & Bancos Centrais', 'Macro & Câmbio', 'Mercados & B3'],
+    translations: {
+      pt: {
+        tag: 'EUA & Federal Reserve',
+        title:
+          'Setor de serviços dos EUA acelera em novembro com forte alta em novos pedidos; índice ISM sobe para 55,8',
+        summary:
+          'Principal motor da maior economia do mundo registra expansão pelo 11º mês consecutivo, impulsionado por demanda robusta e investimentos, embora contratação de mão de obra mostre sinais de fadiga.',
+        dateAuthor: '03/12/2026 • Redação DinhEuro',
+        source: 'Institute for Supply Management (ISM), Reuters e agências internacionais',
+        readingTime: '5 min',
+        keywords: [
+          'ism servicos eua novembro 55,8',
+          'novos pedidos 61,9 dezembro 2021',
+          'emprego servicos 48,9 contracao',
+          'precos pagos 68,5 federal reserve',
+          'taxa de juros fed 4,00 4,25 por cento',
+        ],
+        imageAlt:
+          'Painel editorial do DinhEuro com cena de executivos em centro financeiro nos Estados Unidos e indicadores de novembro: Índice ISM em 55,8, Novos Pedidos em 61,9 e Emprego em 48,9',
+        fullContent: [
+          'WASHINGTON — A atividade no setor de serviços dos Estados Unidos, o principal motor da maior economia do mundo, acelerou de forma expressiva em novembro. O avanço foi impulsionado por um salto no volume de novos pedidos, que atingiram o maior patamar em quase cinco anos, conforme apontam os dados do Instituto de Gestão de Fornecimento (ISM) divulgados nesta quinta-feira (3).',
+          'O Índice de Gerentes de Compras (PMI) não manufatureiro do ISM subiu para 55,8 no mês passado, superando o registro de 54,5 de outubro. O resultado surpreendeu o mercado financeiro e economistas, que previam estabilidade no indicador em 54,5. Na metodologia da pesquisa, leituras acima de 50 pontos indicam expansão do setor, que responde por mais de dois terços do Produto Interno Bruto (PIB) americano.',
+          'Com o resultado positivo, o setor de serviços americano completa uma sequência de 11 meses consecutivos de crescimento, consolidando o ritmo forte da economia dos EUA no quarto trimestre.',
+          '## Demanda aquecida e pressão nos investimentos',
+          'O grande destaque do relatório de novembro foi a disparada do subíndice de novos pedidos recebidos pelas empresas de serviços. O indicador saltou de 55,9 para 61,9 — a leitura mais forte desde dezembro de 2021. Executivos ouvidos pela pesquisa atribuíram o fôlego à recomposição estratégica de estoques e a uma demanda de consumo que segue resiliente.',
+          'A economia americana continua se mostrando imune a maiores desacelerações, apoiada pelo forte investimento corporativo em inteligência artificial e por incentivos econômicos recentes. No terceiro trimestre, o PIB dos Estados Unidos já havia crescido a uma taxa anualizada de 4,3%. A demanda externa por serviços americanos também mostrou vigor, contribuindo para a expansão geral.',
+          'No front operacional, a eficiência das cadeias de suprimento melhorou, com entregas de fornecedores mais rápidas que em outubro. Já o indicador de preços pagos pelas empresas por insumos desacelerou de 73,0 em outubro para 68,5 em novembro. A moderação recente no preço do petróleo e de insumos industriais aliviou parte dos custos, apesar de tensões geopolíticas e tarifas de importação ainda manterem os preços em patamar elevado.',
+          '## Alerta no mercado de trabalho e o dilema do Fed',
+          'Apesar do otimismo com a demanda e as encomendas futuras, o relatório trouxe um sinal misto sobre a geração de vagas. O índice de emprego no setor de serviços recuou para 48,9 em novembro, ante 51,4 em outubro, voltando ao território de contração (abaixo de 50). O dado indica cautela das companhias em ampliar folhas de pagamento diante de custos trabalhistas elevados e ganhos de eficiência operacional.',
+          'O cenário de atividade aquecida combinada com um mercado de trabalho que dá sinais pontuais de moderação coloca o Federal Reserve (Fed, o banco central americano) diante de uma decisão sensível. Com a inflação projetada para permanecer acima da meta oficial de 2% no próximo ano devido à demanda firme e ao impacto de tarifas comerciais, cresce a pressão sobre a autoridade monetária.',
+          'O consenso no mercado financeiro aponta que o Fed deve elevar a sua taxa básica de juros em 0,25 ponto percentual já na reunião da próxima semana, levando os juros para a faixa entre 4,00% e 4,25% ao ano — movimento que alguns economistas acreditam que pode ser seguido por novas elevações no início de 2027 para conter o superaquecimento da economia.',
+          'Para o mercado brasileiro e os pares cambiais USD/BRL e EUR/USD, um ciclo monetário americano mais restritivo reforça a atratividade dos rendimentos do Tesouro dos Estados Unidos, exigindo atenção redobrada sobre o diferencial de juros frente à Selic e o fluxo de capitais para ativos de mercados emergentes.',
+        ],
+      },
+      en: {
+        tag: 'United States & Federal Reserve',
+        title:
+          'US Services Sector Accelerates in November on Surge in New Orders; ISM Index Climbs to 55.8',
+        summary:
+          'The main engine of the world’s largest economy expands for an 11th straight month on strong demand and corporate investment, even as hiring shows signs of fatigue.',
+        dateAuthor: 'Dec 03, 2026 • DinhEuro Editorial',
+        source: 'Institute for Supply Management (ISM), Reuters, and international wire agencies',
+        readingTime: '5 min read',
+        keywords: [
+          'us ism services november 55.8',
+          'new orders 61.9 december 2021 high',
+          'services employment 48.9 contraction',
+          'prices paid 68.5 federal reserve',
+          'fed funds rate 4.00 4.25 percent',
+        ],
+        imageAlt:
+          'DinhEuro editorial visual featuring a US financial district street scene and November metrics: ISM Index at 55.8, New Orders at 61.9, and Employment at 48.9',
+        fullContent: [
+          'WASHINGTON — Activity in the United States services sector, the primary engine of the world’s largest economy, accelerated sharply in November. Growth was propelled by a jump in new orders to their strongest level in nearly five years, according to data released Thursday (December 3) by the Institute for Supply Management (ISM).',
+          'The ISM non-manufacturing Purchasing Managers’ Index (PMI) climbed to 55.8 last month, surpassing October’s reading of 54.5. The outcome surprised financial markets and economists, who had largely projected the gauge to hold steady at 54.5. Under the survey’s methodology, readings above 50 indicate expansion across a sector that accounts for more than two-thirds of U.S. Gross Domestic Product (GDP).',
+          'With this latest advance, the American services industry extended its expansion streak to 11 consecutive months, underscoring resilient momentum across the U.S. economy during the fourth quarter.',
+          '## Robust Demand and Investment Momentum',
+          'The standout feature of the November report was the sharp acceleration in the new orders sub-index received by service providers. The gauge surged from 55.9 to 61.9—its highest reading since December 2021. Surveyed executives attributed the pickup to strategic inventory restocking alongside household consumption demand that continues to show durability.',
+          'The U.S. economy continues to resist broader slowdowns, supported by heavy corporate capital expenditure in artificial intelligence and recent economic incentives. In the third quarter, U.S. GDP had already expanded at an annualized pace of 4.3%. Foreign demand for U.S. services also strengthened, adding further support to headline activity.',
+          'On the operational side, supply-chain efficiency improved, with supplier deliveries arriving faster than in October. Meanwhile, the gauge tracking prices paid by businesses for inputs moderated from 73.0 in October to 68.5 in November. Recent pullbacks in crude oil and industrial commodities alleviated some input pressure, even as geopolitical tensions and import tariffs keep overall price levels elevated.',
+          '## Labor Market Caution and the Fed’s Dilemma',
+          'Despite optimism around order books and end demand, the survey delivered a mixed signal on hiring. The services employment index fell to 48.9 in November from 51.4 in October, slipping back into contraction territory below 50. The decline points to corporate caution toward expanding payrolls amid elevated labor expenses and ongoing operational efficiency gains.',
+          'This combination of brisk output growth and selective cooling in hiring leaves the Federal Reserve facing a delicate policy calibration. With inflation projected to stay above the central bank’s official 2% target next year due to resilient demand and trade tariff pass-through, pressure on policymakers is intensifying.',
+          'Financial market consensus points to a 25-basis-point interest-rate increase by the Fed at next week’s policy meeting, lifting the target range to 4.00%–4.25% annually—a step some economists warn could be followed by additional tightening in early 2027 to curb overheating.',
+          'For global FX markets and pairs such as USD/BRL and EUR/USD, a firmer U.S. rate trajectory bolsters Treasury yield appeal, keeping investors focused on interest-rate differentials and capital flows into emerging markets.',
+        ],
+      },
+      es: {
+        tag: 'EE. UU. y Reserva Federal',
+        title:
+          'El sector servicios de EE. UU. acelera en noviembre con fuerte alza en nuevos pedidos; el índice ISM sube a 55,8',
+        summary:
+          'El principal motor de la mayor economía mundial encadena su 11.º mes seguido de expansión impulsado por la demanda y la inversión, aunque la contratación muestra señales de fatiga.',
+        dateAuthor: '03/12/2026 • Redacción DinhEuro',
+        source: 'Institute for Supply Management (ISM), Reuters y agencias internacionales',
+        readingTime: '5 min',
+        keywords: [
+          'ism servicios eeuu noviembre 55,8',
+          'nuevos pedidos 61,9 diciembre 2021',
+          'empleo servicios 48,9 contraccion',
+          'precios pagados 68,5 reserva federal',
+          'tasa interes fed 4,00 4,25 por ciento',
+        ],
+        imageAlt:
+          'Panel editorial de DinhEuro con escena financiera en Estados Unidos e indicadores de noviembre: Índice ISM en 55,8, Nuevos Pedidos en 61,9 y Empleo en 48,9',
+        fullContent: [
+          'WASHINGTON — La actividad en el sector servicios de Estados Unidos, principal motor de la mayor economía del mundo, aceleró de forma notable en noviembre. El avance estuvo impulsado por un salto en el volumen de nuevos pedidos, que alcanzó su mayor nivel en casi cinco años, según datos divulgados este jueves (3) por el Institute for Supply Management (ISM).',
+          'El Índice de Gerentes de Compras (PMI) no manufacturero del ISM subió a 55,8 el mes pasado, superando la marca de 54,5 registrada en octubre. El resultado sorprendió al mercado financiero y a los economistas, que preveían estabilidad en 54,5. En la metodología de la encuesta, lecturas superiores a 50 puntos indican expansión en un segmento que representa más de dos tercios del Producto Interno Bruto (PIB) estadounidense.',
+          'Con este desempeño positivo, el sector servicios de EE. UU. encadena 11 meses consecutivos de crecimiento, consolidando un ritmo sólido de la actividad durante el cuarto trimestre.',
+          '## Demanda firme e impulso inversor',
+          'El gran protagonista del informe de noviembre fue el repunte del subíndice de nuevos pedidos recibidos por las empresas de servicios. El indicador saltó de 55,9 a 61,9, su lectura más elevada desde diciembre de 2021. Los directivos consultados atribuyeron este dinamismo a la reposición estratégica de inventarios y a una demanda de consumo que continúa mostrando resiliencia.',
+          'La economía estadounidense sigue resistiendo una desaceleración más profunda, respaldada por la fuerte inversión corporativa en inteligencia artificial y por estímulos económicos recientes. En el tercer trimestre, el PIB de Estados Unidos ya había crecido a una tasa anualizada del 4,3%. La demanda externa por servicios estadounidenses también ganó tracción, reforzando la expansión general.',
+          'En el plano operativo, la eficiencia de las cadenas de suministro mejoró con entregas de proveedores más rápidas que en octubre. Por su parte, el índice de precios pagados por insumos moderó desde 73,0 en octubre hasta 68,5 en noviembre. La reciente estabilización del petróleo y de materias primas industriales alivió parte de los costos, aunque las tensiones geopolíticas y los aranceles de importación mantienen presiones elevadas.',
+          '## Alerta laboral y dilema de la Reserva Federal',
+          'Pese al optimismo sobre la cartera de pedidos, el informe dejó una señal mixta respecto a la contratación. El índice de empleo en servicios retrocedió a 48,9 en noviembre frente a 51,4 en octubre, regresando a terreno de contracción por debajo de 50. El dato refleja mayor cautela empresarial para ampliar plantillas ante costos laborales elevados y mejoras de eficiencia operativa.',
+          'Esta combinación de actividad dinámica y enfriamiento puntual en el empleo sitúa a la Reserva Federal (Fed) ante una decisión delicada. Con una inflación proyectada por encima de la meta oficial del 2% el próximo año debido a la demanda firme y al efecto de aranceles comerciales, aumenta la presión sobre la autoridad monetaria.',
+          'El consenso del mercado prevé que la Fed eleve su tasa básica de interés en 25 puntos básicos la próxima semana, llevándola al rango del 4,00% al 4,25% anual —un movimiento que algunos economistas estiman podría prolongarse con nuevas alzas a comienzos de 2027 para contener el recalentamiento económico.',
+          'Para los mercados latinoamericanos y los cruces USD/BRL y EUR/USD, tasas estadounidenses más restrictivas fortalecen el atractivo de los bonos del Tesoro y mantienen el foco en los diferenciales de rendimiento y flujos globales de capital.',
+        ],
+      },
+    },
+  },
+  {
     id: 'ppi-zona-do-euro-sobe-13-1-outubro-energia-bce-2026',
     isoDate: '2026-12-03',
     imageUrl: '/assets/aistudio/image_a22c60fa.png',
