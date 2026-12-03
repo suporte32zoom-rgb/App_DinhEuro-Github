@@ -15,7 +15,7 @@ export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
     id: 'ppi-zona-do-euro-sobe-13-1-outubro-energia-bce-2026',
     isoDate: '2026-12-03',
-    imageUrl: '/assets/aistudio/image_010ca5ba.png',
+    imageUrl: '/assets/aistudio/image_a22c60fa.png',
     categories: ['Macro & Bancos Centrais', 'Macro & Câmbio', 'Mercados & B3'],
     translations: {
       pt: {

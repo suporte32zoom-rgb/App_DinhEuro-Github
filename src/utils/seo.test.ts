@@ -160,7 +160,7 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   const idMatches = source.match(/^\s+id:\s*'[^']+',/gm) || [];
   assert.equal(idMatches.length, 23);
   assert.ok(source.includes("id: 'ppi-zona-do-euro-sobe-13-1-outubro-energia-bce-2026'"));
-  assert.ok(source.includes("imageUrl: '/assets/aistudio/image_010ca5ba.png'"));
+  assert.ok(source.includes("imageUrl: '/assets/aistudio/image_a22c60fa.png'"));
   assert.ok(
     source.includes("id: 'conselho-mercosul-uniao-europeia-montevideu-cambio-exportacoes-2026'")
   );

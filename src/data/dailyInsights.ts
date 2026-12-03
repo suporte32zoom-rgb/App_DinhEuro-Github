@@ -62,7 +62,7 @@ export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
     id: 'ppi-zona-do-euro-sobe-13-1-outubro-energia-bce-2026',
     isoDate: '2026-12-03',
-    imageUrl: '/assets/aistudio/image_010ca5ba.png',
+    imageUrl: '/assets/aistudio/image_a22c60fa.png',
     translations: {
       pt: {
         tag: 'Zona do Euro & Bancos Centrais',
