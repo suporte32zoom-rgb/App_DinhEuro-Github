@@ -158,7 +158,11 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   );
   assert.ok(source.includes('export const MAX_DAILY_INSIGHTS = 12;'));
   const idMatches = source.match(/^\s+id:\s*'[^']+',/gm) || [];
-  assert.equal(idMatches.length, 21);
+  assert.equal(idMatches.length, 22);
+  assert.ok(
+    source.includes("id: 'conselho-mercosul-uniao-europeia-montevideu-cambio-exportacoes-2026'")
+  );
+  assert.ok(source.includes("imageUrl: '/assets/aistudio/image_810244ab.png'"));
   assert.ok(source.includes("id: 'euro-hoje-forum-mercosul-uniao-europeia-leiloes-bc-2026'"));
   assert.ok(source.includes("imageUrl: '/assets/aistudio/image_d95b9f70.png'"));
   assert.ok(source.includes("id: 'efeito-trabuco-ibovespa-200-mil-pontos-2027-ajuste-fiscal'"));
@@ -223,8 +227,9 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   assert.ok(newsViewSource.includes('tNews.editorialCriteria.title'));
 
   const { NEWS_EDITORIAL_ARTICLES } = await import('../data/newsEditorialArticles.ts');
-  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 18);
+  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 19);
   const expectedNewsIds = [
+    'conselho-mercosul-uniao-europeia-montevideu-cambio-exportacoes-2026',
     'euro-hoje-forum-mercosul-uniao-europeia-leiloes-bc-2026',
     'efeito-trabuco-ibovespa-200-mil-pontos-2027-ajuste-fiscal',
     'pib-brasil-recua-3-trimestre-2026-juros-cambio-copom',
@@ -1033,7 +1038,13 @@ test('dedicated /noticias/:slug article pages replace modal triggers with full-p
   const { extractNewsArticleSlug } = await import('../context/MarketContext.tsx');
   const { syncArticleHeadMetadata } = await import('./seo.ts');
 
-  assert.equal(PUBLISHED_ARTICLES.length, 25);
+  assert.equal(PUBLISHED_ARTICLES.length, 26);
+  assert.equal(
+    extractNewsArticleSlug(
+      '/noticias/conselho-mercosul-uniao-europeia-montevideu-cambio-exportacoes-2026/'
+    ),
+    'conselho-mercosul-uniao-europeia-montevideu-cambio-exportacoes-2026'
+  );
   assert.equal(
     extractNewsArticleSlug('/noticias/euro-hoje-forum-mercosul-uniao-europeia-leiloes-bc-2026/'),
     'euro-hoje-forum-mercosul-uniao-europeia-leiloes-bc-2026'

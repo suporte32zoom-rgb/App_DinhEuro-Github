@@ -60,6 +60,94 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'conselho-mercosul-uniao-europeia-montevideu-cambio-exportacoes-2026',
+    isoDate: '2026-12-03',
+    imageUrl: '/assets/aistudio/image_810244ab.png',
+    translations: {
+      pt: {
+        tag: 'Comércio Exterior & EUR/BRL',
+        title:
+          'Conselho Mercosul–União Europeia se reúne em Montevidéu: o que muda para o câmbio e exportações',
+        summary:
+          'Primeira sessão do colegiado bilateral discute a implementação prática da redução tarifária em um mercado de 450 milhões de consumidores.',
+        dateAuthor: '03/12/2026 • Redação DinhEuro',
+        source:
+          'Conselho de Comércio Mercosul–União Europeia (Montevidéu), Comissão Europeia, MRE e MDIC',
+        readingTime: '4 min',
+        keywords: [
+          'conselho comercio mercosul uniao europeia montevideu',
+          'maros sefcovic mauro vieira marcio elias rosa',
+          'reducao tarifaria 450 milhoes consumidores',
+          'acesso preferencial us$ 4,7 bilhoes exportacoes',
+          'investimento direto europeu eur brl volatilidade',
+        ],
+        imageAlt:
+          'Sessão do Conselho de Comércio Mercosul–União Europeia em Montevidéu em 3 de dezembro de 2026 sobre implementação prática do acordo de livre comércio, com representantes dos blocos e bandeiras do Mercosul e da UE',
+        fullContent: [
+          'Montevidéu recebe nesta quinta-feira (3) a primeira sessão do Conselho de Comércio Mercosul–União Europeia, encontro ministerial que precede a 69ª Cúpula de Chefes de Estado do bloco sul-americano. A reunião conta com a presença do comissário europeu de Comércio e Segurança Econômica, Maroš Šefčovič, além dos ministros brasileiros Mauro Vieira (Relações Exteriores) e Márcio Elias Rosa (Desenvolvimento, Indústria, Comércio e Serviços).',
+          '## Regras operacionais do acordo interino e acesso de US$ 4,7 bilhões',
+          'Para o mercado financeiro e para empresas brasileiras com receitas em euro, o encontro é estratégico porque destrava regras operacionais do acordo interino. Além da zeragem tarifária para 92% das vendas externas do Mercosul, outros 7,5% das exportações — somando US$ 4,7 bilhões — passam a contar com acesso preferencial ao mercado europeu de 450 milhões de consumidores.',
+          '## Investimento direto europeu e efeito sobre o par EUR/BRL',
+          'Analistas de câmbio apontam que o avanço institucional da parceria tende a ampliar a entrada de investimento direto europeu em infraestrutura, agroindústria sustentável e energia no Brasil, contribuindo para reduzir a volatilidade estrutural do par EUR/BRL no médio prazo.',
+        ],
+      },
+      en: {
+        tag: 'Foreign Trade & EUR/BRL',
+        title:
+          'Mercosur–EU Trade Council Meets in Montevideo: What Changes for FX and Exports',
+        summary:
+          'The inaugural session of the bilateral body addresses practical implementation of tariff cuts across a market of 450 million consumers.',
+        dateAuthor: 'Dec 03, 2026 • DinhEuro Editorial',
+        source:
+          'Mercosur–European Union Trade Council (Montevideo), European Commission, Brazil Foreign Ministry (MRE), and MDIC',
+        readingTime: '4 min read',
+        keywords: [
+          'mercosur eu trade council montevideo 2026',
+          'maros sefcovic mauro vieira marcio elias rosa',
+          'tariff reduction 450 million consumers',
+          'preferential access 4.7 billion exports',
+          'european foreign direct investment eur brl',
+        ],
+        imageAlt:
+          'Mercosur–European Union Trade Council session in Montevideo on December 3, 2026 discussing practical free trade agreement implementation alongside Mercosur and EU delegates',
+        fullContent: [
+          'Montevideo hosts on Thursday (Dec 3) the inaugural session of the Mercosur–European Union Trade Council, a ministerial gathering ahead of the South American bloc’s 69th Heads of State Summit. The meeting brings together EU Trade and Economic Security Commissioner Maroš Šefčovič alongside Brazilian Ministers Mauro Vieira (Foreign Affairs) and Márcio Elias Rosa (Development, Industry, Trade and Services).',
+          '## Operational rules and US$ 4.7 billion in preferential access',
+          'For financial markets and Brazilian firms earning euro revenues, the council is strategic because it unlocks operational rules under the interim agreement. Beyond zero tariffs for 92% of Mercosur exports, another 7.5%—totaling US$ 4.7 billion—gain preferential access to a European market of 450 million consumers.',
+          '## European FDI inflows and medium-term EUR/BRL stability',
+          'FX strategists note that institutional progress under the pact is poised to boost European direct investment in Brazilian infrastructure, sustainable agribusiness, and clean energy, helping dampen structural EUR/BRL volatility over the medium term.',
+        ],
+      },
+      es: {
+        tag: 'Comercio Exterior y EUR/BRL',
+        title:
+          'El Consejo Mercosur–Unión Europea se reúne en Montevideo: qué cambia para el tipo de cambio y las exportaciones',
+        summary:
+          'La primera sesión del órgano bilateral aborda la implementación práctica de la reducción arancelaria en un mercado de 450 millones de consumidores.',
+        dateAuthor: '03/12/2026 • Redacción DinhEuro',
+        source:
+          'Consejo de Comercio Mercosur–Unión Europea (Montevideo), Comisión Europea, MRE y MDIC',
+        readingTime: '4 min',
+        keywords: [
+          'consejo comercio mercosur union europea montevideo',
+          'maros sefcovic mauro vieira marcio elias rosa',
+          'reduccion arancelaria 450 millones consumidores',
+          'acceso preferencial 4700 millones exportaciones',
+          'inversion directa europea eur brl volatilidad',
+        ],
+        imageAlt:
+          'Sesión del Consejo de Comercio Mercosur–Unión Europea en Montevideo el 3 de diciembre de 2026 sobre la implementación práctica del acuerdo de libre comercio con representantes de ambos bloques',
+        fullContent: [
+          'Montevideo acoge este jueves (3) la primera sesión del Consejo de Comercio Mercosur–Unión Europea, encuentro ministerial previo a la 69ª Cumbre de Jefes de Estado del bloque sudamericano. Participan el comisario europeo de Comercio y Seguridad Económica, Maroš Šefčovič, junto a los ministros brasileños Mauro Vieira (Relaciones Exteriores) y Márcio Elias Rosa (Desarrollo, Industria, Comercio y Servicios).',
+          '## Reglas operativas del acuerdo interino y acceso preferencial',
+          'Para el mercado financiero y las empresas brasileñas con ingresos en euros, la cita resulta estratégica al destrabar las normas operativas del acuerdo interino. Además del arancel cero para el 92% de las ventas externas del Mercosur, otro 7,5% —unos US$ 4.700 millones— accede en condiciones preferenciales al mercado europeo de 450 millones de consumidores.',
+          '## Inversión directa europea y efecto en el par EUR/BRL',
+          'Analistas cambiarios señalan que el avance institucional tiende a ampliar el ingreso de inversión directa europea en infraestructura, agroindustria sostenible y energía en Brasil, moderando la volatilidad estructural del EUR/BRL a mediano plazo.',
+        ],
+      },
+    },
+  },
+  {
     id: 'euro-hoje-forum-mercosul-uniao-europeia-leiloes-bc-2026',
     isoDate: '2026-12-02',
     imageUrl: '/assets/aistudio/image_d95b9f70.png',
