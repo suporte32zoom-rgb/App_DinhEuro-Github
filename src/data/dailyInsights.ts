@@ -60,6 +60,91 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'ppi-zona-do-euro-sobe-13-1-outubro-energia-bce-2026',
+    isoDate: '2026-12-03',
+    imageUrl: '/assets/aistudio/image_010ca5ba.png',
+    translations: {
+      pt: {
+        tag: 'Zona do Euro & Bancos Centrais',
+        title:
+          'PPI da Zona do Euro sobe 13,1% em outubro com energia em foco; BCE monitora pressão inflacionária na cadeia produtiva',
+        summary:
+          'Índice de preços ao produtor (PPI) na área da moeda comum acelera na comparação anual, mas dados mensais da Eurostat mostram desaceleração, indicando alívio pontual na pressão de custos industriais.',
+        dateAuthor: '03/12/2026 • Redação DinhEuro',
+        source: 'Eurostat (União Europeia) e Agência Estado',
+        readingTime: '4 min',
+        keywords: [
+          'ppi zona do euro outubro 13,1 por cento',
+          'eurostat inflacao produtor energia 36,7',
+          'bce politica monetaria cadeia produtiva',
+          'irlanda bulgaria italia grecia ppi europa',
+          'eur usd eur brl juros banco central europeu',
+        ],
+        imageAlt:
+          'Painel financeiro com gráfico do PPI da Zona do Euro em outubro mostrando alta anual de 13,1% e mensal de 1,7%, mapa térmico da Europa e destaque para a decisão de juros do BCE',
+        fullContent: [
+          'A inflação ao produtor na Zona do Euro atingiu 13,1% em outubro na comparação anual, acima dos 11,2% registrados em setembro, segundo dados divulgados nesta quinta-feira (3) pela Eurostat. Apesar da aceleração em 12 meses, a variação mensal do Índice de Preços ao Produtor (PPI) desacelerou de 2,6% em setembro para 1,7% em outubro, sinalizando alívio pontual nos custos industriais.',
+          '## Energia puxa alta anual de 36,7%, mas arrefece na margem',
+          'Na comparação interanual, os preços industriais de energia saltaram 36,7%; excluindo energia, o núcleo industrial avançou 3,9% no ano. Na passagem mensal, porém, o componente energético desacelerou de 7,8% para 4,6% diante da acomodação do gás natural e do petróleo e de estoques elevados na UE no início do inverno.',
+          '## Disparidade regional e leitura cautelosa do BCE',
+          'Entre os países, as maiores altas mensais ocorreram na Grécia (4,7%), Irlanda (4,0%) e Bulgária (3,6%), enquanto Finlândia (-0,8%), Eslováquia (-0,5%), Luxemburgo (-0,3%) e Malta (-0,1%) registraram recuo. Como o PPI antecede o índice ao consumidor (CPI), a taxa anual de 13,1% mantém o Banco Central Europeu (BCE) vigilante sobre os custos operacionais rumo a 2027.',
+        ],
+      },
+      en: {
+        tag: 'Eurozone & Central Banks',
+        title:
+          'Eurozone PPI Climbs 13.1% in October With Energy in Focus; ECB Monitors Supply-Chain Inflation',
+        summary:
+          'Producer Price Index (PPI) accelerates on a year-over-year basis in the single-currency area, while monthly Eurostat figures show moderation pointing to partial relief in industrial cost pressures.',
+        dateAuthor: 'Dec 03, 2026 • DinhEuro Editorial',
+        source: 'Eurostat (European Union) and Agência Estado',
+        readingTime: '4 min read',
+        keywords: [
+          'eurozone ppi october 13.1 percent',
+          'eurostat producer inflation energy 36.7',
+          'ecb monetary policy industrial costs',
+          'ireland bulgaria italy greece ppi europe',
+          'eur usd eur brl european central bank',
+        ],
+        imageAlt:
+          'Financial display showing Eurozone October PPI chart with +13.1% annual and +1.7% monthly changes, European regional heatmap, and ECB interest-rate watch',
+        fullContent: [
+          'Producer price inflation across the Eurozone reached 13.1% year-over-year in October, up from 11.2% in September, Eurostat reported on Thursday (Dec 3). Even though the headline annual reading accelerated, monthly PPI growth cooled significantly from 2.6% in September to 1.7% in October, pointing to partial easing across factory-gate cost pressures.',
+          '## Energy drives the 36.7% annual surge while cooling month-on-month',
+          'Compared with October 2025, energy prices jumped 36.7%, whereas industry excluding energy rose a more contained 3.9% year-over-year. On a monthly basis, energy prices slowed from 7.8% to 4.6% amid softer global natural gas and crude benchmarks alongside high EU winter inventories.',
+          '## Regional divergence and ECB policy caution',
+          'Monthly gains were led by Greece (4.7%), Ireland (4.0%), and Bulgaria (3.6%), contrasted with declines in Finland (-0.8%), Slovakia (-0.5%), Luxembourg (-0.3%), and Malta (-0.1%). Because producer prices act as a leading indicator for consumer inflation (CPI), a 13.1% annual pace keeps the European Central Bank (ECB) cautious heading into 2027.',
+        ],
+      },
+      es: {
+        tag: 'Zona Euro y Bancos Centrales',
+        title:
+          'El PPI de la Zona Euro sube 13,1% en octubre con la energía en foco; el BCE vigila presiones en la cadena productiva',
+        summary:
+          'El índice de precios al productor (PPI) en el área del euro acelera en la comparación anual, aunque los datos mensuales de Eurostat muestran desaceleración y alivio puntual en los costos industriales.',
+        dateAuthor: '03/12/2026 • Redacción DinhEuro',
+        source: 'Eurostat (Unión Europea) y Agência Estado',
+        readingTime: '4 min',
+        keywords: [
+          'ppi zona euro octubre 13,1 por ciento',
+          'eurostat inflacion productor energia 36,7',
+          'bce politica monetaria costos industriales',
+          'irlanda bulgaria italia grecia ppi europa',
+          'eur usd eur brl banco central europeo',
+        ],
+        imageAlt:
+          'Panel financiero con gráfico del PPI de la Zona Euro en octubre mostrando alza anual del 13,1% y mensual del 1,7%, mapa térmico regional de Europa y seguimiento del BCE',
+        fullContent: [
+          'La inflación al productor en la Zona Euro alcanzó el 13,1% interanual en octubre, por encima del 11,2% registrado en septiembre, según informó este jueves (3) Eurostat. Pese a la aceleración anual, el Índice de Precios al Productor (PPI) mensual desaceleró del 2,6% en septiembre al 1,7% en octubre, reflejando un alivio puntual en los costos industriales.',
+          '## La energía impulsa el alza anual del 36,7%, pero modera en el mes',
+          'Frente a octubre de 2025, la energía saltó un 36,7%; excluyendo energía, la industria avanzó un 3,9% anual. En la medición mensual, los precios energéticos moderaron del 7,8% al 4,6% ante la estabilidad del gas natural y del petróleo y reservas elevadas en la UE al inicio del invierno.',
+          '## Disparidad regional y cautela del BCE',
+          'Los mayores avances mensuales se dieron en Grecia (4,7%), Irlanda (4,0%) y Bulgaria (3,6%), mientras Finlandia (-0,8%), Eslovaquia (-0,5%), Luxemburgo (-0,3%) y Malta (-0,1%) anotaron caídas. Dado que el PPI anticipa la inflación al consumidor (CPI), un 13,1% anual mantiene al Banco Central Europeo (BCE) cauteloso rumbo a 2027.',
+        ],
+      },
+    },
+  },
+  {
     id: 'conselho-mercosul-uniao-europeia-montevideu-cambio-exportacoes-2026',
     isoDate: '2026-12-03',
     imageUrl: '/assets/aistudio/image_810244ab.png',

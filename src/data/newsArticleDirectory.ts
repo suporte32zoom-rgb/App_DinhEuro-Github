@@ -131,7 +131,8 @@ function detectTopicBucket(article: PublishedNewsArticle): TopicBucket {
     id.includes('politica-fiscal-monetaria') ||
     id.includes('selic-focus') ||
     id.includes('pib-brasil') ||
-    id.includes('copom')
+    id.includes('copom') ||
+    id.includes('ppi-zona-do-euro')
   ) {
     return 'monetary_rates';
   }
