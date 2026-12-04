@@ -60,6 +60,94 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'brasil-sinaliza-negociacao-bilateral-canada-tec-mercosul-2026',
+    isoDate: '2026-12-04',
+    imageUrl: '/assets/aistudio/image_7e71638c.png',
+    translations: {
+      pt: {
+        tag: 'Comércio Exterior & TEC',
+        title:
+          'Sem acordo no Mercosul, Brasil sinaliza que também negociará sozinho e avalia rever regras tarifárias',
+        summary:
+          'Diante de tratativas bilaterais de Buenos Aires com os EUA e de Montevidéu com mercados asiáticos, governo brasileiro avisa que não ficará parado e cita conversas com o Canadá.',
+        dateAuthor: '04/12/2026 • Redação DinhEuro',
+        source:
+          'Itamaraty (Ministério das Relações Exteriores), Cúpula do Mercosul em Montevidéu e agências internacionais',
+        readingTime: '4 min',
+        keywords: [
+          'brasil negociacao bilateral canada mark carney',
+          'decisao 32 00 tarifa externa comum tec mercosul',
+          'acordo argentina eua 221 categorias fevereiro 2026',
+          'comercio interno mercosul 51 bilhoes manufaturados',
+          'mauro vieira itamaraty regras de origem',
+        ],
+        imageAlt:
+          'Presidente Luiz Inácio Lula da Silva diante da bandeira e do brasão oficial da República Federativa do Brasil ao sinalizar avaliação das regras tarifárias e negociações bilaterais caso não haja consenso no Mercosul',
+        fullContent: [
+          'MONTEVIDÉU — O impasse na 69ª Cúpula do Mercosul, nesta sexta-feira (4), levou o Brasil a sinalizar que, se Argentina e Uruguai insistirem em acordos bilaterais isolados, também negociará sozinho e revisará pilares da união aduaneira. A posição foi antecipada pelo chanceler Mauro Vieira diante da preocupação em Brasília com o pacto Argentina–EUA de fevereiro de 2026, que zera tarifas para 221 categorias norte-americanas.',
+          '## Decisão nº 32/00 e Tarifa Externa Comum (TEC) em xeque',
+          'Em jogo estão a Decisão nº 32/00, que proíbe acordos individuais sem aval dos sócios, e a TEC, que garante alíquotas uniformes contra distorções fiscais e reexportações assimétricas dentro do bloco.',
+          '## Canadá no radar e comércio interno de US$ 51 bilhões',
+          'Se a regra conjunta for flexibilizada na prática, o Brasil já cita tratativas bilaterais com o Canadá — discutidas por Lula com o premiê Mark Carney —, enquanto empresas monitoram o risco sobre cadeias industriais em um comércio intrabloco que cresceu de US$ 4,5 bilhões em 1991 para US$ 51 bilhões em 2025, com 80% de manufaturados.',
+        ],
+      },
+      en: {
+        tag: 'Foreign Trade & CET',
+        title:
+          'Without Mercosur Consensus, Brazil Signals It Will Negotiate Solo and Weighs Reviewing Tariff Rules',
+        summary:
+          'Faced with Buenos Aires’s bilateral talks with the U.S. and Montevideo’s outreach to Asian markets, Brasilia warns it will not stand still and highlights talks with Canada.',
+        dateAuthor: 'Dec 04, 2026 • DinhEuro Editorial',
+        source:
+          'Brazilian Ministry of Foreign Affairs (Itamaraty), Mercosur Summit in Montevideo, and international wire agencies',
+        readingTime: '4 min read',
+        keywords: [
+          'brazil bilateral trade talks canada mark carney',
+          'decision 32 00 common external tariff mercosur',
+          'argentina us bilateral deal 221 product categories',
+          'intra mercosur trade 51 billion manufactured goods',
+          'mauro vieira itamaraty rules of origin',
+        ],
+        imageAlt:
+          'Brazilian President Luiz Inácio Lula da Silva seated before Brazil’s flag and national coat of arms as Brasilia signals potential tariff-rule revisions and bilateral trade talks',
+        fullContent: [
+          'MONTEVIDEO — Gridlock at the 69th Mercosur Summit on Friday (December 4) prompted Brazil to signal that if Argentina and Uruguay press ahead with solo bilateral deals, Brasilia will likewise negotiate independently and reassess customs-union rules. Foreign Minister Mauro Vieira flagged concern over Argentina’s February 2026 pact with the United States eliminating tariffs on 221 U.S. product categories.',
+          '## Decision 32/00 and the Common External Tariff (CET)',
+          'At stake are Decision 32/00—barring unilateral deals without bloc consent—and the CET, which prevents tariff asymmetries and indirect re-exports across member borders.',
+          '## Canada talks and US$ 51 billion in intra-bloc trade',
+          'Should joint-bargaining discipline erode, Brazil has prioritized bilateral outreach to Canada—discussed last month between President Lula and Prime Minister Mark Carney—even as manufacturers guard supply chains spanning US$ 51 billion in 2025 intra-Mercosur trade, 80% of it in manufactured goods.',
+        ],
+      },
+      es: {
+        tag: 'Comercio Exterior y AEC',
+        title:
+          'Sin acuerdo en el Mercosur, Brasil señala que también negociará solo y evalúa revisar reglas arancelarias',
+        summary:
+          'Ante tratativas bilaterales de Buenos Aires con EE. UU. y de Montevideo con mercados asiáticos, el gobierno brasileño advierte que no se quedará inmóvil y cita conversaciones con Canadá.',
+        dateAuthor: '04/12/2026 • Redacción DinhEuro',
+        source:
+          'Itamaraty (Ministerio de Relaciones Exteriores de Brasil), Cumbre del Mercosur en Montevideo y agencias internacionales',
+        readingTime: '4 min',
+        keywords: [
+          'brasil negociacion bilateral canada mark carney',
+          'decision 32 00 arancel externo comun mercosur',
+          'acuerdo argentina eeuu 221 categorias febrero 2026',
+          'comercio interno mercosur 51 mil millones manufacturas',
+          'mauro vieira itamaraty reglas de origen',
+        ],
+        imageAlt:
+          'Presidente Luiz Inácio Lula da Silva frente a la bandera y el escudo nacional de Brasil al señalar eventual revisión arancelaria y negociaciones bilaterales ante el impasse en el Mercosur',
+        fullContent: [
+          'MONTEVIDEO — El impasse en la 69.ª Cumbre del Mercosur este viernes (4) llevó a Brasil a advertir que, si Argentina y Uruguay insisten en acuerdos bilaterales aislados, también negociará por su cuenta y revisará pilares de la unión aduanera. El canciller Mauro Vieira expresó preocupación por el pacto bilateral Argentina–EE. UU. de febrero de 2026, que elimina aranceles para 221 categorías estadounidenses.',
+          '## Decisión n.º 32/00 y Arancel Externo Común (AEC) en disputa',
+          'El debate involucra la Decisión 32/00, que prohíbe acuerdos individuales sin aval del bloque, y el AEC, diseñado para evitar asimetrías fiscales y reexportaciones dentro del mercado regional.',
+          '## Canadá en agenda y US$ 51 mil millones de comercio interno',
+          'Si la negociación conjunta se flexibiliza en la práctica, Brasil ya apunta a tratativas con Canadá —abordadas por Lula con el primer ministro Mark Carney—, mientras la industria vigila cadenas de suministro sobre un intercambio intrabloque de US$ 51 mil millones en 2025, con 80% de manufacturas.',
+        ],
+      },
+    },
+  },
+  {
     id: 'lula-critica-socios-cupula-mercosul-fragmentacao-comercial-2026',
     isoDate: '2026-12-04',
     imageUrl: '/assets/aistudio/image_e87313c8.png',

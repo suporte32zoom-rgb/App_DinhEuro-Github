@@ -13,6 +13,116 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'brasil-sinaliza-negociacao-bilateral-canada-tec-mercosul-2026',
+    isoDate: '2026-12-04',
+    imageUrl: '/assets/aistudio/image_7e71638c.png',
+    categories: ['Política & Fiscal', 'Macro & Câmbio', 'Mercados & B3'],
+    translations: {
+      pt: {
+        tag: 'Comércio Exterior & TEC',
+        title:
+          'Sem acordo no Mercosul, Brasil sinaliza que também negociará sozinho e avalia rever regras tarifárias',
+        summary:
+          'Diante de tratativas bilaterais de Buenos Aires com os EUA e de Montevidéu com mercados asiáticos, governo brasileiro avisa que não ficará parado e cita conversas com o Canadá.',
+        dateAuthor: '04/12/2026 • Redação DinhEuro',
+        source:
+          'Itamaraty (Ministério das Relações Exteriores), Cúpula do Mercosul em Montevidéu e agências internacionais',
+        readingTime: '5 min',
+        keywords: [
+          'brasil negociacao bilateral canada mark carney',
+          'decisao 32 00 tarifa externa comum tec mercosul',
+          'acordo argentina eua 221 categorias fevereiro 2026',
+          'comercio interno mercosul 51 bilhoes manufaturados',
+          'regras de origem cadeias industriais exportacao',
+        ],
+        imageAlt:
+          'Presidente Luiz Inácio Lula da Silva diante da bandeira e do brasão oficial da República Federativa do Brasil ao sinalizar avaliação das regras tarifárias e negociações bilaterais caso não haja consenso no Mercosul',
+        fullContent: [
+          'MONTEVIDÉU — O impasse sobre o futuro comercial do Mercosul na 69ª Cúpula do bloco, nesta sexta-feira (4), colocou na mesa um cenário inédito para a economia sul-americana: se Argentina e Uruguai mantiverem a ofensiva por acordos bilaterais isolados, o Brasil também se considerará livre para negociar sozinho com outros parceiros internacionais e rever princípios da união aduaneira.',
+          'A sinalização foi antecipada pelo ministro das Relações Exteriores, Mauro Vieira, durante a reunião preparatória de chanceleres em Montevidéu, e reforçada pela postura brasileira na cúpula presidencial. Segundo o Itamaraty, o Brasil continua priorizando negociações conjuntas, mas não aceitará perder espaço comercial ou investimentos enquanto outros sócios buscam caminhos paralelos.',
+          '## O que está em jogo: Tarifa Externa Comum e o comércio de US$ 51 bilhões',
+          'O centro da disputa econômica envolve duas regras fundamentais do Mercosul:',
+          '• Decisão nº 32/00: Norma aprovada em 2000 que proíbe os países-membros de firmarem acordos comerciais individuais com terceiros sem o aval do restante do bloco.',
+          '• Tarifa Externa Comum (TEC): Mecanismo pelo qual Brasil, Argentina, Paraguai e Uruguai aplicam alíquotas uniformes para produtos importados de fora da região, garantindo a livre circulação interna sem distorções fiscais.',
+          'O principal ponto de preocupação em Brasília é o acordo bilateral assinado pela Argentina com os Estados Unidos em fevereiro de 2026 — que prevê a eliminação de tarifas para 221 categorias de produtos norte-americanos e ainda aguarda ratificação no Congresso argentino. Técnicos brasileiros temem que mercadorias dos EUA entrem no mercado argentino com tarifa reduzida e acabem reexportadas ou competindo em condições assimétricas dentro do mercado brasileiro.',
+          '## Negociações com o Canadá e impacto nas empresas',
+          'Caso a regra de negociação em bloco seja flexibilizada na prática, o Brasil já mapeou frentes bilaterais prioritárias — entre elas o Canadá, tema tratado diretamente pelo presidente Lula com o primeiro-ministro canadense, Mark Carney, no mês passado.',
+          'Para o setor produtivo, uma eventual revisão da união aduaneira exige atenção redobrada. Dados apresentados pelo governo brasileiro mostram que o comércio interno do Mercosul saltou de US$ 4,5 bilhões em 1991 para US$ 51 bilhões em 2025, com cerca de 80% dessa pauta composta por produtos manufaturados e de maior valor agregado. Uma fragmentação tarifária pode alterar cadeias de suprimento industriais e exigir novas regras de origem para exportadores e importadores da região.',
+          'Do ponto de vista financeiro e cambial, companhias industriais que integram insumos entre São Paulo, Córdoba e Montevidéu acompanham se eventual revisão da TEC exigirá maior proteção de margem via contratos cambiais em dólar e euro, além de ajustes logísticos e aduaneiros em 2027. A capacidade do bloco de equilibrar abertura comercial com segurança jurídica definirá o ritmo de investimentos produtivos no Cone Sul.',
+          'Ao mesmo tempo, analistas de comércio exterior observam que o diálogo entre Brasília e parceiros como o Canadá e a União Europeia tende a ganhar peso estratégico caso a união aduaneira enfrente novas exceções temporárias. Para investidores que acompanham fluxos de exportação na B3 e cotações comerciais, a preservação de regras previsíveis seguirá determinante para a competitividade industrial e para a estabilidade das receitas externas brasileiras.',
+        ],
+      },
+      en: {
+        tag: 'Foreign Trade & CET',
+        title:
+          'Without Mercosur Consensus, Brazil Signals It Will Negotiate Solo and Weighs Reviewing Tariff Rules',
+        summary:
+          'Faced with Buenos Aires’s bilateral talks with the U.S. and Montevideo’s outreach to Asian markets, Brasilia warns it will not stand still and highlights talks with Canada.',
+        dateAuthor: 'Dec 04, 2026 • DinhEuro Editorial',
+        source:
+          'Brazilian Ministry of Foreign Affairs (Itamaraty), Mercosur Summit in Montevideo, and international wire agencies',
+        readingTime: '5 min read',
+        keywords: [
+          'brazil bilateral trade talks canada mark carney',
+          'decision 32 00 common external tariff mercosur',
+          'argentina us bilateral deal 221 product categories',
+          'intra mercosur trade 51 billion manufactured goods',
+          'rules of origin industrial supply chains',
+        ],
+        imageAlt:
+          'Brazilian President Luiz Inácio Lula da Silva seated before Brazil’s flag and national coat of arms as Brasilia signals potential tariff-rule revisions and bilateral trade talks',
+        fullContent: [
+          'MONTEVIDEO — Deadlock over Mercosur’s commercial future at the bloc’s 69th Summit this Friday (December 4) has placed an unprecedented scenario on the South American economic table: if Argentina and Uruguay persist in pursuing isolated bilateral deals, Brazil will likewise consider itself free to negotiate solo with external partners and revisit customs-union rules.',
+          'The warning was previewed by Foreign Minister Mauro Vieira during the preparatory ministerial meeting in Montevideo and reinforced by Brazil’s posture at the presidential plenary. According to Itamaraty, Brazil still prioritizes collective bargaining, yet will not accept losing market share or capital inflows while partners open parallel bilateral tracks.',
+          '## What Is at Stake: The Common External Tariff and US$ 51 Billion in Trade',
+          'At the core of the economic dispute lie two foundational Mercosur pillars:',
+          '• Decision No. 32/00: A rule adopted in 2000 prohibiting member states from signing individual trade agreements with third parties without consent from the rest of the bloc.',
+          '• Common External Tariff (CET): The mechanism under which Brazil, Argentina, Paraguay, and Uruguay apply uniform import duties to goods entering from outside the region, enabling internal free circulation without fiscal distortions.',
+          'Brasilia’s primary concern centers on the bilateral agreement signed by Argentina with the United States in February 2026—which eliminates tariffs on 221 U.S. product categories and still awaits ratification in Argentina’s Congress. Brazilian trade officials warn that U.S. goods entering Argentina at reduced duty rates could be re-exported or compete on asymmetric terms inside Brazil’s domestic market.',
+          '## Talks With Canada and Corporate Supply-Chain Impact',
+          'Should bloc-wide negotiation rules erode in practice, Brazil has already mapped priority bilateral fronts—chief among them Canada, a topic addressed directly by President Lula and Canadian Prime Minister Mark Carney last month.',
+          'For manufacturing and trade sectors, any overhaul of the customs union warrants heightened vigilance. Brazilian government figures show intra-Mercosur trade expanded from US$ 4.5 billion in 1991 to US$ 51 billion in 2025, with roughly 80% consisting of higher-value manufactured goods. Tariff fragmentation risks reshaping regional industrial supply chains and forcing updated rules of origin for exporters and importers alike.',
+          'From a treasury and foreign-exchange perspective, industrial groups sourcing components across São Paulo, Córdoba, and Montevideo are assessing whether potential CET revisions could require tighter USD and EUR hedging alongside customs adjustments in 2027. How the bloc balances trade openness with legal predictability will directly shape long-term capital allocation across the Southern Cone.',
+          'At the same time, trade specialists note that Brasilia’s outreach to partners such as Canada and the European Union could assume greater strategic urgency if the customs union experiences further temporary carve-outs. For market participants tracking export-oriented stocks and commercial FX flows, preserving transparent rules of origin will remain critical to industrial margins and external revenue stability.',
+        ],
+      },
+      es: {
+        tag: 'Comercio Exterior y AEC',
+        title:
+          'Sin acuerdo en el Mercosur, Brasil señala que también negociará solo y evalúa revisar reglas arancelarias',
+        summary:
+          'Ante tratativas bilaterales de Buenos Aires con EE. UU. y de Montevideo con mercados asiáticos, el gobierno brasileño advierte que no se quedará inmóvil y cita conversaciones con Canadá.',
+        dateAuthor: '04/12/2026 • Redacción DinhEuro',
+        source:
+          'Itamaraty (Ministerio de Relaciones Exteriores de Brasil), Cumbre del Mercosur en Montevideo y agencias internacionales',
+        readingTime: '5 min',
+        keywords: [
+          'brasil negociacion bilateral canada mark carney',
+          'decision 32 00 arancel externo comun mercosur',
+          'acuerdo argentina eeuu 221 categorias febrero 2026',
+          'comercio interno mercosur 51 mil millones manufacturas',
+          'reglas de origen cadenas industriales exportacion',
+        ],
+        imageAlt:
+          'Presidente Luiz Inácio Lula da Silva frente a la bandera y el escudo nacional de Brasil al señalar eventual revisión arancelaria y negociaciones bilaterales ante el impasse en el Mercosur',
+        fullContent: [
+          'MONTEVIDEO — El impasse sobre el futuro comercial del Mercosur en la 69.ª Cumbre del bloque, este viernes (4), puso sobre la mesa un escenario inédito para la economía sudamericana: si Argentina y Uruguay mantienen su ofensiva por acuerdos bilaterales aislados, Brasil también se considerará libre para negociar por separado con socios internacionales y revisar principios de la unión aduanera.',
+          'La advertencia fue anticipada por el ministro de Relaciones Exteriores, Mauro Vieira, durante la reunión preparatoria de cancilleres en Montevideo, y respaldada por la postura brasileña en la cumbre presidencial. Según Itamaraty, Brasil sigue priorizando las negociaciones conjuntas, pero no aceptará perder espacio comercial ni inversiones mientras otros socios buscan vías paralelas.',
+          '## Qué está en juego: Arancel Externo Común y comercio de US$ 51 mil millones',
+          'El centro de la disputa económica involucra dos reglas fundamentales del Mercosur:',
+          '• Decisión n.º 32/00: Norma aprobada en 2000 que prohíbe a los Estados miembros firmar acuerdos comerciales individuales con terceros sin el aval del resto del bloque.',
+          '• Arancel Externo Común (AEC): Mecanismo mediante el cual Brasil, Argentina, Paraguay y Uruguay aplican alícuotas uniformes a bienes importados desde fuera de la región, garantizando la libre circulación interna sin distorsiones fiscales.',
+          'La principal preocupación en Brasilia apunta al acuerdo bilateral firmado por Argentina con Estados Unidos en febrero de 2026, que prevé eliminar aranceles para 221 categorías de productos estadounidenses y aún aguarda ratificación en el Congreso argentino. Técnicos brasileños temen que mercancías de EE. UU. ingresen al mercado argentino con tarifa reducida y terminen reexportadas o compitiendo de forma asimétrica dentro de Brasil.',
+          '## Negociaciones con Canadá e impacto en las empresas',
+          'En caso de que la regla de negociación en bloque se flexibilice en la práctica, Brasil ya identificó frentes bilaterales prioritarios —entre ellos Canadá, asunto abordado directamente por el presidente Lula con el primer ministro canadiense, Mark Carney, el mes pasado.',
+          'Para el sector productivo, una eventual revisión de la unión aduanera exige atención redoblada. Cifras del gobierno brasileño muestran que el comercio interno del Mercosur creció de US$ 4,5 mil millones en 1991 a US$ 51 mil millones en 2025, con cerca del 80% compuesto por manufacturas de mayor valor agregado. Una fragmentación arancelaria podría alterar cadenas de suministro industriales y exigir nuevas reglas de origen para exportadores e importadores.',
+          'Desde el ángulo financiero y cambiario, las compañías que integran insumos entre São Paulo, Córdoba y Montevideo evalúan si eventuales ajustes del AEC demandarán mayor cobertura en dólares y euros junto con adecuaciones aduaneras en 2027. El equilibrio entre apertura comercial y previsibilidad jurídica marcará el pulso inversor del Cono Sur.',
+          'Al mismo tiempo, especialistas en comercio exterior señalan que el acercamiento de Brasilia hacia socios como Canadá y la Unión Europea ganará peso estratégico si la unión aduanera suma nuevas excepciones temporales. Para inversores atentos a las exportadoras y al tipo de cambio comercial, preservar reglas claras de origen seguirá siendo clave para la competitividad industrial.',
+        ],
+      },
+    },
+  },
+  {
     id: 'lula-critica-socios-cupula-mercosul-fragmentacao-comercial-2026',
     isoDate: '2026-12-04',
     imageUrl: '/assets/aistudio/image_e87313c8.png',

@@ -124,7 +124,7 @@ type TopicBucket =
 function detectTopicBucket(article: PublishedNewsArticle): TopicBucket {
   const id = article.id.toLowerCase();
   if (id.includes('trabuco') || id.includes('pacote-fiscal')) return 'fiscal_ministry';
-  if (id.includes('tarifas') || id.includes('salvaguardas') || id.includes('terras-raras')) {
+  if (id.includes('tarifas') || id.includes('salvaguardas') || id.includes('terras-raras') || id.includes('tec-mercosul')) {
     return 'trade_tariffs';
   }
   if (
