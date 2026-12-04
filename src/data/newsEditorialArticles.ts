@@ -15,7 +15,7 @@ export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
     id: 'brasil-sinaliza-negociacao-bilateral-canada-tec-mercosul-2026',
     isoDate: '2026-12-04',
-    imageUrl: '/assets/aistudio/image_7e71638c.png',
+    imageUrl: '/assets/aistudio/image_7bd52c1f.png',
     categories: ['Política & Fiscal', 'Macro & Câmbio', 'Mercados & B3'],
     translations: {
       pt: {

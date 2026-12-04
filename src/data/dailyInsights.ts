@@ -62,7 +62,7 @@ export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
     id: 'brasil-sinaliza-negociacao-bilateral-canada-tec-mercosul-2026',
     isoDate: '2026-12-04',
-    imageUrl: '/assets/aistudio/image_7e71638c.png',
+    imageUrl: '/assets/aistudio/image_7bd52c1f.png',
     translations: {
       pt: {
         tag: 'Comércio Exterior & TEC',
