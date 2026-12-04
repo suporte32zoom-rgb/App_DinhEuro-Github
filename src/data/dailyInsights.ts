@@ -150,7 +150,7 @@ export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
     id: 'lula-critica-socios-cupula-mercosul-fragmentacao-comercial-2026',
     isoDate: '2026-12-04',
-    imageUrl: '/assets/aistudio/image_e87313c8.png',
+    imageUrl: '/assets/aistudio/image_8fa3a620.png',
     translations: {
       pt: {
         tag: 'Mercosul & Política Externa',

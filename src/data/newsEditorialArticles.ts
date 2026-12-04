@@ -125,7 +125,7 @@ export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
     id: 'lula-critica-socios-cupula-mercosul-fragmentacao-comercial-2026',
     isoDate: '2026-12-04',
-    imageUrl: '/assets/aistudio/image_e87313c8.png',
+    imageUrl: '/assets/aistudio/image_8fa3a620.png',
     categories: ['Política & Fiscal', 'Macro & Câmbio', 'Mercados & B3'],
     translations: {
       pt: {

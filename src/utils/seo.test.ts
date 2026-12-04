@@ -162,7 +162,7 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   assert.ok(source.includes("id: 'brasil-sinaliza-negociacao-bilateral-canada-tec-mercosul-2026'"));
   assert.ok(source.includes("imageUrl: '/assets/aistudio/image_7bd52c1f.png'"));
   assert.ok(source.includes("id: 'lula-critica-socios-cupula-mercosul-fragmentacao-comercial-2026'"));
-  assert.ok(source.includes("imageUrl: '/assets/aistudio/image_e87313c8.png'"));
+  assert.ok(source.includes("imageUrl: '/assets/aistudio/image_8fa3a620.png'"));
   assert.ok(source.includes("id: 'cupula-mercosul-montevideu-tensao-milei-lula-2026'"));
   assert.ok(source.includes("imageUrl: '/assets/aistudio/image_ceb3ea32.png'"));
   assert.ok(source.includes("id: 'ocde-revisa-para-cima-pib-global-2026-investimentos-ia'"));
