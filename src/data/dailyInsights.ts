@@ -60,6 +60,94 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'lula-critica-socios-cupula-mercosul-fragmentacao-comercial-2026',
+    isoDate: '2026-12-04',
+    imageUrl: '/assets/aistudio/image_e87313c8.png',
+    translations: {
+      pt: {
+        tag: 'Mercosul & Política Externa',
+        title:
+          'Lula critica sócios na Cúpula do Mercosul e diz que fragmentação comercial "entristece o Brasil"',
+        summary:
+          'Durante discurso em Montevidéu nesta sexta-feira (4), presidente brasileiro rebateu defesas de Argentina e Uruguai por acordos individuais e alertou para o enfraquecimento da união aduaneira.',
+        dateAuthor: '04/12/2026 • Redação DinhEuro',
+        source:
+          '69ª Cúpula de Chefes de Estado do Mercosul (Montevidéu), Palácio do Planalto e agências internacionais',
+        readingTime: '4 min',
+        keywords: [
+          'lula cupula mercosul fragmentacao comercial 2026',
+          'uniao aduaneira montevideu yamandu orsi javier milei',
+          'mercosul uniao europeia efta singapura 2026',
+          'acordos bilaterais brasil argentina uruguai',
+          '69 cupula chefes estado mercosul',
+        ],
+        imageAlt:
+          'Presidente Luiz Inácio Lula da Silva e chanceler Mauro Vieira na mesa plenária da 69ª Cúpula de Chefes de Estado do Mercosul em Montevidéu com bandeiras do Brasil e do bloco',
+        fullContent: [
+          'MONTEVIDÉU — O presidente Luiz Inácio Lula da Silva adotou um tom duro nesta sexta-feira (4), durante discurso na 69ª Cúpula de Chefes de Estado do Mercosul, em Montevidéu, ao criticar pressões internas pela flexibilização comercial. Sem citar nominalmente os vizinhos, afirmou que "entristece o Brasil" ver sócios abrindo mão da união aduaneira.',
+          '## Defesa da união aduaneira e poder de barganha',
+          'Lula destacou que a integração regional é princípio constitucional e rebateu as falas de Javier Milei (Argentina) e Yamandú Orsi (Uruguai) por maior autonomia bilateral. Para o Planalto, negociar em bloco garantiu avanços em 2026 como o tratado com a União Europeia (em vigor desde maio) e as frentes com EFTA e Singapura.',
+          '## Distanciamento diplomático em Montevidéu',
+          'Antes do pronunciamento brasileiro, Milei rejeitou barreiras do bloco às suas iniciativas, enquanto Orsi encerrou a presidência temporária transferindo o comando à Argentina. A organização alterou a ordem de chegada dos chefes de Estado para evitar encontros protocolares diretos entre Lula e Milei.',
+        ],
+      },
+      en: {
+        tag: 'Mercosur & Foreign Policy',
+        title:
+          'Lula Criticizes Partners at Mercosur Summit, Saying Trade Fragmentation "Saddens Brazil"',
+        summary:
+          'During a speech in Montevideo on Friday (Dec 4), Brazil’s president pushed back against calls from Argentina and Uruguay for bilateral deals and warned against weakening the customs union.',
+        dateAuthor: 'Dec 04, 2026 • DinhEuro Editorial',
+        source:
+          '69th Mercosur Heads of State Summit (Montevideo), Planalto Palace, and international wire agencies',
+        readingTime: '4 min read',
+        keywords: [
+          'lula mercosur summit trade fragmentation 2026',
+          'customs union montevideo yamandu orsi javier milei',
+          'mercosur european union efta singapore 2026',
+          'bilateral agreements brazil argentina uruguay',
+          '69th mercosur heads of state summit',
+        ],
+        imageAlt:
+          'Brazilian President Luiz Inácio Lula da Silva and Foreign Minister Mauro Vieira at the 69th Mercosur Heads of State Summit in Montevideo beside Brazil and Mercosur flags',
+        fullContent: [
+          'MONTEVIDEO — Brazilian President Luiz Inácio Lula da Silva struck a firm tone Friday (December 4) at the 69th Mercosur Heads of State Summit in Montevideo, criticizing internal pushes to loosen trade rules. Without naming neighbors directly, he said it "saddens Brazil" to see partners step back from the founding customs union.',
+          '## Defending the customs union and collective leverage',
+          'Lula stressed that regional integration is enshrined in Brazil’s Constitution and countered remarks by Argentina’s Javier Milei and Uruguay’s Yamandú Orsi favoring independent bilateral pacts. Brasilia credits unified bargaining for 2026 milestones including the EU trade deal effective since May alongside EFTA and Singapore talks.',
+          '## Diplomatic chill in Montevideo',
+          'Earlier, Milei insisted Argentina would not accept Mercosur barriers blocking its trade initiatives, while Orsi closed Uruguay’s rotating term before handing the gavel to Buenos Aires. Summit organizers even adjusted arrival protocols to avoid direct encounters between Lula and Milei.',
+        ],
+      },
+      es: {
+        tag: 'Mercosur y Política Exterior',
+        title:
+          'Lula critica a socios en la Cumbre del Mercosur y afirma que la fragmentación comercial "entristece a Brasil"',
+        summary:
+          'Durante su discurso en Montevideo este viernes (4), el presidente brasileño rebatió las posturas de Argentina y Uruguay a favor de acuerdos individuales y advirtió sobre el debilitamiento de la unión aduanera.',
+        dateAuthor: '04/12/2026 • Redacción DinhEuro',
+        source:
+          '69.ª Cumbre de Jefes de Estado del Mercosur (Montevideo), Palacio del Planalto y agencias internacionales',
+        readingTime: '4 min',
+        keywords: [
+          'lula cumbre mercosur fragmentacion comercial 2026',
+          'union aduanera montevideo yamandu orsi javier milei',
+          'mercosur union europea efta singapur 2026',
+          'acuerdos bilaterales brasil argentina uruguay',
+          '69 cumbre jefes de estado mercosur',
+        ],
+        imageAlt:
+          'Presidente Luiz Inácio Lula da Silva y canciller Mauro Vieira en la mesa plenaria de la 69.ª Cumbre de Jefes de Estado del Mercosur en Montevideo junto a banderas de Brasil y del bloque',
+        fullContent: [
+          'MONTEVIDEO — El presidente Luiz Inácio Lula da Silva adoptó un tono firme este viernes (4) durante su discurso en la 69.ª Cumbre de Jefes de Estado del Mercosur en Montevideo, criticando las presiones internas para flexibilizar las reglas comerciales. Sin nombrar vecinos, afirmó que "entristece a Brasil" ver a socios apartarse de la unión aduanera.',
+          '## Defensa de la unión aduanera y del peso negociador',
+          'Lula subrayó que la integración regional es mandato constitucional brasileño y respondió a Javier Milei (Argentina) y Yamandú Orsi (Uruguay), quienes pidieron autonomía bilateral. Para Brasilia, negociar en bloque permitió logros en 2026 como el acuerdo con la Unión Europea vigente desde mayo y los frentes con EFTA y Singapur.',
+          '## Clima frío y protocolo en Montevideo',
+          'Antes del turno brasileño, Milei rechazó trabas del Mercosur a sus iniciativas comerciales, mientras Orsi cerró la presidencia pro tempore antes de cederla a Argentina. La organización modificó el orden de llegada para evitar cruces protocolares directos entre Lula y Milei.',
+        ],
+      },
+    },
+  },
+  {
     id: 'cupula-mercosul-montevideu-tensao-milei-lula-2026',
     isoDate: '2026-12-04',
     imageUrl: '/assets/aistudio/image_ceb3ea32.png',

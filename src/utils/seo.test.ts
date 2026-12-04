@@ -158,7 +158,9 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   );
   assert.ok(source.includes('export const MAX_DAILY_INSIGHTS = 12;'));
   const idMatches = source.match(/^\s+id:\s*'[^']+',/gm) || [];
-  assert.equal(idMatches.length, 27);
+  assert.equal(idMatches.length, 28);
+  assert.ok(source.includes("id: 'lula-critica-socios-cupula-mercosul-fragmentacao-comercial-2026'"));
+  assert.ok(source.includes("imageUrl: '/assets/aistudio/image_e87313c8.png'"));
   assert.ok(source.includes("id: 'cupula-mercosul-montevideu-tensao-milei-lula-2026'"));
   assert.ok(source.includes("imageUrl: '/assets/aistudio/image_ceb3ea32.png'"));
   assert.ok(source.includes("id: 'ocde-revisa-para-cima-pib-global-2026-investimentos-ia'"));
@@ -237,8 +239,9 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   assert.ok(newsViewSource.includes('tNews.editorialCriteria.title'));
 
   const { NEWS_EDITORIAL_ARTICLES } = await import('../data/newsEditorialArticles.ts');
-  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 24);
+  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 25);
   const expectedNewsIds = [
+    'lula-critica-socios-cupula-mercosul-fragmentacao-comercial-2026',
     'cupula-mercosul-montevideu-tensao-milei-lula-2026',
     'ocde-revisa-para-cima-pib-global-2026-investimentos-ia',
     'euro-comercial-ou-euro-turismo-diferenca-vet-2026',
@@ -1053,7 +1056,11 @@ test('dedicated /noticias/:slug article pages replace modal triggers with full-p
   const { extractNewsArticleSlug } = await import('../context/MarketContext.tsx');
   const { syncArticleHeadMetadata } = await import('./seo.ts');
 
-  assert.equal(PUBLISHED_ARTICLES.length, 31);
+  assert.equal(PUBLISHED_ARTICLES.length, 32);
+  assert.equal(
+    extractNewsArticleSlug('/noticias/lula-critica-socios-cupula-mercosul-fragmentacao-comercial-2026/'),
+    'lula-critica-socios-cupula-mercosul-fragmentacao-comercial-2026'
+  );
   assert.equal(
     extractNewsArticleSlug('/noticias/cupula-mercosul-montevideu-tensao-milei-lula-2026/'),
     'cupula-mercosul-montevideu-tensao-milei-lula-2026'

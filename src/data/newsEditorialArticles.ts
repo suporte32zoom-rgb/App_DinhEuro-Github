@@ -13,6 +13,113 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'lula-critica-socios-cupula-mercosul-fragmentacao-comercial-2026',
+    isoDate: '2026-12-04',
+    imageUrl: '/assets/aistudio/image_e87313c8.png',
+    categories: ['Política & Fiscal', 'Macro & Câmbio', 'Mercados & B3'],
+    translations: {
+      pt: {
+        tag: 'Mercosul & Política Externa',
+        title:
+          'Lula critica sócios na Cúpula do Mercosul e diz que fragmentação comercial "entristece o Brasil"',
+        summary:
+          'Durante discurso em Montevidéu nesta sexta-feira (4), presidente brasileiro rebateu defesas de Argentina e Uruguai por acordos individuais e alertou para o enfraquecimento da união aduaneira.',
+        dateAuthor: '04/12/2026 • Redação DinhEuro',
+        source:
+          '69ª Cúpula de Chefes de Estado do Mercosul (Montevidéu), Palácio do Planalto e agências internacionais',
+        readingTime: '5 min',
+        keywords: [
+          'lula critica socios mercosul fragmentacao comercial',
+          '69 cupula chefes de estado mercosul montevideu',
+          'uniao aduaneira brasil argentina uruguai 2026',
+          'efta singapura uniao europeia acordos mercosul',
+          'javier milei yamandu orsi mauro vieira',
+        ],
+        imageAlt:
+          'Presidente Luiz Inácio Lula da Silva e chanceler Mauro Vieira na mesa plenária da 69ª Cúpula de Chefes de Estado do Mercosul em Montevidéu com bandeiras do Brasil e do bloco',
+        fullContent: [
+          'MONTEVIDÉU — O presidente Luiz Inácio Lula da Silva adotou um tom duro nesta sexta-feira (4), durante seu discurso na 69ª Cúpula de Chefes de Estado do Mercosul, em Montevidéu, ao criticar as pressões internas pela flexibilização das regras comerciais do bloco. Sem citar nominalmente os vizinhos, o mandatário afirmou que "entristece o Brasil" observar países-membros abrindo mão da união aduaneira que sustenta o grupo desde sua fundação.',
+          'A declaração ocorreu logo após as falas dos presidentes da Argentina, Javier Milei, e do Uruguai, Yamandú Orsi, que defenderam maior autonomia para que cada país negocie acordos comerciais de forma bilateral fora do bloco.',
+          '## Defesa da união aduaneira e do poder de barganha',
+          'Em sua intervenção no plenário, Lula destacou que a integração regional é um princípio inscrito na Constituição brasileira e argumentou que a chamada "fragmentação da política comercial" reduz o peso econômico dos países sul-americanos nas mesas internacionais.',
+          'Na avaliação do governo brasileiro, a força do Mercosul reside justamente na capacidade de negociar como um mercado unificado — modelo que permitiu ao bloco alcançar acordos relevantes ao longo de 2026, como a entrada em vigor do tratado com a União Europeia (em maio) e as frentes com a Associação Europeia de Livre Comércio (EFTA) e Singapura.',
+          '## Clima frio e divergências com Argentina e Uruguai',
+          'Antes da fala brasileira, Javier Milei afirmou que a Argentina não aceitará que barreiras impostas pelo Mercosul prejudiquem suas iniciativas comerciais. Já o presidente uruguaio, Yamandú Orsi, que encerra hoje a presidência temporária do bloco antes de transferi-la à Argentina, defendeu a busca por alternativas sempre que não houver consenso entre os sócios.',
+          'A cúpula em Montevidéu também refletiu o distanciamento diplomático entre Brasília e Buenos Aires. A organização do evento alterou a ordem tradicional de chegada dos chefes de Estado para evitar encontros protocolares diretos entre Lula e Milei, que não mencionou o Brasil em seu discurso e não parabenizou o presidente brasileiro pela reeleição de outubro.',
+          '## Reflexos para exportadores, tarifa externa comum e câmbio em 2027',
+          'Para o setor produtivo e as tesourarias de empresas brasileiras com receitas externas, a discussão sobre manter a Tarifa Externa Comum (TEC) ou abrir exceções bilaterais tem impacto direto no planejamento de cadeias automotivas, químicas e agroindustriais integradas entre Brasil, Argentina e Uruguai. Caso a Argentina utilize a presidência rotativa no primeiro semestre de 2027 para pressionar por novos regimes de flexibilização, o mercado de comércio exterior acompanhará de perto eventuais assimetrias tarifárias e seus efeitos sobre fluxos comerciais em dólar e euro, especialmente na consolidação operacional das cotas e reduções tarifárias firmadas com a União Europeia.',
+          'Além do impacto tarifário imediato, analistas destacam que a previsibilidade institucional dentro do Cone Sul pesa diretamente na atração de investimentos estrangeiros diretos e na precificação de risco regional. Em um cenário global marcado por disputas comerciais e juros elevados nas principais economias centrais, preservar canais estáveis de diálogo em Montevidéu torna-se decisivo para sustentar a competitividade externa e a estabilidade cambial dos países fundadores ao longo de 2027.',
+        ],
+      },
+      en: {
+        tag: 'Mercosur & Foreign Policy',
+        title:
+          'Lula Criticizes Partners at Mercosur Summit, Saying Trade Fragmentation "Saddens Brazil"',
+        summary:
+          'During a speech in Montevideo on Friday (Dec 4), Brazil’s president pushed back against calls from Argentina and Uruguay for bilateral deals and warned against weakening the customs union.',
+        dateAuthor: 'Dec 04, 2026 • DinhEuro Editorial',
+        source:
+          '69th Mercosur Heads of State Summit (Montevideo), Planalto Palace, and international wire agencies',
+        readingTime: '5 min read',
+        keywords: [
+          'lula criticizes mercosur partners trade fragmentation',
+          '69th mercosur heads of state summit montevideo',
+          'customs union brazil argentina uruguay 2026',
+          'efta singapore european union mercosur deals',
+          'javier milei yamandu orsi mauro vieira',
+        ],
+        imageAlt:
+          'Brazilian President Luiz Inácio Lula da Silva and Foreign Minister Mauro Vieira at the 69th Mercosur Heads of State Summit in Montevideo beside Brazil and Mercosur flags',
+        fullContent: [
+          'MONTEVIDEO — Brazilian President Luiz Inácio Lula da Silva adopted a sharp tone this Friday (December 4) during his address at the 69th Mercosur Heads of State Summit in Montevideo, Uruguay, criticizing internal pressures to loosen the bloc’s commercial rules. Without naming neighbors directly, the Brazilian leader stated that it "saddens Brazil" to watch member states step back from the customs union that has anchored the group since its founding.',
+          'His remarks came immediately after speeches by Argentine President Javier Milei and Uruguayan President Yamandú Orsi, both of whom advocated greater autonomy for individual nations to negotiate bilateral trade agreements outside the bloc.',
+          '## Defending the Customs Union and Collective Bargaining Power',
+          'Addressing the plenary hall, Lula emphasized that regional integration is a principle enshrined in Brazil’s Constitution and argued that what he termed the "fragmentation of trade policy" diminishes the economic clout of South American countries at international negotiating tables.',
+          'In the Brazilian government’s view, Mercosur’s core strength lies precisely in its ability to negotiate as a unified market—a framework that enabled the bloc to secure landmark agreements throughout 2026, including the entry into force of the European Union treaty in May alongside active trade tracks with the European Free Trade Association (EFTA) and Singapore.',
+          '## Diplomatic Chill and Divergences With Argentina and Uruguay',
+          'Prior to Brazil’s intervention, Javier Milei declared that Argentina will not allow barriers imposed by Mercosur to hinder its commercial initiatives. Uruguayan President Yamandú Orsi, who wraps up Uruguay’s rotating presidency today before handing it over to Argentina, likewise argued for pursuing alternative routes whenever consensus among partners proves elusive.',
+          'The Montevideo summit also underscored the deep diplomatic chill between Brasilia and Buenos Aires. Event organizers altered the traditional arrival sequence for heads of state to prevent direct protocol encounters between Lula and Milei, who omitted Brazil from his address and refrained from congratulating the Brazilian president on his October re-election.',
+          '## Implications for Regional Exporters, the Common External Tariff, and 2027 FX Flows',
+          'For industrial manufacturers and corporate treasuries across the Southern Cone, the debate between preserving the Common External Tariff (CET) and authorizing bilateral carve-outs directly affects integrated automotive, chemical, and agribusiness supply chains linking Brazil, Argentina, and Uruguay. If Buenos Aires leverages its first-half 2027 rotating presidency to push for formal rule exemptions, trade desks will closely monitor potential tariff asymmetries and their spillover onto USD and EUR export revenues—particularly as companies scale shipments under the EU–Mercosur interim trade schedule.',
+          'Beyond near-term tariff mechanics, economists emphasize that institutional predictability across the Southern Cone remains crucial for sustaining foreign direct investment and containing regional risk premia. Amid persistent global trade friction and restrictive monetary policies in major developed markets, maintaining structured dialogue in Montevideo is vital to protect external competitiveness and currency stability across founding members throughout 2027.',
+        ],
+      },
+      es: {
+        tag: 'Mercosur y Política Exterior',
+        title:
+          'Lula critica a socios en la Cumbre del Mercosur y afirma que la fragmentación comercial "entristece a Brasil"',
+        summary:
+          'Durante su discurso en Montevideo este viernes (4), el presidente brasileño rebatió las posturas de Argentina y Uruguay a favor de acuerdos individuales y advirtió sobre el debilitamiento de la unión aduanera.',
+        dateAuthor: '04/12/2026 • Redacción DinhEuro',
+        source:
+          '69.ª Cumbre de Jefes de Estado del Mercosur (Montevideo), Palacio del Planalto y agencias internacionales',
+        readingTime: '5 min',
+        keywords: [
+          'lula critica socios mercosur fragmentacion comercial',
+          '69 cumbre jefes de estado mercosul montevideo',
+          'union aduanera brasil argentina uruguay 2026',
+          'efta singapur union europea acuerdos mercosur',
+          'javier milei yamandu orsi mauro vieira',
+        ],
+        imageAlt:
+          'Presidente Luiz Inácio Lula da Silva y canciller Mauro Vieira en la mesa plenaria de la 69.ª Cumbre de Jefes de Estado del Mercosur en Montevideo junto a banderas de Brasil y del bloque',
+        fullContent: [
+          'MONTEVIDEO — El presidente Luiz Inácio Lula da Silva adoptó un tono duro este viernes (4), durante su discurso en la 69.ª Cumbre de Jefes de Estado del Mercosur en Montevideo, Uruguay, al criticar las presiones internas para flexibilizar las reglas comerciales del bloque. Sin citar nominalmente a los países vecinos, el mandatario afirmó que "entristece a Brasil" observar a Estados miembros renunciar a la unión aduanera que sostiene al grupo desde su fundación.',
+          'La declaración tuvo lugar inmediatamente después de las intervenciones de los presidentes de Argentina, Javier Milei, y de Uruguay, Yamandú Orsi, quienes defendieron mayor autonomía para que cada nación negocie acuerdos comerciales de manera bilateral fuera del bloque.',
+          '## Defensa de la Unión Aduanera y del Poder de Negociación',
+          'Durante su alocución en el plenario, Lula subrayó que la integración regional es un principio consagrado en la Constitución brasileña y argumentó que la llamada "fragmentación de la política comercial" reduce el peso económico de los países sudamericanos en las mesas internacionales.',
+          'Según la evaluación del gobierno brasileño, la fortaleza del Mercosur radica precisamente en su capacidad para negociar como un mercado unificado, modelo que permitió al bloque concretar acuerdos relevantes durante 2026, como la entrada en vigor del tratado con la Unión Europea en mayo y los frentes avanzados con la Asociación Europea de Libre Comercio (EFTA) y Singapur.',
+          '## Clima Frío y Divergencias con Argentina y Uruguay',
+          'Antes de la intervención brasileña, Javier Milei sostuvo que Argentina no aceptará que barreras impuestas por el Mercosur perjudiquen sus iniciativas comerciales. A su vez, el presidente uruguayo, Yamandú Orsi —quien concluye hoy la presidencia pro tempore antes de traspasarla a Argentina—, defendió buscar alternativas cada vez que no exista consenso entre los socios.',
+          'La cumbre de Montevideo reflejó además el marcado distanciamiento diplomático entre Brasilia y Buenos Aires. La organización del encuentro modificó el orden tradicional de llegada de los jefes de Estado para evitar cruces protocolares directos entre Lula y Milei, quien no mencionó a Brasil en su discurso ni felicitó al mandatario brasileño por su reelección en octubre.',
+          '## Impacto para Exportadores, Arancel Externo Común y Flujos Cambiarios en 2027',
+          'Para el sector productivo y las tesorerías corporativas del Cono Sur, la disyuntiva entre preservar el Arancel Externo Común (AEC) o habilitar excepciones bilaterales incide directamente en las cadenas automotrices, químicas y agroindustriales integradas entre Brasil, Argentina y Uruguay. Si Buenos Aires utiliza la presidencia rotativa en el primer semestre de 2027 para impulsar reformas estructurales, el mercado seguirá de cerca eventuales asimetrías arancelarias y sus efectos sobre los ingresos en dólares y euros, especialmente en la implementación práctica del acuerdo con la Unión Europea.',
+          'Más allá de la cuestión arancelaria inmediata, los analistas subrayan que la previsibilidad institucional del Cono Sur resulta determinante para atraer inversión extranjera directa y moderar las primas de riesgo regionales. En un entorno global atravesado por tensiones comerciales y tasas de interés exigentes en las economías centrales, sostener canales de diálogo en Montevideo será clave para resguardar la competitividad externa y la estabilidad cambiaria durante 2027.',
+        ],
+      },
+    },
+  },
+  {
     id: 'cupula-mercosul-montevideu-tensao-milei-lula-2026',
     isoDate: '2026-12-04',
     imageUrl: '/assets/aistudio/image_ceb3ea32.png',
