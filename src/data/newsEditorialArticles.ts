@@ -13,6 +13,119 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'euro-comercial-ou-euro-turismo-diferenca-vet-2026',
+    isoDate: '2026-12-04',
+    imageUrl: '/assets/aistudio/image_39b5c4bc.png',
+    categories: ['Macro & Câmbio', 'Mercados & B3'],
+    translations: {
+      pt: {
+        tag: 'Educação Cambial & EUR/BRL',
+        title:
+          'Euro comercial ou euro turismo: qual a diferença e como calcular o valor real na compra',
+        summary:
+          'Entenda por que a cotação exibida no mercado financeiro difere do preço cobrado por bancos, corretoras e casas de câmbio.',
+        dateAuthor: '04/12/2026 • Redação DinhEuro',
+        source: 'Banco Central do Brasil (VET e Câmbio), Receita Federal e Redação DinhEuro',
+        readingTime: '5 min',
+        keywords: [
+          'euro comercial ou euro turismo diferenca',
+          'como calcular vet valor efetivo total euro',
+          'cotacao euro comercial 6 11 turismo 6 55 iof',
+          'remessa internacional espanha portugal alemanha',
+          'horario mercado interbancario 9h 17h brasilia',
+        ],
+        imageAlt:
+          'Comparativo visual DinhEuro entre Euro Comercial (R$ 6,11 para operações interbancárias e comércio exterior) e Euro Turismo (R$ 6,55 + IOF para viagens, compras em espécie e cartões)',
+        fullContent: [
+          'Quem acompanha a cotação do euro diariamente no DinhEuro — que opera hoje com mínima na faixa de R$ 6,11 — costuma notar uma diferença significativa ao simular uma remessa internacional ou comprar moeda em espécie. Essa diferença ocorre porque o mercado opera com duas referências distintas: o euro comercial e o euro turismo.',
+          'O euro comercial é a taxa oficial utilizada em operações de comércio exterior, importações, exportações e transferências financeiras entre instituições bancárias. Já o euro turismo toma a taxa comercial como base, mas acrescenta custos operacionais de logística, transporte de valores, seguro e a margem de lucro (spread) das casas de câmbio e bancos digitais.',
+          'Além da diferença de cotação, o comprador precisa considerar o IOF (Imposto sobre Operações Financeiras) e eventuais tarifas de envio. Para quem precisa enviar recursos para países da Zona do Euro — como Espanha, Portugal ou Alemanha — ou pagar despesas no exterior, comparar o VET (Valor Efetivo Total) no momento em que o mercado interbancário está aberto (entre 9h e 17h, horário de Brasília) evita pagar spreads noturnos mais elevados.',
+          '## Como funciona na prática: R$ 6,11 comercial versus R$ 6,55 + IOF no varejo',
+          'Na tela interbancária, a referência comercial reflete lotes atacadistas negociados entre grandes tesourarias, corretoras institucionais e empresas exportadoras sem entrega física de cédulas. Quando a operação migra para o atendimento ao consumidor final — seja na compra de papel-moeda em aeroportos, agências ou no carregamento de cartões internacionais —, o custo unitário incorpora armazenamento seguro, distribuição regional e risco cambial de estoque.',
+          'Por esse motivo, enquanto o euro comercial gira ao redor de R$ 6,11, a cotação turismo praticada no balcão pode alcançar patamares próximos de R$ 6,55 antes mesmo da incidência de tributos. Em transferências digitais ou contas multimoeda, o spread costuma ser menor do que no papel-moeda em espécie porque dispensa o manuseio físico das notas de euro.',
+          '## Passo a passo para calcular o Valor Efetivo Total (VET)',
+          'Regulamentado pelo Banco Central do Brasil, o VET reúne todos os componentes que saem do bolso do comprador por cada euro adquirido: taxa de câmbio aplicada (comercial + spread da instituição), tarifa bancária ou taxa de envio (como despesas SWIFT ou de ordem de pagamento) e o IOF correspondente à natureza da operação.',
+          'Para calcular o custo real antes de fechar o câmbio, vale aplicar uma conferência simples em três etapas:',
+          '• Multiplique o valor desejado em euros pela taxa final ofertada pela instituição (já incluindo o spread sobre o euro comercial).',
+          '• Some o IOF incidente sobre a modalidade escolhida e eventuais tarifas fixas de remessa cobradas pelo banco ou plataforma.',
+          '• Divida o total final pago em reais pela quantidade exata de euros creditados ou entregues em mãos — esse quociente é o seu VET por euro.',
+          '## Horário interbancário e planejamento para Europa',
+          'Fora da janela comercial brasileira, entre 17h e 9h (horário de Brasília), bem como em fins de semana e feriados, a liquidez local no par EUR/BRL diminui. Para proteger suas posições contra oscilações na abertura do mercado europeu e americano, muitas instituições ampliam automaticamente a margem de segurança no preço exibido no aplicativo. Concentrar cotações e fechamentos durante o pregão regular e acompanhar as variações em tempo real no conversor de câmbio permite economizar de forma consistente em remessas, investimentos e viagens à Europa.',
+        ],
+      },
+      en: {
+        tag: 'FX Guide & EUR/BRL',
+        title:
+          'Commercial Euro vs. Tourism Euro: What Is the Difference and How to Calculate the Real Purchase Cost',
+        summary:
+          'Understand why the spot quote shown on financial markets differs from the final price charged by banks, brokers, and currency exchange desks.',
+        dateAuthor: 'Dec 04, 2026 • DinhEuro Editorial',
+        source: 'Central Bank of Brazil (VET & FX rules), Brazilian Federal Revenue, and DinhEuro Editorial',
+        readingTime: '5 min read',
+        keywords: [
+          'commercial euro vs tourism euro difference',
+          'how to calculate total effective value vet euro',
+          'commercial euro 6.11 tourism euro 6.55 iof',
+          'international transfer spain portugal germany',
+          'interbank fx hours 9am 5pm brasilia',
+        ],
+        imageAlt:
+          'DinhEuro side-by-side comparison between Commercial Euro (R$ 6.11 for interbank operations and foreign trade) and Tourism Euro (R$ 6.55 + IOF for travel, cash, and cards)',
+        fullContent: [
+          'Anyone tracking the daily euro exchange rate on DinhEuro—which is trading today with an intraday low near R$ 6.11—often notices a meaningful gap when simulating an international transfer or purchasing physical currency. That gap exists because the currency market operates around two distinct reference rates: the commercial euro and the tourism euro.',
+          'The commercial euro is the official benchmark rate used in foreign trade, imports, exports, and wholesale financial transfers between banking institutions. The tourism euro, by contrast, uses the commercial rate as its baseline and adds operational logistics, armored cash transport, insurance, and the profit margin (spread) charged by exchange houses and digital banks.',
+          'Beyond the headline exchange-rate difference, buyers must also account for Brazil’s IOF (Tax on Financial Operations) and any applicable wire or processing fees. For anyone sending funds to Eurozone countries—such as Spain, Portugal, or Germany—or settling expenses abroad, comparing the VET (Total Effective Value) while the interbank market is open (between 9:00 a.m. and 5:00 p.m. Brasília time) avoids paying wider overnight spreads.',
+          '## How the Gap Works in Practice: R$ 6.11 Commercial vs. R$ 6.55 + IOF Retail',
+          'On interbank trading screens, the commercial quote reflects high-volume institutional lots settled among bank treasuries, corporate exporters, and brokers without physical banknote delivery. Once a transaction moves to retail consumer channels—such as airport currency counters, traditional branches, or prepaid travel card reloads—the unit cost incorporates vault security, regional distribution, and inventory FX risk.',
+          'For that reason, while the commercial euro hovers around R$ 6.11, retail tourism quotes at physical exchange desks can reach levels near R$ 6.55 even before taxes are added. On digital remittance platforms and multi-currency accounts, the applied spread is typically narrower than on physical cash because there is no banknote handling or vault logistics involved.',
+          '## Step-by-Step Guide to Calculating the Total Effective Value (VET)',
+          'Standardized by the Central Bank of Brazil, the VET consolidates every component paid out of pocket for each euro purchased: the final exchange rate (commercial rate plus institutional spread), any fixed wire or SWIFT processing charge, and the IOF rate corresponding to the type of transaction.',
+          'Before locking in a currency conversion, buyers can verify their true unit cost in three straightforward steps:',
+          '• Multiply the desired amount in euros by the institution’s offered rate (already incorporating its spread over the commercial euro).',
+          '• Add the applicable IOF tax for the selected channel along with any flat transfer or service fee charged by the bank or broker.',
+          '• Divide the total amount paid in Brazilian reais by the exact number of euros credited abroad or received in hand—that resulting figure is your true VET per euro.',
+          '## Interbank Trading Hours and Smart Planning for Europe',
+          'Outside Brazilian trading hours—between 5:00 p.m. and 9:00 a.m. Brasília time, as well as on weekends and holidays—local EUR/BRL liquidity thins out. To guard against opening gaps across European and U.S. sessions, many providers automatically widen safety spreads on retail apps. Scheduling quotes during regular interbank hours and comparing rates directly against live spot prices helps travelers, students, and families save consistently when funding expenses across Europe.',
+        ],
+      },
+      es: {
+        tag: 'Guía Cambiaria y EUR/BRL',
+        title:
+          'Euro comercial o euro turismo: cuál es la diferencia y cómo calcular el valor real de compra',
+        summary:
+          'Comprende por qué la cotización exhibida en el mercado financiero difiere del precio cobrado por bancos, brókeres y casas de cambio.',
+        dateAuthor: '04/12/2026 • Redacción DinhEuro',
+        source: 'Banco Central de Brasil (VET y Cambio), Receita Federal y Redacción DinhEuro',
+        readingTime: '5 min',
+        keywords: [
+          'euro comercial o euro turismo diferencia',
+          'como calcular valor efectivo total vet euro',
+          'cotizacion euro comercial 6 11 turismo 6 55 iof',
+          'remesa internacional espana portugal alemania',
+          'horario mercado interbancario 9h 17h brasilia',
+        ],
+        imageAlt:
+          'Comparativo visual de DinhEuro entre Euro Comercial (R$ 6,11 para operaciones interbancarias y comercio exterior) y Euro Turismo (R$ 6,55 + IOF para viajes, efectivo y tarjetas)',
+        fullContent: [
+          'Quienes siguen diariamente la cotización del euro en DinhEuro —que opera hoy con un mínimo cercano a R$ 6,11— suelen notar una diferencia relevante al simular una remesa internacional o comprar moneda en efectivo. Esta brecha ocurre porque el mercado cambiario opera con dos referencias distintas: el euro comercial y el euro turismo.',
+          'El euro comercial es la tasa oficial utilizada en operaciones de comercio exterior, importaciones, exportaciones y transferencias financieras entre instituciones bancarias. En cambio, el euro turismo toma como base la cotización comercial, pero añade costos operativos de logística, transporte de valores, seguro y el margen de ganancia (spread) de las casas de cambio y bancos digitales.',
+          'Además de la diferencia en la cotización, el comprador debe considerar el IOF (Impuesto sobre Operaciones Financieras) y eventuales comisiones de envío. Para quienes necesitan transferir fondos hacia países de la Zona Euro —como España, Portugal o Alemania— o abonar gastos en el exterior, comparar el VET (Valor Efectivo Total) mientras el mercado interbancario está abierto (entre 9h y 17h, hora de Brasilia) evita pagar spreads nocturnos más elevados.',
+          '## Cómo se refleja en la práctica: R$ 6,11 comercial frente a R$ 6,55 + IOF',
+          'En las pantallas interbancarias, la referencia comercial responde a lotes mayoristas liquidados entre grandes tesorerías, corredores institucionales y empresas exportadoras sin entrega física de billetes. Cuando la operación pasa al canal minorista —como ventanillas de aeropuertos, agencias físicas o carga de tarjetas internacionales—, el precio por unidad absorbe custodia segura, distribución regional y riesgo cambiario de inventario.',
+          'Por esa razón, mientras el euro comercial ronda los R$ 6,11, la cotización de turismo en ventanilla puede ubicarse cerca de R$ 6,55 incluso antes de sumar impuestos. En envíos digitales o cuentas multidivisa, el spread suele ser menor que en el efectivo porque se eliminan los costos físicos de traslado y almacenamiento de billetes.',
+          '## Paso a paso para calcular el Valor Efectivo Total (VET)',
+          'Regulado por el Banco Central de Brasil, el VET reúne todos los conceptos abonados realmente por cada euro adquirido: tasa aplicada (comercial más spread de la entidad), comisiones fijas de transferencia o gestión y el IOF correspondiente según el instrumento utilizado.',
+          'Antes de confirmar una operación cambiaria, conviene aplicar una verificación en tres pasos simples:',
+          '• Multiplica el monto deseado en euros por la cotización final ofrecida por la institución (incluyendo su spread sobre el euro comercial).',
+          '• Suma el IOF aplicable a la modalidad elegida junto con cualquier tarifa fija de envío cobrada por el banco o plataforma.',
+          '• Divide el desembolso total en reales por la cantidad exacta de euros acreditados o entregados en mano: ese resultado es tu VET real por euro.',
+          '## Ventana interbancaria y planificación hacia Europa',
+          'Fuera del horario bursátil brasileño —entre las 17h y las 9h hora de Brasilia, además de fines de semana y feriados— disminuye la liquidez local del par EUR/BRL. Para cubrir riesgos de apertura entre las sesiones de Europa y Estados Unidos, numerosas entidades amplían automáticamente su margen de seguridad en aplicaciones minoristas. Concentrar cotizaciones durante el horario regular y contrastarlas con el precio comercial en tiempo real permite ahorrar de forma constante en remesas y viajes.',
+        ],
+      },
+    },
+  },
+  {
     id: 'eua-servicos-aceleram-novembro-ism-55-8-fed-2026',
     isoDate: '2026-12-03',
     imageUrl: '/assets/aistudio/image_42070b15.png',
