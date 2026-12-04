@@ -139,42 +139,67 @@ export const FocusRadarPanel: React.FC = () => {
             <thead>
               <tr className="border-b border-[#E2E8F0] dark:border-slate-800 bg-[#F8FAFC] dark:bg-slate-900/50 text-[10px] font-bold text-[#475569] dark:text-slate-400 uppercase tracking-wider">
                 <th className="py-2 px-3">{data.colIndicator}</th>
-                <th className="py-2 px-2.5 text-right text-[#006B52] dark:text-emerald-400">2026</th>
-                <th className="py-2 px-2.5 text-right">2027</th>
-                <th className="py-2 px-2.5 text-right">2028</th>
-                <th className="py-2 px-3 text-right">2029</th>
+                <th className="py-2 px-2.5 text-right text-[#006B52] dark:text-emerald-400 whitespace-nowrap">{data.col2026}</th>
+                <th className="py-2 px-2.5 text-left whitespace-nowrap">{data.colTrend}</th>
+                <th className="py-2 px-2.5 text-right whitespace-nowrap">{data.col2027}</th>
+                <th className="py-2 px-2.5 text-right whitespace-nowrap">{data.col2028}</th>
+                <th className="py-2 px-3 text-right whitespace-nowrap">{data.col2029}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#E2E8F0] dark:divide-slate-800/60">
-              {data.rows.map((row) => (
-                <tr key={row.indicator} className="hover:bg-[#F4F7F9] dark:hover:bg-slate-800/40 transition">
-                  <td className="py-2 px-3">
-                    <div className="flex items-center gap-1.5">
-                      {row.trend === 'up' && <TrendingUp className="w-3 h-3 text-[#D99B00] dark:text-amber-400 flex-shrink-0" />}
-                      {row.trend === 'down' && <TrendingDown className="w-3 h-3 text-[#009B77] dark:text-emerald-400 flex-shrink-0" />}
-                      {row.trend === 'stable' && <Minus className="w-3 h-3 text-[#003399] dark:text-sky-400 flex-shrink-0" />}
-                      <span className="font-bold text-[#0F172A] dark:text-white">{row.indicator}</span>
-                      <span className="text-[10px] text-[#475569] dark:text-slate-400">({row.unit})</span>
-                    </div>
-                  </td>
-                  <td
-                    className={`py-2 px-2.5 text-right font-mono-numbers font-extrabold ${
-                      row.highlight2026 ? 'text-[#006B52] dark:text-emerald-400' : 'text-[#0F172A] dark:text-slate-100'
-                    }`}
-                  >
-                    {row.y2026}
-                  </td>
-                  <td className="py-2 px-2.5 text-right font-mono-numbers text-[#1E293B] dark:text-slate-300">
-                    {row.y2027}
-                  </td>
-                  <td className="py-2 px-2.5 text-right font-mono-numbers text-[#1E293B] dark:text-slate-300">
-                    {row.y2028}
-                  </td>
-                  <td className="py-2 px-3 text-right font-mono-numbers text-[#1E293B] dark:text-slate-300">
-                    {row.y2029}
-                  </td>
-                </tr>
-              ))}
+              {data.rows.map((row) => {
+                const tone = row.trendTone ?? row.trend;
+                const trendColorClass =
+                  tone === 'up'
+                    ? 'text-[#B45309] dark:text-amber-400'
+                    : tone === 'down' || tone === 'improve'
+                    ? 'text-[#006B52] dark:text-emerald-400'
+                    : 'text-[#475569] dark:text-slate-400';
+
+                return (
+                  <tr key={row.indicator} className="hover:bg-[#F4F7F9] dark:hover:bg-slate-800/40 transition">
+                    <td className="py-2 px-3 whitespace-nowrap">
+                      <div className="flex items-center gap-1.5">
+                        {row.trend === 'up' && (
+                          <TrendingUp
+                            className={`w-3 h-3 flex-shrink-0 ${
+                              tone === 'improve'
+                                ? 'text-[#009B77] dark:text-emerald-400'
+                                : 'text-[#D99B00] dark:text-amber-400'
+                            }`}
+                          />
+                        )}
+                        {row.trend === 'down' && <TrendingDown className="w-3 h-3 text-[#009B77] dark:text-emerald-400 flex-shrink-0" />}
+                        {row.trend === 'stable' && <Minus className="w-3 h-3 text-[#003399] dark:text-sky-400 flex-shrink-0" />}
+                        <span className="font-bold text-[#0F172A] dark:text-white">{row.indicator}</span>
+                        <span className="text-[10px] text-[#475569] dark:text-slate-400">({row.unit})</span>
+                      </div>
+                    </td>
+                    <td
+                      className={`py-2 px-2.5 text-right font-mono-numbers font-extrabold whitespace-nowrap ${
+                        row.highlight2026 ? 'text-[#006B52] dark:text-emerald-400' : 'text-[#0F172A] dark:text-slate-100'
+                      }`}
+                    >
+                      {row.y2026}
+                    </td>
+                    <td className={`py-2 px-2.5 text-[11px] font-semibold whitespace-nowrap ${trendColorClass}`}>
+                      <span className="inline-flex items-center gap-1">
+                        <span>{row.trend === 'up' ? '▲' : row.trend === 'down' ? '▼' : '▬'}</span>
+                        <span>{row.trendLabel}</span>
+                      </span>
+                    </td>
+                    <td className="py-2 px-2.5 text-right font-mono-numbers text-[#1E293B] dark:text-slate-300 whitespace-nowrap">
+                      {row.y2027}
+                    </td>
+                    <td className="py-2 px-2.5 text-right font-mono-numbers text-[#1E293B] dark:text-slate-300 whitespace-nowrap">
+                      {row.y2028}
+                    </td>
+                    <td className="py-2 px-3 text-right font-mono-numbers text-[#1E293B] dark:text-slate-300 whitespace-nowrap">
+                      {row.y2029}
+                    </td>
+                  </tr>
+                );
+              })}
             </tbody>
           </table>
         </div>
@@ -193,9 +218,35 @@ export const FocusRadarPanel: React.FC = () => {
           {data.editorialP1}
         </p>
 
-        <p className="text-xs text-[#1E293B] dark:text-slate-300 leading-relaxed">
-          {data.editorialP2}
-        </p>
+        {data.editorialHighlights && data.editorialHighlights.length > 0 && (
+          <ul className="space-y-1.5 pl-1">
+            {data.editorialHighlights.map((item) => {
+              const colonIdx = item.indexOf(':');
+              const hasLabel = colonIdx > 0;
+              return (
+                <li key={item} className="text-xs text-[#1E293B] dark:text-slate-300 leading-relaxed flex items-start gap-2">
+                  <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#009B77] dark:bg-emerald-400 flex-shrink-0" />
+                  <span>
+                    {hasLabel ? (
+                      <>
+                        <strong className="text-[#0F172A] dark:text-white">{item.slice(0, colonIdx + 1)}</strong>
+                        {item.slice(colonIdx + 1)}
+                      </>
+                    ) : (
+                      item
+                    )}
+                  </span>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+
+        {data.editorialP2 && (
+          <p className="text-xs text-[#1E293B] dark:text-slate-300 leading-relaxed">
+            {data.editorialP2}
+          </p>
+        )}
 
         <footer className="pt-2 border-t border-[#E2E8F0] dark:border-slate-800/80 flex items-center gap-1.5 text-[10px] text-[#475569] dark:text-slate-400">
           <ShieldCheck className="w-3.5 h-3.5 text-[#009B77] dark:text-emerald-400 flex-shrink-0" />
