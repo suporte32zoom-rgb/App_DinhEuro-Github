@@ -60,6 +60,91 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'ocde-revisa-para-cima-pib-global-2026-investimentos-ia',
+    isoDate: '2026-12-04',
+    imageUrl: '/assets/aistudio/image_ba80827f.png',
+    translations: {
+      pt: {
+        tag: 'Economia Global & OCDE',
+        title:
+          'OCDE revisa para cima projeção do PIB global em 2026, citando resiliência de investimentos e IA',
+        summary:
+          'Organização eleva estimativa de crescimento mundial para 3,2% neste ano, superando expectativas anteriores, impulsionada por resultados sólidos no 3º trimestre e boom tecnológico, apesar dos riscos geopolíticos e inflacionários persistentes.',
+        dateAuthor: '04/12/2026 • Redação DinhEuro',
+        source: 'OCDE (Perspectiva Econômica Global), Eurostat e Agência Estado',
+        readingTime: '4 min',
+        keywords: [
+          'ocde pib global 2026 3 2 por cento',
+          'projecao crescimento mundial 2027 2028 3 3',
+          'inflacao g20 3 9 por cento 2026',
+          'investimentos inteligencia artificial produtividade ocde',
+          'comercio global tarifas el nino bancos centrais',
+        ],
+        imageAlt:
+          'Painel financeiro do DinhEuro com a projeção do PIB global de 2026 pela OCDE subindo de 2,9% para 3,2%, destacando resultados do 3º trimestre, apoio fiscal, boom de IA e inflação do G20 em 3,9%',
+        fullContent: [
+          'A Organização para a Cooperação e Desenvolvimento Econômico (OCDE) elevou sua projeção de crescimento do Produto Interno Bruto (PIB) mundial em 2026 para 3,2%, acima dos 2,9% estimados em setembro. Para 2027 e 2028, a entidade manteve a previsão de expansão em 3,3% ao ano.',
+          '## Impulso do 3º trimestre, estímulo fiscal e boom de IA',
+          'Segundo o relatório de Perspectiva Econômica Global divulgado nesta sexta-feira (4), o desempenho mais forte no trimestre encerrado em setembro, políticas fiscais de apoio, maior oferta de energia fora do Golfo e a aceleração dos investimentos corporativos em Inteligência Artificial (IA) sustentaram o ritmo global.',
+          '## Inflação do G20, comércio e cenários de risco',
+          'Apesar da revisão positiva, a OCDE projeta que a inflação cheia do G20 suba de 3,4% em 2025 para 3,9% em 2026 antes de recuar a 3,7% em 2027 e 2,8% em 2028, enquanto o comércio mundial deve desacelerar de 5% neste ano para 4,1% em 2027. Em um cenário adverso com energia cara, El Niño e tarifas, o PIB global perderia 0,7 p.p. em 2027; já uma distensão no Oriente Médio com adoção ampla de IA somaria de 0,2 a 0,6 p.p. ao ano na produtividade.',
+        ],
+      },
+      en: {
+        tag: 'Global Economy & OECD',
+        title:
+          'OECD Upgrades 2026 Global GDP Forecast, Citing Investment Resilience and AI Boom',
+        summary:
+          'Organization raises its world growth estimate to 3.2% this year, topping earlier expectations on solid Q3 results and technology spending despite persistent geopolitical and inflation risks.',
+        dateAuthor: 'Dec 04, 2026 • DinhEuro Editorial',
+        source: 'OECD (Economic Outlook), Eurostat, and Agência Estado',
+        readingTime: '4 min read',
+        keywords: [
+          'oecd global gdp 2026 3.2 percent',
+          'world growth forecast 2027 2028 3.3',
+          'g20 headline inflation 3.9 percent 2026',
+          'ai investment productivity oecd outlook',
+          'global trade tariffs el nino central banks',
+        ],
+        imageAlt:
+          'DinhEuro studio display showing the OECD 2026 global GDP upgrade from 2.9% to 3.2%, highlighting stronger Q3 results, fiscal support, AI investment boom, and 3.9% G20 inflation',
+        fullContent: [
+          'The Organisation for Economic Co-operation and Development (OECD) revised its 2026 global Gross Domestic Product (GDP) growth forecast up to 3.2%, beating its September estimate of 2.9%. For both 2027 and 2028, the Paris-based body maintained projections for 3.3% annual expansion.',
+          '## Key drivers: Q3 resilience, fiscal support, and AI spending',
+          'In its quarterly Economic Outlook published Friday (December 4), the OECD credited stronger-than-expected third-quarter performance, fiscal stimulus across major economies, expanded non-Gulf energy supply, and accelerating corporate investment in Artificial Intelligence (AI) for lifting global momentum.',
+          '## G20 inflation, trade headwinds, and scenario risks',
+          'Still, the OECD expects G20 headline inflation to climb from 3.4% in 2025 to 3.9% in 2026 before easing to 3.7% in 2027 and 2.8% in 2028, while world trade slows from 5.0% in 2026 to 4.1% in 2027 amid tariff friction. An adverse shock combining high energy prices, El Niño crop disruptions, and trade escalation could shave 0.7 percentage points off 2027 GDP, whereas Middle East de-escalation and broader AI adoption could add 0.2 to 0.6 points per year to productivity.',
+        ],
+      },
+      es: {
+        tag: 'Economía Global y OCDE',
+        title:
+          'La OCDE revisa al alza la proyección del PIB global en 2026, citando resiliencia inversora e IA',
+        summary:
+          'La organización eleva su estimación de crecimiento mundial al 3,2% este año, por encima de previsiones previas, impulsada por sólidos resultados del 3.º trimestre y el auge tecnológico pese a riesgos geopolíticos e inflacionarios.',
+        dateAuthor: '04/12/2026 • Redacción DinhEuro',
+        source: 'OCDE (Perspectivas Económicas), Eurostat y Agência Estado',
+        readingTime: '4 min',
+        keywords: [
+          'ocde pib global 2026 3 2 por ciento',
+          'proyeccion crecimiento mundial 2027 2028 3 3',
+          'inflacion g20 3 9 por ciento 2026',
+          'inversion inteligencia artificial productividad ocde',
+          'comercio mundial aranceles el nino bancos centrales',
+        ],
+        imageAlt:
+          'Panel financiero de DinhEuro con la mejora de proyección del PIB global 2026 de la OCDE del 2,9% al 3,2%, destacando resultados del 3.º trimestre, apoyo fiscal, auge de IA e inflación del G20 en 3,9%',
+        fullContent: [
+          'La Organización para la Cooperación y el Desarrollo Económicos (OCDE) elevó su previsión de crecimiento del Producto Interno Bruto (PIB) mundial en 2026 al 3,2%, superando el 2,9% calculado en septiembre. Para 2027 y 2028, el organismo mantuvo una proyección de expansión del 3,3% anual.',
+          '## Motores: resultados del 3.º trimestre, apoyo fiscal y auge de IA',
+          'Según el informe trimestral de Perspectivas Económicas difundido este viernes (4), el mayor dinamismo observado en el trimestre cerrado en septiembre, las políticas fiscales de estímulo, la ampliación de oferta energética fuera del Golfo y la fuerte inversión corporativa en Inteligencia Artificial (IA) sostuvieron la actividad global.',
+          '## Inflación del G20, comercio y escenarios de riesgo',
+          'No obstante, la OCDE prevé que la inflación general del G20 suba del 3,4% en 2025 al 3,9% en 2026 antes de moderarse al 3,7% en 2027 y 2,8% en 2028, mientras el comercio global desacelera del 5% en 2026 al 4,1% en 2027 por mayores aranceles. Un escenario adverso con energía cara, El Niño y escalada comercial restaría 0,7 puntos porcentuales al PIB de 2027; en cambio, una distensión en Oriente Medio junto con mayor adopción de IA aportaría entre 0,2 y 0,6 puntos anuales de productividad.',
+        ],
+      },
+    },
+  },
+  {
     id: 'euro-comercial-ou-euro-turismo-diferenca-vet-2026',
     isoDate: '2026-12-04',
     imageUrl: '/assets/aistudio/image_39b5c4bc.png',

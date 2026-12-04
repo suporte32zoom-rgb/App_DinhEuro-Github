@@ -134,7 +134,8 @@ function detectTopicBucket(article: PublishedNewsArticle): TopicBucket {
     id.includes('copom') ||
     id.includes('ppi-zona-do-euro') ||
     id.includes('ism-55-8') ||
-    id.includes('fed-2026')
+    id.includes('fed-2026') ||
+    id.includes('ocde-revisa')
   ) {
     return 'monetary_rates';
   }
