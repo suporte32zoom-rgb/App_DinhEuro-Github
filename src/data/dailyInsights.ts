@@ -60,6 +60,91 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'cupula-mercosul-montevideu-tensao-milei-lula-2026',
+    isoDate: '2026-12-04',
+    imageUrl: '/assets/aistudio/image_ceb3ea32.png',
+    translations: {
+      pt: {
+        tag: 'Mercosul & Diplomacia',
+        title:
+          'Cúpula do Mercosul em Montevidéu: tensão entre Milei e Lula domina debate sobre futuro comercial do bloco',
+        summary:
+          'Argentina assume presidência rotativa com agenda de flexibilização das regras de negociação externa, confrontando a posição histórica do Brasil em momento de grave crise diplomática entre os dois líderes.',
+        dateAuthor: '04/12/2026 • Redação DinhEuro',
+        source: 'Reuters, Agência Estado e Cúpula do Mercosul em Montevidéu',
+        readingTime: '4 min',
+        keywords: [
+          'cupula mercosul montevideu dezembro 2026',
+          'milei lula tensao comercial bilateralismo',
+          'pablo quirno mauro vieira flexibilizacao mercosul',
+          'maros sefcovic exportacoes mercosul ue 27 por cento',
+          'acordo mercosul uniao europeia comercio exterior',
+        ],
+        imageAlt:
+          'Mesa plenária da Cúpula do Mercosul em Montevidéu em 4 de dezembro de 2026 com Javier Milei, Luiz Inácio Lula da Silva, delegações sul-americanas e painel oficial do DinhEuro',
+        fullContent: [
+          'Os presidentes dos países-membros do Mercosul reúnem-se nesta sexta-feira (4), em Montevidéu, na passagem da presidência rotativa para a Argentina sob forte tensão política. Enquanto Buenos Aires, representada pelo chanceler Pablo Quirno, defende flexibilizar as regras para firmar acordos bilaterais no primeiro semestre de 2027, o chanceler brasileiro Mauro Vieira reiterou que o bloco ganha mais negociando em conjunto.',
+          '## Abismo diplomático entre Lula e Milei',
+          'O encontro marca a primeira reunião presencial entre Luiz Inácio Lula da Silva e Javier Milei após a eleição presidencial brasileira de outubro. O histórico de atritos, a retirada do embaixador brasileiro de Buenos Aires e a ausência de convite a Milei para a posse em 5 de janeiro ampliam a dificuldade de consenso, mesmo enquanto o Brasil avalia negociações bilaterais como alternativa defensiva caso outros sócios avancem sozinhos.',
+          '## Pressão pela agenda com a União Europeia',
+          'Na agenda externa, o comissário europeu de Comércio, Maroš Šefčovič, destacou em Montevidéu que as exportações do Mercosul para a União Europeia avançaram 27% desde 1º de maio, enquanto as vendas europeias ao bloco cresceram quase 9%, reforçando a urgência de ratificação e estabilidade institucional.',
+        ],
+      },
+      en: {
+        tag: 'Mercosur & Diplomacy',
+        title:
+          'Mercosur Summit in Montevideo: Milei–Lula Tension Dominates Debate Over the Bloc’s Trade Future',
+        summary:
+          'Argentina assumes the rotating presidency pushing to loosen external trade-negotiation rules, clashing with Brazil’s historic unified-bloc stance amid a severe diplomatic rift between the two leaders.',
+        dateAuthor: 'Dec 04, 2026 • DinhEuro Editorial',
+        source: 'Reuters, Agência Estado, and Mercosur Summit in Montevideo',
+        readingTime: '4 min read',
+        keywords: [
+          'mercosur summit montevideo december 2026',
+          'milei lula trade tension bilateralism',
+          'pablo quirno mauro vieira mercosur flexibility',
+          'maros sefcovic mercosur eu exports 27 percent',
+          'eu mercosur trade agreement south america',
+        ],
+        imageAlt:
+          'Plenary table at the Mercosur Summit in Montevideo on December 4, 2026 featuring Javier Milei, Luiz Inácio Lula da Silva, regional delegations, and DinhEuro studio banner',
+        fullContent: [
+          'Mercosur heads of state gathered Friday (December 4) in Montevideo as Argentina assumed the bloc’s rotating presidency amid sharp strategic friction. Foreign Minister Pablo Quirno signaled that loosening rules for independent bilateral agreements will anchor Argentina’s first-half 2027 agenda, confronting Brazil’s Foreign Minister Mauro Vieira, who warned that fragmentation weakens collective bargaining power.',
+          '## Deep diplomatic rift between Lula and Milei',
+          'The summit marks the first face-to-face meeting between Luiz Inácio Lula da Silva and Javier Milei since Brazil’s October election. Following months of political attacks, the withdrawal of Brazil’s ambassador from Buenos Aires, and Brasilia’s decision not to invite Milei to the January 5 inauguration, consensus within the customs union faces severe headwinds—even as Brazil quietly considers bilateral tracks such as Canada if partners break ranks.',
+          '## EU–Mercosur trade momentum in focus',
+          'On the external front, European Trade Commissioner Maroš Šefčovič urged ratification in Montevideo, reporting that Mercosur exports to the European Union climbed 27% since May 1 while EU shipments to South America rose nearly 9%.',
+        ],
+      },
+      es: {
+        tag: 'Mercosur y Diplomacia',
+        title:
+          'Cumbre del Mercosur en Montevideo: la tensión entre Milei y Lula domina el debate sobre el futuro comercial del bloque',
+        summary:
+          'Argentina asume la presidencia pro tempore con una agenda para flexibilizar las negociaciones externas, chocando con la postura histórica de Brasil en medio de una grave crisis diplomática entre ambos líderes.',
+        dateAuthor: '04/12/2026 • Redacción DinhEuro',
+        source: 'Reuters, Agência Estado y Cumbre del Mercosur en Montevideo',
+        readingTime: '4 min',
+        keywords: [
+          'cumbre mercosur montevideo diciembre 2026',
+          'milei lula tension comercial bilateralismo',
+          'pablo quirno mauro vieira flexibilizacion mercosur',
+          'maros sefcovic exportaciones mercosur ue 27 por ciento',
+          'acuerdo mercosur union europea comercio exterior',
+        ],
+        imageAlt:
+          'Mesa plenaria de la Cumbre del Mercosur en Montevideo el 4 de diciembre de 2026 con Javier Milei, Luiz Inácio Lula da Silva, delegaciones sudamericanas y panel oficial de DinhEuro',
+        fullContent: [
+          'Los presidentes del Mercosur se reúnen este viernes (4) en Montevideo para el traspaso de la presidencia rotativa a Argentina bajo fuerte tensión política. Mientras el canciller argentino Pablo Quirno anticipó que priorizará la flexibilización para negociar acuerdos bilaterales durante el primer semestre de 2027, el canciller brasileño Mauro Vieira defendió la articulación conjunta frente a la fragmentación.',
+          '## Abismo diplomático entre Lula y Milei',
+          'La cita marca el primer encuentro presencial entre Luiz Inácio Lula da Silva y Javier Milei tras las elecciones brasileñas de octubre. El historial de ataques políticos, el retiro del embajador de Brasil en Buenos Aires y la falta de invitación a Milei para la investidura del 5 de enero complican cualquier consenso, incluso mientras Brasil evalúa tratativas bilaterales como con Canadá si otros socios avanzan por separado.',
+          '## Impulso comercial con la Unión Europea',
+          'En la agenda externa, el comisario europeo de Comercio, Maroš Šefčovič, destacó en Montevideo que las exportaciones del Mercosur hacia la Unión Europea crecieron 27% desde el 1 de mayo y las ventas europeas al bloque subieron casi 9%, subrayando la urgencia de consolidar la ratificación.',
+        ],
+      },
+    },
+  },
+  {
     id: 'ocde-revisa-para-cima-pib-global-2026-investimentos-ia',
     isoDate: '2026-12-04',
     imageUrl: '/assets/aistudio/image_ba80827f.png',

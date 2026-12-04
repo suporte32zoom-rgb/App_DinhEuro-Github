@@ -145,7 +145,8 @@ function detectTopicBucket(article: PublishedNewsArticle): TopicBucket {
   if (
     id.includes('mercosul-ue') ||
     id.includes('ue-mercosul') ||
-    id.includes('mercosul-uniao-europeia')
+    id.includes('mercosul-uniao-europeia') ||
+    id.includes('cupula-mercosul')
   ) {
     return 'mercosur_eu';
   }

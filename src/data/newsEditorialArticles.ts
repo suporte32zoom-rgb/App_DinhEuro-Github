@@ -13,6 +13,122 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'cupula-mercosul-montevideu-tensao-milei-lula-2026',
+    isoDate: '2026-12-04',
+    imageUrl: '/assets/aistudio/image_ceb3ea32.png',
+    categories: ['Política & Fiscal', 'Macro & Câmbio', 'Mercados & B3'],
+    translations: {
+      pt: {
+        tag: 'Mercosul & Diplomacia',
+        title:
+          'Cúpula do Mercosul em Montevidéu: tensão entre Milei e Lula domina debate sobre futuro comercial do bloco',
+        summary:
+          'Argentina assume presidência rotativa com agenda de flexibilização das regras de negociação externa, confrontando a posição histórica do Brasil em momento de grave crise diplomática entre os dois líderes.',
+        dateAuthor: '04/12/2026 • Redação DinhEuro',
+        source: 'Reuters, Agência Estado e Cúpula do Mercosul em Montevidéu',
+        readingTime: '5 min',
+        keywords: [
+          'cupula mercosul montevideu dezembro 2026',
+          'milei lula tensao comercial bilateralismo',
+          'pablo quirno mauro vieira flexibilizacao',
+          'maros sefcovic exportacoes mercosul ue 27 por cento',
+          'canada acordos bilaterais uniao aduaneira',
+        ],
+        imageAlt:
+          'Mesa plenária da Cúpula do Mercosul em Montevidéu em 4 de dezembro de 2026 com Javier Milei, Luiz Inácio Lula da Silva, delegações sul-americanas e painel oficial do DinhEuro',
+        fullContent: [
+          'Os presidentes dos países-membros do Mercosul reúnem-se nesta sexta-feira (4), em Montevidéu, sob um clima de alta tensão política e divergências estratégicas profundas. A cúpula, que marca a passagem da presidência rotativa do bloco para a Argentina, coloca em xeque a própria essência da união aduaneira sul-americana.',
+          'O ponto central da discussão é a flexibilização das regras comerciais. Historicamente, o Mercosul negocia acordos comerciais com terceiros países em bloco (bloco unificado). No entanto, as crescentes pressões de membros como Uruguai e, agora, da Argentina, por maior liberdade para firmar acordos bilaterais independentes, ameaçam fragmentar o grupo.',
+          'O debate ganha contornos críticos devido à deterioração das relações entre Brasil e Argentina, as duas maiores economias do bloco, agravado pela animosidade pessoal entre os presidentes Luiz Inácio Lula da Silva e Javier Milei.',
+          '## Disputa Comercial: Bloco vs. Bilateralismo',
+          'A Argentina, sob o comando de Milei, já sinalizou que utilizará sua presidência para defender a mudança. “A flexibilização nas negociações com terceiros e o fortalecimento da área de livre comércio serão as prioridades econômicas da Presidência Pro Tempore da Argentina durante o primeiro semestre de 2027”, afirmou o chanceler argentino, Pablo Quirno, durante reunião ministerial na quinta-feira (3). Para o governo argentino, “ser membro deve significar ampliar a liberdade de cada membro para comercializar com seus vizinhos e com o resto do mundo”.',
+          'Em contrapartida, o Brasil mantém a defesa da negociação conjunta. O chanceler brasileiro, Mauro Vieira, expressou “a convicção de que nossos países têm mais a ganhar quando conseguem articular seus interesses e agir em conjunto, e muito a perder quando optam pela fragmentação”.',
+          'Nos bastidores, fontes diplomáticas brasileiras indicam que, embora o Brasil defenda a unidade, não descarta a possibilidade de avançar com negociações bilaterais (como com o Canadá, conforme noticiado pela Reuters esta semana) caso outros membros continuem a fazê-lo, o que, na prática, descaracterizaria o bloco.',
+          '## Risco Diplomático e a Relação Lula-Milei',
+          'As divergências comerciais ressurgem em meio a um abismo diplomático entre os presidentes. A reunião em Montevidéu marca o primeiro encontro presencial entre Lula e Milei desde a vitória do petista em outubro, que derrotou o aliado próximo do líder argentino, Flávio Bolsonaro.',
+          'O histórico de ataques de Milei e de seu chanceler a Lula, às instituições brasileiras e ao resultado eleitoral — culminando na recusa de Milei em parabenizar o brasileiro e na retirada permanente do embaixador do Brasil em Buenos Aires — criou um clima insustentável. Em um gesto raro, o governo brasileiro decidiu não convidar Milei para sua posse em 5 de janeiro.',
+          'Para analistas, como Nicholas Watson, da consultoria Teneo, as diferenças políticas dentro do bloco “estão sendo agravadas pelas animosidades pessoais dos líderes”, complicando ainda mais a busca por um consenso.',
+          '## O Cenário Externo',
+          'O debate sobre flexibilização ocorre em um momento em que o Mercosul tenta acelerar sua agenda externa. Após 20 anos, o bloco busca implementar o acordo histórico firmado em maio com a União Europeia.',
+          'O comissário europeu para o Comércio e a Segurança Econômica, Maroš Šefčovič, presente em Montevidéu, trouxe dados positivos para pressionar pela ratificação: as exportações do Mercosul para a UE aumentaram 27% desde 1º de maio, enquanto as exportações da UE para o bloco sul-americano subiram quase 9%.',
+          'Apesar dos números, as crises interna e diplomática entre os sócios fundadores tornam qualquer avanço coletivo um desafio diplomático monumental — fator acompanhado de perto por exportadores sul-americanos e mesas de câmbio atentas ao impacto sobre os fluxos comerciais em euro e dólar ao longo de 2027.',
+        ],
+      },
+      en: {
+        tag: 'Mercosur & Diplomacy',
+        title:
+          'Mercosur Summit in Montevideo: Milei–Lula Tension Dominates Debate Over the Bloc’s Trade Future',
+        summary:
+          'Argentina assumes the rotating presidency pushing to loosen external trade-negotiation rules, clashing with Brazil’s historic unified-bloc stance amid a severe diplomatic rift between the two leaders.',
+        dateAuthor: 'Dec 04, 2026 • DinhEuro Editorial',
+        source: 'Reuters, Agência Estado, and Mercosur Summit in Montevideo',
+        readingTime: '5 min read',
+        keywords: [
+          'mercosur summit montevideo december 2026',
+          'milei lula trade tension bilateralism',
+          'pablo quirno mauro vieira mercosur flexibility',
+          'maros sefcovic mercosur eu exports 27 percent',
+          'canada bilateral talks south american customs union',
+        ],
+        imageAlt:
+          'Plenary table at the Mercosur Summit in Montevideo on December 4, 2026 featuring Javier Milei, Luiz Inácio Lula da Silva, regional delegations, and DinhEuro studio banner',
+        fullContent: [
+          'Presidents of the Mercosur member nations are meeting this Friday (December 4) in Montevideo amid heightened political tension and deep strategic divisions. The summit, which marks the handover of the bloc’s rotating presidency to Argentina, puts the core structure of the South American customs union to the test.',
+          'At the center of the debate is whether to loosen Mercosur’s external trade rules. Historically, the bloc has negotiated trade pacts with third countries strictly as a unified group. However, mounting pressure from Uruguay and now Argentina for greater freedom to strike independent bilateral accords threatens to fragment the alliance.',
+          'The dispute carries acute weight due to deteriorating bilateral ties between Brazil and Argentina—the bloc’s two largest economies—compounded by open personal animosity between Presidents Luiz Inácio Lula da Silva and Javier Milei.',
+          '## Trade Dispute: Unified Bloc vs. Bilateralism',
+          'Under Milei’s leadership, Argentina has already signaled that it will use its presidency to push for rule changes. “Flexibility in negotiations with third parties and strengthening the free-trade area will be the economic priorities of Argentina’s Pro Tempore Presidency during the first half of 2027,” Argentine Foreign Minister Pablo Quirno said during Thursday’s ministerial session. According to Buenos Aires, “membership must mean expanding each member’s freedom to trade with neighbors and the rest of the world.”',
+          'In contrast, Brazil continues to champion collective negotiation. Brazilian Foreign Minister Mauro Vieira voiced “the conviction that our countries have far more to gain when they align interests and act together, and much to lose when they choose fragmentation.”',
+          'Behind closed doors, Brazilian diplomatic sources indicate that while Brasilia prefers unity, it does not rule out pursuing bilateral deals of its own—such as with Canada, as reported by Reuters this week—if other members press ahead unilaterally, a path that would effectively hollow out the customs union.',
+          '## Diplomatic Rift and the Lula–Milei Relationship',
+          'These commercial disagreements unfold across a wide diplomatic divide between the two presidents. Montevideo marks the first in-person encounter between Lula and Milei since the Brazilian leader’s October election victory over Milei’s close political ally, Flávio Bolsonaro.',
+          'A track record of harsh criticism by Milei and his foreign minister aimed at Lula, Brazilian institutions, and the election outcome—culminating in Milei’s refusal to congratulate Lula and the permanent recall of Brazil’s ambassador in Buenos Aires—has created an untenable diplomatic climate. In a rare move, Brazil’s government opted not to invite Milei to Lula’s January 5 inauguration.',
+          'Analysts such as Nicholas Watson of advisory firm Teneo warn that policy divergences inside the bloc “are being compounded by personal animosities between the leaders,” further complicating prospects for consensus.',
+          '## The External Trade Backdrop',
+          'The flexibility clash arrives just as Mercosur tries to accelerate its global trade agenda. After more than two decades of talks, the South American bloc is working to implement the landmark agreement signed in May with the European Union.',
+          'European Commissioner for Trade and Economic Security Maroš Šefčovič, attending the Montevideo meetings, cited encouraging figures to urge ratification: Mercosur exports to the EU surged 27% since May 1, while EU exports to the South American bloc climbed nearly 9%.',
+          'Despite those commercial gains, internal friction and diplomatic deadlock between Mercosur’s founding partners make any collective breakthrough an uphill challenge—a risk closely monitored by regional exporters and currency desks tracking euro and U.S. dollar trade flows into 2027.',
+        ],
+      },
+      es: {
+        tag: 'Mercosur y Diplomacia',
+        title:
+          'Cumbre del Mercosur en Montevideo: la tensión entre Milei y Lula domina el debate sobre el futuro comercial del bloque',
+        summary:
+          'Argentina asume la presidencia pro tempore con una agenda para flexibilizar las negociaciones externas, chocando con la postura histórica de Brasil en medio de una grave crisis diplomática entre ambos líderes.',
+        dateAuthor: '04/12/2026 • Redacción DinhEuro',
+        source: 'Reuters, Agência Estado y Cumbre del Mercosur en Montevideo',
+        readingTime: '5 min',
+        keywords: [
+          'cumbre mercosur montevideo diciembre 2026',
+          'milei lula tension comercial bilateralismo',
+          'pablo quirno mauro vieira flexibilizacion',
+          'maros sefcovic exportaciones mercosur ue 27 por ciento',
+          'canada acuerdos bilaterales union aduanera',
+        ],
+        imageAlt:
+          'Mesa plenaria de la Cumbre del Mercosur en Montevideo el 4 de diciembre de 2026 con Javier Milei, Luiz Inácio Lula da Silva, delegaciones sudamericanas y panel oficial de DinhEuro',
+        fullContent: [
+          'Los presidentes de los países miembros del Mercosur se reúnen este viernes (4) en Montevideo bajo un clima de elevada tensión política y profundas divergencias estratégicas. La cumbre, que marca el traspaso de la presidencia rotativa del bloque hacia Argentina, pone en jaque la propia esencia de la unión aduanera sudamericana.',
+          'El eje central de la discusión gira en torno a la flexibilización de las reglas comerciales. Históricamente, el Mercosur negocia tratados con terceros países de manera conjunta como bloque unificado. Sin embargo, las crecientes presiones de socios como Uruguay y ahora de Argentina para contar con mayor libertad para firmar acuerdos bilaterales independientes amenazan con fragmentar la alianza.',
+          'El debate adquiere tintes críticos debido al deterioro de las relaciones entre Brasil y Argentina, las dos mayores economías del bloque, agravado por la animosidad personal entre los presidentes Luiz Inácio Lula da Silva y Javier Milei.',
+          '## Disputa Comercial: Bloque frente a Bilateralismo',
+          'Argentina, bajo la conducción de Milei, ya adelantó que utilizará su presidencia para impulsar ese giro normativo. “La flexibilización en las negociaciones con terceros y el fortalecimiento del área de libre comercio serán las prioridades económicas de la Presidencia Pro Tempore de Argentina durante el primer semestre de 2027”, afirmó el canciller argentino, Pablo Quirno, durante la reunión ministerial del jueves (3). Para Buenos Aires, “ser miembro debe significar ampliar la libertad de cada país para comerciar con sus vecinos y con el resto del mundo”.',
+          'En sentido opuesto, Brasil mantiene su defensa de la negociación en conjunto. El canciller brasileño, Mauro Vieira, expresó “la convicción de que nuestros países tienen más por ganar cuando logran articular sus intereses y actuar unidos, y mucho que perder cuando optan por la fragmentación”.',
+          'En reserva, fuentes diplomáticas brasileñas indican que, aunque Brasil respalda la unidad, no descarta avanzar en negociaciones bilaterales —como con Canadá, según informó Reuters esta semana— si otros miembros continúan haciéndolo por su cuenta, lo que en la práctica desdibujaría el bloque.',
+          '## Riesgo Diplomático y la Relación Lula-Milei',
+          'Las diferencias comerciales resurgen en medio de un abismo diplomático entre ambos mandatarios. La cumbre en Montevideo marca el primer encuentro presencial entre Lula y Milei desde la victoria electoral del líder brasileño en octubre, frente al aliado cercano del mandatario argentino, Flávio Bolsonaro.',
+          'El historial de ataques de Milei y de su canciller contra Lula, las instituciones brasileñas y el resultado electoral —que culminó con la negativa de Milei a felicitar al ganador y el retiro permanente del embajador de Brasil en Buenos Aires— generó un clima insostenible. En un gesto inusual, Brasilia decidió no invitar a Milei a la toma de posesión del 5 de enero.',
+          'Para analistas como Nicholas Watson, de la consultora Teneo, las discrepancias políticas internas “se ven agravadas por las animosidades personales de los líderes”, complicando aún más cualquier consenso.',
+          '## El Escenario Externo',
+          'El debate sobre la flexibilización llega en momentos en que el Mercosur intenta acelerar su agenda internacional. Tras más de 20 años, el bloque procura implementar el histórico acuerdo firmado en mayo con la Unión Europea.',
+          'El comisario europeo de Comercio y Seguridad Económica, Maroš Šefčovič, presente en Montevideo, aportó cifras positivas para impulsar la ratificación: las exportaciones del Mercosur hacia la UE aumentaron un 27% desde el 1 de mayo, mientras que los envíos europeos hacia el bloque sudamericano crecieron casi un 9%.',
+          'Pese a esos resultados comerciales, la crisis interna y diplomática entre los socios fundadores convierte cualquier avance colectivo en un desafío mayúsculo, seguido de cerca por exportadores regionales y mesas cambiarias atentas a los flujos en euro y dólar rumbo a 2027.',
+        ],
+      },
+    },
+  },
+  {
     id: 'ocde-revisa-para-cima-pib-global-2026-investimentos-ia',
     isoDate: '2026-12-04',
     imageUrl: '/assets/aistudio/image_ba80827f.png',

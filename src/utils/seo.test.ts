@@ -158,7 +158,9 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   );
   assert.ok(source.includes('export const MAX_DAILY_INSIGHTS = 12;'));
   const idMatches = source.match(/^\s+id:\s*'[^']+',/gm) || [];
-  assert.equal(idMatches.length, 26);
+  assert.equal(idMatches.length, 27);
+  assert.ok(source.includes("id: 'cupula-mercosul-montevideu-tensao-milei-lula-2026'"));
+  assert.ok(source.includes("imageUrl: '/assets/aistudio/image_ceb3ea32.png'"));
   assert.ok(source.includes("id: 'ocde-revisa-para-cima-pib-global-2026-investimentos-ia'"));
   assert.ok(source.includes("imageUrl: '/assets/aistudio/image_ba80827f.png'"));
   assert.ok(source.includes("id: 'euro-comercial-ou-euro-turismo-diferenca-vet-2026'"));
@@ -235,8 +237,9 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   assert.ok(newsViewSource.includes('tNews.editorialCriteria.title'));
 
   const { NEWS_EDITORIAL_ARTICLES } = await import('../data/newsEditorialArticles.ts');
-  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 23);
+  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 24);
   const expectedNewsIds = [
+    'cupula-mercosul-montevideu-tensao-milei-lula-2026',
     'ocde-revisa-para-cima-pib-global-2026-investimentos-ia',
     'euro-comercial-ou-euro-turismo-diferenca-vet-2026',
     'eua-servicos-aceleram-novembro-ism-55-8-fed-2026',
@@ -1050,7 +1053,11 @@ test('dedicated /noticias/:slug article pages replace modal triggers with full-p
   const { extractNewsArticleSlug } = await import('../context/MarketContext.tsx');
   const { syncArticleHeadMetadata } = await import('./seo.ts');
 
-  assert.equal(PUBLISHED_ARTICLES.length, 30);
+  assert.equal(PUBLISHED_ARTICLES.length, 31);
+  assert.equal(
+    extractNewsArticleSlug('/noticias/cupula-mercosul-montevideu-tensao-milei-lula-2026/'),
+    'cupula-mercosul-montevideu-tensao-milei-lula-2026'
+  );
   assert.equal(
     extractNewsArticleSlug('/noticias/ocde-revisa-para-cima-pib-global-2026-investimentos-ia/'),
     'ocde-revisa-para-cima-pib-global-2026-investimentos-ia'
