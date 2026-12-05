@@ -23,55 +23,184 @@ import {
   getInstitutionalDossiersSchemaInputs,
   syncEditorialArticlesSchema,
 } from '../utils/seo';
-const FEATURED_FISCAL_EDITORIAL_NOTE: Record<
+interface EditorialNoteSection {
+  heading: string;
+  lead: string;
+  items: Array<{ label: string; text: string }>;
+}
+
+const FEATURED_EDITORIAL_NOTE: Record<
   SupportedLanguage,
   {
     badge: string;
     dateLabel: string;
     title: string;
+    subtitle: string;
+    intro: string;
     chartAlt: string;
     chartCaption: string;
-    paragraphs: [string, string, string];
+    sections: EditorialNoteSection[];
+    closingNote: string;
   }
 > = {
   pt: {
-    badge: 'Nota Editorial • Política & Fiscal',
-    dateLabel: '02/12/2026 • Redação DinhEuro',
-    title: 'O PIB do 3º Trimestre e o Fim da "Lua de Mel" Econômica',
+    badge: 'Nota Editorial • Conselho Editorial DinhEuro',
+    dateLabel: 'Atualizado em 05 de dezembro de 2026',
+    title: 'Nota Editorial — Notícias & Macro | DinhEuro',
+    subtitle:
+      'Compromisso com a precisão, transparência e independência na cobertura dos mercados globais e do câmbio.',
+    intro:
+      'A editoria de Notícias & Macro do DinhEuro tem como missão acompanhar, contextualizar e traduzir os principais movimentos da economia brasileira e internacional que impactam diretamente o câmbio, o poder de compra e o planejamento financeiro de pessoas físicas, viajantes e empresas.',
     chartAlt:
-      'Variação do PIB Brasileiro frente ao trimestre anterior (%) segundo o IBGE, destacando 2T21 (-0,7%), 1T26 (1,0%), 2T26 (0,3%) e 3T26 (-0,4%)',
-    chartCaption: 'Variação do PIB Brasileiro frente ao trimestre anterior (%) • Fonte: IBGE',
-    paragraphs: [
-      'A divulgação do Produto Interno Bruto (PIB) referente ao terceiro trimestre de 2026, com uma retração de 0,4% na comparação com o trimestre anterior, não é apenas um número estatístico: é a confirmação de que o país entrou em um ciclo de desaceleração econômica, interrompendo uma sequência de cinco trimestres de crescimento. O dado, que veio abaixo das expectativas e que também revisou para baixo o desempenho do segundo trimestre (de 0,5% para 0,3%), impõe um novo cenário para o debate político e fiscal e coloca em xeque as projeções de um soft landing suave.',
-      'Apesar da recente e bem-vinda nomeação de Luiz Carlos Trabuco para o Ministério da Fazenda — que trouxe um alívio momentâneo ao mercado de capitais devido ao seu perfil ortodoxo e ao compromisso com a responsabilidade fiscal —, o fato é que a economia real sente o peso da política monetária restritiva. Com a taxa Selic mantida em 13,75% ao ano, o consumo das famílias e a Formação Bruta de Capital Fixo (investimento produtivo) já apresentam quedas consecutivas, evidenciando o estrangulamento do crédito e a cautela dos agentes econômicos.',
-      'Para o DinhEuro, o grande risco agora é a paralisia ou a adoção de medidas contraditórias. O governo se vê obrigado a conciliar a necessidade de um ajuste fiscal crível com a urgência de medidas que estimulem a atividade — sob pena de aprofundar a recessão e, consequentemente, deteriorar ainda mais as contas públicas. O Banco Central terá uma missão difícil na próxima reunião do Copom: equilibrar a inflação persistente com um PIB em contração. No câmbio, a fragilidade doméstica tende a manter o Euro (EUR/BRL) e o Dólar (USD/BRL) em patamares elevados, refletindo o aumento do prêmio de risco. A lua de mel entre o mercado e o novo ministro pode ser curta se os dados econômicos continuarem a surpreender negativamente.',
+      'Panorama Macro e Mercados — Dezembro 2026 do DinhEuro destacando Euro Comercial em R$ 6,18, Taxa Selic (Focus BCB) em 13,75% ao ano, IPCA 2026 (Focus BCB) em 5,17% e PIB Global 2026 (OCDE) em +3,2%',
+    chartCaption:
+      'Panorama Macro e Mercados — Dezembro 2026 • Fontes: Banco Central do Brasil (Boletim Focus) e OCDE',
+    sections: [
+      {
+        heading: 'O que move os mercados neste fechamento de 2026',
+        lead: 'Nossa cobertura acompanha em tempo real os indicadores que definem a formação de preços no mercado financeiro e nas mesas de câmbio:',
+        items: [
+          {
+            label: 'Cenário Doméstico e Política Monetária (Brasil)',
+            text: 'Monitoramos semanalmente as projeções do Boletim Focus do Banco Central, que apontam o IPCA de 2026 em 5,17%, a taxa Selic em 13,75% ao ano e o crescimento do PIB em 1,70%, variáveis centrais para o diferencial de juros e para a cotação do Euro Comercial (operando na faixa de R$ 6,16 a R$ 6,18).',
+          },
+          {
+            label: 'Economia Global e Juros Internacionais',
+            text: 'Acompanhamos as decisões do Federal Reserve (EUA), do Banco Central Europeu (BCE) e os relatórios multilaterais, como a revisão da OCDE que elevou a projeção de crescimento do PIB global em 2026 para 3,2%, além dos indicadores antecedentes de atividade como o PMI/ISM de serviços nos Estados Unidos (55,8 pontos).',
+          },
+          {
+            label: 'Comércio Exterior e Geopolítica',
+            text: 'Cobrimos os desdobramentos das relações comerciais do Brasil com seus principais parceiros, incluindo os debates sobre a Tarifa Externa Comum (TEC) e os acordos bilaterais no Mercosul, bem como os fluxos institucionais em ativos digitais e mercados globais.',
+          },
+        ],
+      },
+      {
+        heading: 'Diretrizes Editoriais e Fontes Oficiais',
+        lead: 'Todo o conteúdo publicado nesta seção segue rigorosos critérios jornalísticos:',
+        items: [
+          {
+            label: 'Fontes Primárias Verificadas',
+            text: 'Nossas matérias e painéis de indicadores utilizam exclusivamente dados públicos e institucionais provenientes do Banco Central do Brasil (BCB), IBGE, OCDE, Federal Reserve, Instituto de Gestão de Fornecimento (ISM) e agências internacionais de notícias.',
+          },
+          {
+            label: 'Caráter Informativo',
+            text: 'As análises, cotações e comparativos (como a diferença entre Euro Comercial e Euro Turismo) têm finalidade estritamente jornalística e educacional, não constituindo recomendação de compra, venda ou alocação de ativos financeiros.',
+          },
+          {
+            label: 'Atualização Contínua',
+            text: 'Os valores de referência e boletins macroeconômicos são revisados periodicamente conforme o calendário oficial de divulgação dos órgãos emissores.',
+          },
+        ],
+      },
     ],
+    closingNote:
+      'Dúvidas, sugestões de pauta ou correções podem ser encaminhadas diretamente à nossa redação pelos canais institucionais do DinhEuro.',
   },
   en: {
-    badge: 'Editorial Note • Policy & Fiscal',
-    dateLabel: 'Dec 02, 2026 • DinhEuro Editorial',
-    title: 'Q3 GDP and the End of the Economic "Honeymoon"',
+    badge: 'Editorial Note • DinhEuro Editorial Board',
+    dateLabel: 'Updated December 05, 2026',
+    title: 'Editorial Note — News & Macro | DinhEuro',
+    subtitle:
+      'Committed to accuracy, transparency, and editorial independence in covering global markets and foreign exchange.',
+    intro:
+      'DinhEuro’s News & Macro desk is dedicated to tracking, contextualizing, and translating the key developments across Brazil’s economy and international markets that directly shape exchange rates, purchasing power, and financial planning for individuals, travelers, and businesses.',
     chartAlt:
-      'Brazilian quarterly GDP variation (%) versus the prior quarter per IBGE, highlighting Q2 2021 (-0.7%), Q1 2026 (1.0%), Q2 2026 (0.3%), and Q3 2026 (-0.4%)',
-    chartCaption: 'Brazilian GDP Variation vs. Prior Quarter (%) • Source: IBGE',
-    paragraphs: [
-      'The release of Gross Domestic Product (GDP) figures for the third quarter of 2026, showing a 0.4% contraction compared with the previous quarter, is not merely a statistical print: it confirms that Brazil has entered an economic slowdown cycle, ending a five-quarter expansion streak. The reading, which fell short of consensus expectations and accompanied a downward revision to second-quarter growth (from 0.5% to 0.3%), reshapes the political and fiscal debate while challenging projections of a smooth soft landing.',
-      'Despite the recent and welcome appointment of Luiz Carlos Trabuco as Minister of Finance—which brought momentary relief to capital markets given his orthodox profile and commitment to fiscal responsibility—the real economy is visibly feeling the weight of restrictive monetary policy. With the Selic benchmark held at 13.75% per year, household consumption and Gross Fixed Capital Formation (productive investment) have now posted consecutive declines, underscoring tight credit conditions and heightened caution among economic agents.',
-      'For DinhEuro, the primary risk ahead is policy paralysis or contradictory measures. The government is compelled to reconcile the need for a credible fiscal adjustment with urgent steps to revive economic activity—or else risk deepening the downturn and further straining public accounts. The Central Bank faces a delicate balancing act at next week’s Copom meeting between persistent inflation and a contracting GDP. In FX markets, domestic fragility tends to keep the Euro (EUR/BRL) and U.S. Dollar (USD/BRL) at elevated levels, reflecting higher risk premia. The honeymoon between financial markets and the incoming minister could prove short-lived if economic indicators continue to disappoint.',
+      'DinhEuro Macro & Markets Overview — December 2026 highlighting Commercial Euro at R$ 6.18, Selic Rate (BCB Focus) at 13.75% p.a., 2026 IPCA (BCB Focus) at 5.17%, and 2026 Global GDP (OECD) at +3.2%',
+    chartCaption:
+      'Macro & Markets Overview — December 2026 • Sources: Central Bank of Brazil (Focus Survey) and OECD',
+    sections: [
+      {
+        heading: 'What Is Driving Markets at Year-End 2026',
+        lead: 'Our coverage monitors in real time the indicators shaping price discovery across financial markets and FX trading desks:',
+        items: [
+          {
+            label: 'Domestic Backdrop and Monetary Policy (Brazil)',
+            text: 'We track the Central Bank of Brazil’s weekly Focus Survey projections, placing 2026 IPCA inflation at 5.17%, the Selic rate at 13.75% per year, and GDP growth at 1.70%—core inputs for interest-rate differentials and the Commercial Euro rate (trading in the R$ 6.16 to R$ 6.18 range).',
+          },
+          {
+            label: 'Global Economy and International Rates',
+            text: 'We follow policy decisions from the U.S. Federal Reserve and the European Central Bank (ECB) alongside multilateral reports—such as the OECD revision lifting 2026 global GDP growth to 3.2%—and leading activity gauges like the U.S. ISM Services PMI (55.8 points).',
+          },
+          {
+            label: 'Foreign Trade and Geopolitics',
+            text: 'We cover developments in Brazil’s trade ties with key partners, including debates over the Common External Tariff (CET) and bilateral agreements within Mercosur, as well as institutional flows across digital assets and global markets.',
+          },
+        ],
+      },
+      {
+        heading: 'Editorial Guidelines and Official Sources',
+        lead: 'All content published in this section adheres to strict journalistic standards:',
+        items: [
+          {
+            label: 'Verified Primary Sources',
+            text: 'Our reporting and indicator panels rely exclusively on public and institutional records from the Central Bank of Brazil (BCB), IBGE, OECD, Federal Reserve, Institute for Supply Management (ISM), and international wire agencies.',
+          },
+          {
+            label: 'Informational Purpose',
+            text: 'Analyses, quotes, and comparisons (such as the distinction between Commercial Euro and Tourism Euro) serve strictly journalistic and educational purposes and do not constitute advice to buy, sell, or allocate financial assets.',
+          },
+          {
+            label: 'Continuous Updates',
+            text: 'Reference benchmarks and macroeconomic bulletins are reviewed periodically in line with the official release calendars of issuing institutions.',
+          },
+        ],
+      },
     ],
+    closingNote:
+      'Questions, editorial tips, or correction requests may be sent directly to our newsroom through DinhEuro’s institutional channels.',
   },
   es: {
-    badge: 'Nota Editorial • Política y Fiscal',
-    dateLabel: '02/12/2026 • Redacción DinhEuro',
-    title: 'El PIB del 3º Trimestre y el Fin de la "Luna de Miel" Económica',
+    badge: 'Nota Editorial • Consejo Editorial DinhEuro',
+    dateLabel: 'Actualizado el 05 de diciembre de 2026',
+    title: 'Nota Editorial — Noticias y Macro | DinhEuro',
+    subtitle:
+      'Compromiso con la precisión, transparencia e independencia en la cobertura de los mercados globales y del tipo de cambio.',
+    intro:
+      'La sección de Noticias y Macro de DinhEuro tiene como misión seguir, contextualizar y traducir los principales movimientos de la economía brasileña e internacional que impactan directamente en las divisas, el poder adquisitivo y la planificación financiera de personas, viajeros y empresas.',
     chartAlt:
-      'Variación del PIB Brasileño frente al trimestre anterior (%) según el IBGE, destacando 2T21 (-0,7%), 1T26 (1,0%), 2T26 (0,3%) y 3T26 (-0,4%)',
-    chartCaption: 'Variación del PIB Brasileño frente al trimestre anterior (%) • Fuente: IBGE',
-    paragraphs: [
-      'La divulgación del Producto Interno Bruto (PIB) correspondiente al tercer trimestre de 2026, con una contracción del 0,4% frente al trimestre anterior, no es un mero dato estadístico: confirma que el país entró en un ciclo de desaceleración económica, interrumpiendo una racha de cinco trimestres consecutivos de crecimiento. La cifra, por debajo de las expectativas y acompañada de una revisión a la baja del segundo trimestre (del 0,5% al 0,3%), impone un nuevo escenario para el debate político y fiscal y pone en entredicho las previsiones de un soft landing suave.',
-      'Pese al reciente y bien recibido nombramiento de Luiz Carlos Trabuco al frente del Ministerio de Hacienda —que aportó un alivio momentáneo al mercado de capitales por su perfil ortodoxo y su compromiso con la responsabilidad fiscal—, la economía real acusa el peso de una política monetaria restrictiva. Con la tasa Selic mantenida en el 13,75% anual, el consumo de los hogares y la Formación Bruta de Capital Fijo (inversión productiva) ya acumulan caídas consecutivas, reflejando el estrechamiento del crédito y la cautela de los agentes económicos.',
-      'Para DinhEuro, el mayor riesgo ahora radica en la parálisis o en la adopción de medidas contradictorias. El gobierno está obligado a conciliar la exigencia de un ajuste fiscal creíble con la urgencia de estímulos para la actividad, bajo pena de profundizar la recesión y deteriorar aún más las cuentas públicas. El Banco Central afrontará una difícil misión en la próxima reunión del Copom: equilibrar una inflación persistente con un PIB en contracción. En el mercado cambiario, la fragilidad doméstica tiende a sostener al Euro (EUR/BRL) y al Dólar (USD/BRL) en niveles elevados ante una mayor prima de riesgo. La luna de miel entre el mercado y el nuevo ministro podría ser breve si los datos siguen sorprendiendo a la baja.',
+      'Panorama Macro y Mercados — Diciembre 2026 de DinhEuro con Euro Comercial en R$ 6,18, Tasa Selic (Focus BCB) en 13,75% anual, IPCA 2026 (Focus BCB) en 5,17% y PIB Global 2026 (OCDE) en +3,2%',
+    chartCaption:
+      'Panorama Macro y Mercados — Diciembre 2026 • Fuentes: Banco Central de Brasil (Boletín Focus) y OCDE',
+    sections: [
+      {
+        heading: 'Qué mueve los mercados en este cierre de 2026',
+        lead: 'Nuestra cobertura sigue en tiempo real los indicadores que definen la formación de precios en el mercado financiero y en las mesas cambiarias:',
+        items: [
+          {
+            label: 'Escenario Doméstico y Política Monetaria (Brasil)',
+            text: 'Monitoreamos semanalmente las proyecciones del Boletín Focus del Banco Central, que sitúan el IPCA de 2026 en 5,17%, la tasa Selic en 13,75% anual y el crecimiento del PIB en 1,70%, variables centrales para el diferencial de tasas y la cotización del Euro Comercial (en el rango de R$ 6,16 a R$ 6,18).',
+          },
+          {
+            label: 'Economía Global y Tasas Internacionales',
+            text: 'Seguimos las decisiones de la Reserva Federal (EE. UU.), del Banco Central Europeo (BCE) y los informes multilaterales, como la revisión de la OCDE que elevó al 3,2% el crecimiento del PIB global en 2026, además de indicadores adelantados como el PMI/ISM de servicios en Estados Unidos (55,8 puntos).',
+          },
+          {
+            label: 'Comercio Exterior y Geopolítica',
+            text: 'Cubrimos la evolución de las relaciones comerciales de Brasil con sus principales socios, incluidos los debates sobre el Arancel Externo Común (AEC) y los acuerdos bilaterales en el Mercosur, así como los flujos institucionales en activos digitales y mercados globales.',
+          },
+        ],
+      },
+      {
+        heading: 'Directrices Editoriales y Fuentes Oficiales',
+        lead: 'Todo el contenido publicado en esta sección sigue rigurosos criterios periodísticos:',
+        items: [
+          {
+            label: 'Fuentes Primarias Verificadas',
+            text: 'Nuestros artículos y paneles de indicadores utilizan exclusivamente datos públicos e institucionales provenientes del Banco Central de Brasil (BCB), IBGE, OCDE, Reserva Federal, Institute for Supply Management (ISM) y agencias internacionales de noticias.',
+          },
+          {
+            label: 'Carácter Informativo',
+            text: 'Los análisis, cotizaciones y comparativas (como la diferencia entre Euro Comercial y Euro Turismo) tienen finalidad estrictamente periodística y educativa, sin constituir recomendación de compra, venta o asignación de activos financieros.',
+          },
+          {
+            label: 'Actualización Continua',
+            text: 'Los valores de referencia y boletines macroeconómicos se revisan periódicamente según el calendario oficial de publicación de los organismos emisores.',
+          },
+        ],
+      },
     ],
+    closingNote:
+      'Dudas, sugerencias temáticas o correcciones pueden enviarse directamente a nuestra redacción a través de los canales institucionales de DinhEuro.',
   },
 };
 
@@ -132,28 +261,37 @@ export const NewsView: React.FC = () => {
     setTimeout(() => setIsRefreshing(false), 600);
   };
 
-  const featuredFiscalNote = FEATURED_FISCAL_EDITORIAL_NOTE[lang];
+  const featuredEditorialNote = FEATURED_EDITORIAL_NOTE[lang];
 
-  const showFeaturedFiscalNote = useMemo(() => {
+  const showFeaturedEditorialNote = useMemo(() => {
     const matchesCategory =
       filterCategory === 'all' ||
       filterCategory === 'Macro & Câmbio' ||
       filterCategory === 'Macro & Bancos Centrais' ||
-      filterCategory === 'Política & Fiscal';
+      filterCategory === 'Política & Fiscal' ||
+      filterCategory === 'Mercados & B3';
     if (!matchesCategory) return false;
     const searchLower = newsSearch.trim().toLowerCase();
     if (!searchLower) return true;
-    const ptNote = FEATURED_FISCAL_EDITORIAL_NOTE.pt;
+    const collectText = (note: (typeof FEATURED_EDITORIAL_NOTE)['pt']) => [
+      note.title,
+      note.subtitle,
+      note.intro,
+      note.dateLabel,
+      note.closingNote,
+      ...note.sections.flatMap((section) => [
+        section.heading,
+        section.lead,
+        ...section.items.map((item) => `${item.label} ${item.text}`),
+      ]),
+    ];
     return (
-      featuredFiscalNote.title.toLowerCase().includes(searchLower) ||
-      featuredFiscalNote.paragraphs.some((p) => p.toLowerCase().includes(searchLower)) ||
-      featuredFiscalNote.dateLabel.toLowerCase().includes(searchLower) ||
-      ptNote.title.toLowerCase().includes(searchLower) ||
-      ptNote.paragraphs.some((p) => p.toLowerCase().includes(searchLower))
+      collectText(featuredEditorialNote).some((t) => t.toLowerCase().includes(searchLower)) ||
+      collectText(FEATURED_EDITORIAL_NOTE.pt).some((t) => t.toLowerCase().includes(searchLower))
     );
-  }, [filterCategory, newsSearch, featuredFiscalNote]);
+  }, [filterCategory, newsSearch, featuredEditorialNote]);
 
-  const totalCount = filteredEditorialArticles.length + (showFeaturedFiscalNote ? 1 : 0);
+  const totalCount = filteredEditorialArticles.length + (showFeaturedEditorialNote ? 1 : 0);
 
   return (
     <div className="space-y-6 pb-12 animate-in fade-in duration-300">
@@ -240,51 +378,87 @@ export const NewsView: React.FC = () => {
         )}
       </div>
 
-      {/* Nota Editorial em Destaque (02/12/2026) no Topo da Lista */}
-      {showFeaturedFiscalNote && (
+      {/* Nota Editorial em Destaque (05/12/2026) no Topo da Lista */}
+      {showFeaturedEditorialNote && (
         <article
-          aria-labelledby="featured-fiscal-note-title"
-          className="rounded-2xl bg-[#FFFFFF] dark:bg-[#0d1627] border border-[#003399]/25 dark:border-emerald-500/30 p-5 sm:p-6 shadow-md dark:shadow-xl space-y-4"
+          aria-labelledby="featured-editorial-note-title"
+          className="rounded-2xl bg-[#FFFFFF] dark:bg-[#0d1627] border border-[#003399]/25 dark:border-emerald-500/30 p-5 sm:p-6 shadow-md dark:shadow-xl space-y-5"
         >
           <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="inline-flex items-center gap-1.5 text-[10px] uppercase font-bold tracking-wider px-2.5 py-1 rounded-md bg-[#E6EEFF] dark:bg-emerald-500/15 text-[#003399] dark:text-emerald-300 border border-[#003399]/20 dark:border-emerald-500/30">
-              {featuredFiscalNote.badge}
+              {featuredEditorialNote.badge}
             </span>
             <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#475569] dark:text-slate-400">
               <Calendar className="w-3.5 h-3.5 text-[#009B77] dark:text-emerald-400" />
-              <span>{featuredFiscalNote.dateLabel}</span>
+              <span>{featuredEditorialNote.dateLabel}</span>
             </span>
           </div>
 
-          <h2
-            id="featured-fiscal-note-title"
-            className="text-base sm:text-xl font-extrabold text-[#0F172A] dark:text-white leading-snug tracking-tight"
-          >
-            {featuredFiscalNote.title}
-          </h2>
+          <div className="space-y-2">
+            <h2
+              id="featured-editorial-note-title"
+              className="text-base sm:text-xl font-extrabold text-[#0F172A] dark:text-white leading-snug tracking-tight"
+            >
+              {featuredEditorialNote.title}
+            </h2>
+            <p className="text-xs sm:text-sm font-semibold text-[#003399] dark:text-emerald-300 leading-relaxed">
+              {featuredEditorialNote.subtitle}
+            </p>
+          </div>
 
-          <figure className="rounded-xl border border-[#E2E8F0] dark:border-slate-700/80 bg-[#FFFFFF] overflow-hidden p-3 sm:p-4">
+          <figure className="rounded-xl border border-[#E2E8F0] dark:border-slate-700/80 bg-[#F8FAFC] dark:bg-slate-900/60 overflow-hidden p-3 sm:p-4">
             <img
-              src="/assets/aistudio/image_abb8fb10.png"
-              alt={featuredFiscalNote.chartAlt}
+              src="/assets/aistudio/image_8294a02a.png"
+              alt={featuredEditorialNote.chartAlt}
               referrerPolicy="no-referrer"
-              className="w-full max-w-3xl mx-auto h-auto object-contain bg-white rounded-lg"
+              className="w-full max-w-3xl mx-auto h-auto object-contain rounded-lg"
             />
-            <figcaption className="mt-2 pt-2 border-t border-[#E2E8F0] text-[11px] font-medium text-[#475569] text-center">
-              {featuredFiscalNote.chartCaption}
+            <figcaption className="mt-2 pt-2 border-t border-[#E2E8F0] dark:border-slate-800 text-[11px] font-medium text-[#475569] dark:text-slate-400 text-center">
+              {featuredEditorialNote.chartCaption}
             </figcaption>
           </figure>
 
-          <div className="space-y-3 text-xs sm:text-sm text-[#334155] dark:text-slate-300 leading-relaxed">
-            {featuredFiscalNote.paragraphs.map((paragraph, idx) => (
-              <p key={idx}>{paragraph}</p>
+          <p className="text-xs sm:text-sm text-[#334155] dark:text-slate-300 leading-relaxed">
+            {featuredEditorialNote.intro}
+          </p>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            {featuredEditorialNote.sections.map((section, sIdx) => (
+              <div
+                key={sIdx}
+                className="rounded-xl bg-[#F8FAFC] dark:bg-slate-900/60 border border-[#E2E8F0] dark:border-slate-800 p-4 space-y-3"
+              >
+                <div className="space-y-1 border-b border-[#E2E8F0] dark:border-slate-800 pb-2.5">
+                  <h3 className="text-sm sm:text-base font-bold text-[#0F172A] dark:text-white">
+                    {section.heading}
+                  </h3>
+                  <p className="text-xs text-[#475569] dark:text-slate-400 leading-relaxed">
+                    {section.lead}
+                  </p>
+                </div>
+                <ul className="space-y-2.5 text-xs sm:text-sm text-[#334155] dark:text-slate-300 leading-relaxed">
+                  {section.items.map((item, iIdx) => (
+                    <li key={iIdx} className="flex gap-2">
+                      <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#009B77] dark:bg-emerald-400 shrink-0" />
+                      <span>
+                        <strong className="text-[#0F172A] dark:text-white">{item.label}:</strong>{' '}
+                        {item.text}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             ))}
           </div>
+
+          <p className="text-xs font-medium text-[#475569] dark:text-slate-400 pt-2 border-t border-[#E2E8F0] dark:border-slate-800">
+            {featuredEditorialNote.closingNote}
+          </p>
         </article>
       )}
 
       {/* Original Editorial Analyses Grid */}
-      {filteredEditorialArticles.length > 0 || showFeaturedFiscalNote ? (
+      {filteredEditorialArticles.length > 0 || showFeaturedEditorialNote ? (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {filteredEditorialArticles.map((editorial) => {
             const loc = editorial.translations[lang];
