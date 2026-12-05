@@ -13,6 +13,128 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'bitcoin-recua-14-por-cento-aproxima-40-mil-etfs-quantica-2026',
+    isoDate: '2026-12-05',
+    imageUrl: '/assets/aistudio/image_9cd4b388.png',
+    categories: ['Infraestrutura Digital', 'Mercados & B3', 'Macro & Bancos Centrais'],
+    translations: {
+      pt: {
+        tag: 'Criptoativos & Fluxo Institucional',
+        title:
+          'Bitcoin (BTC) recua mais de 14% e se aproxima dos US$ 40 mil; entenda os fatores por trás da queda',
+        summary:
+          'Receios sobre avanços na computação quântica e inteligência artificial, resgates bilionários em ETFs à vista nos EUA e piora no sentimento dos investidores derrubam a principal criptomoeda do mercado.',
+        dateAuthor: '05/12/2026 • Redação DinhEuro',
+        source:
+          'Binance, The Block, Agência de Segurança Nacional dos EUA (NSA) e relatório Standard Chartered',
+        readingTime: '5 min',
+        keywords: [
+          'bitcoin btc recua 14 por cento 43926 2026',
+          'saidas etfs bitcoin ibit blackrock fbtc fidelity',
+          'indice fear greed 2 medo extremo criptoativos',
+          'computacao quantica ia criptografia pos quantica nsa',
+          'standard chartered projecao bitcoin 2026 2027',
+        ],
+        imageAlt:
+          'Infográfico DinhEuro com alerta de queda histórica no mercado de criptoativos: Bitcoin (BTC) recua 14,31% em 24h a US$ 43.926, saídas de ETFs somam US$ 715,6 milhões e índice Fear & Greed marca 2 pontos em medo extremo',
+        fullContent: [
+          'O mercado de criptoativos enfrenta uma forte onda vendedora neste sábado (5). O Bitcoin (BTC) registrava queda acumulada de 14,31% nas últimas 24 horas, sendo negociado na faixa de US$ 43.926,06 pela manhã, conforme dados da plataforma Binance. Durante o pregão, o ativo chegou a tocar a mínima de US$ 41.949,04 após ter atingido máxima de US$ 52.537,17 no intervalo recente.',
+          'Com o recuo atual, a principal criptomoeda do mundo acumula uma desvalorização de 65,2% em relação ao seu recorde histórico de US$ 126.198,07.',
+          '## Medo extremo e pessimismo dominam o mercado',
+          'A pressão de baixa reflete uma rápida deterioração na confiança dos investidores. O índice Fear & Greed (Medo e Ganância), principal termômetro de humor do setor cripto, despencou para 2 pontos — patamar classificado como "medo extremo". Em levantamento de sentimento realizado pela Binance, 74% dos participantes declararam visão pessimista para o ativo no curto prazo.',
+          '## Riscos tecnológicos: Computação Quântica e Inteligência Artificial',
+          'O movimento negativo ganhou tração após novos alertas de autoridades de segurança e empresas de tecnologia sobre a urgência de migrar sistemas financeiros digitais para padrões de criptografia pós-quântica.',
+          'O temor entre os investidores é que o avanço acelerado da computação quântica, combinado a ferramentas de Inteligência Artificial (IA) capazes de mapear brechas em códigos com maior velocidade, possa ameaçar futuramente os algoritmos que protegem carteiras digitais e validam transações na rede blockchain. Recentemente, a Agência de Segurança Nacional dos Estados Unidos (NSA) reforçou a recomendação pela transição preventiva para protocolos resistentes a ataques quânticos.',
+          'Especialistas em segurança digital ressaltam, contudo, que não há qualquer violação comprovada na rede do Bitcoin nem evidências de ataques em curso. A reação do mercado reflete uma precificação preventiva diante de um risco estrutural de longo prazo.',
+          '## Saídas expressivas nos ETFs dos Estados Unidos',
+          'Além do debate tecnológico, o fluxo institucional pesou contra as cotações. Os fundos negociados em Bolsa (ETFs) de Bitcoin à vista nos Estados Unidos registraram resgates líquidos de US$ 715,6 milhões na quinta-feira (3), segundo levantamento do portal The Block.',
+          '• IBIT (BlackRock): liderou as retiradas, com saída líquida de US$ 420,4 milhões.',
+          '• FBTC (Fidelity): registrou resgates de US$ 203,6 milhões no mesmo dia.',
+          'Nem mesmo a divulgação de dados mais fracos do mercado de trabalho nos Estados Unidos na sexta-feira (4) — que reduziu as apostas de novos aumentos de juros pelo Federal Reserve — foi suficiente para conter a aversão ao risco no segmento cripto.',
+          '## Bancos revisam projeções para 2026 e 2027',
+          'Diante do aumento da volatilidade e dos novos vetores de risco ligados à inteligência artificial, o banco Standard Chartered revisou para baixo suas estimativas de preço para o ativo. A instituição cortou a projeção do Bitcoin para o encerramento de 2026 de US$ 100 mil para US$ 60 mil, e reduziu pela metade a estimativa para 2027, de US$ 200 mil para US$ 100 mil.',
+          'No radar cambial e macroeconômico, investidores brasileiros e europeus acompanham como a desalavancagem no mercado cripto dialoga com o apetite global por risco frente ao dólar e ao euro, monitorando cotações convertidas, spreads institucionais e reservas de liquidez em um ambiente de elevada volatilidade e forte sensibilidade a dados econômicos dos Estados Unidos.',
+        ],
+      },
+      en: {
+        tag: 'Digital Assets & Institutional Flows',
+        title:
+          'Bitcoin (BTC) Slides Over 14% Near US$ 40,000; What Is Driving the Sell-Off',
+        summary:
+          'Concerns over advances in quantum computing and artificial intelligence, heavy outflows from U.S. spot ETFs, and deteriorating investor sentiment drag down the leading cryptocurrency.',
+        dateAuthor: 'Dec 05, 2026 • DinhEuro Editorial',
+        source:
+          'Binance, The Block, U.S. National Security Agency (NSA), and Standard Chartered research',
+        readingTime: '5 min read',
+        keywords: [
+          'bitcoin btc slides 14 percent 43926 2026',
+          'us spot bitcoin etf outflows ibit blackrock fbtc fidelity',
+          'fear and greed index 2 extreme fear',
+          'quantum computing ai post quantum cryptography nsa',
+          'standard chartered bitcoin forecast 2026 2027',
+        ],
+        imageAlt:
+          'DinhEuro market briefing graphic showing Bitcoin (BTC) down 14.31% over 24 hours at US$ 43,926 alongside US$ 715.6 million in ETF outflows and a Fear & Greed reading of 2 (extreme fear)',
+        fullContent: [
+          'The cryptocurrency market is facing a sharp wave of selling pressure this Saturday (December 5). Bitcoin (BTC) posted an accumulated 24-hour decline of 14.31%, trading near US$ 43,926.06 in morning dealings according to Binance market data. During the session, the asset touched an intraday low of US$ 41,949.04 after reaching a recent high of US$ 52,537.17.',
+          'With the latest pullback, the world’s largest digital asset has accumulated a 65.2% drawdown from its all-time record of US$ 126,198.07.',
+          '## Extreme Fear and Bearish Sentiment Dominate the Market',
+          'Downward pressure reflects a rapid deterioration in investor confidence. The Fear & Greed Index, the crypto sector’s primary sentiment gauge, plunged to 2 points—a level classified as "extreme fear." In a sentiment survey conducted by Binance, 74% of respondents reported a bearish short-term outlook for the asset.',
+          '## Technological Risks: Quantum Computing and Artificial Intelligence',
+          'Negative momentum accelerated following fresh warnings from cybersecurity authorities and technology firms over the urgency of migrating digital financial infrastructure to post-quantum cryptography standards.',
+          'Investors fear that rapid breakthroughs in quantum computing, paired with Artificial Intelligence (AI) tools capable of mapping software vulnerabilities at higher speed, could eventually challenge the cryptographic algorithms securing digital wallets and validating blockchain transactions. Recently, the U.S. National Security Agency (NSA) reiterated its recommendation for a preventive transition toward quantum-resistant protocols.',
+          'Digital security specialists emphasize, however, that there is no confirmed breach on the Bitcoin network and no evidence of active attacks. Market price action reflects precautionary repricing of a long-term structural risk rather than an immediate technical failure.',
+          '## Heavy Outflows Across U.S. Spot ETFs',
+          'Beyond the technology debate, institutional capital flows weighed heavily on prices. U.S. spot Bitcoin exchange-traded funds (ETFs) recorded net redemptions of US$ 715.6 million on Thursday (December 3), according to data compiled by The Block.',
+          '• IBIT (BlackRock): led outflows with US$ 420.4 million in net withdrawals.',
+          '• FBTC (Fidelity): posted US$ 203.6 million in net redemptions on the same session.',
+          'Not even softer U.S. labor market figures released on Friday (December 4)—which tempered expectations for additional Federal Reserve interest-rate hikes—were sufficient to stem risk aversion across digital assets.',
+          '## Banks Revise 2026 and 2027 Forecasts',
+          'Amid heightened volatility and emerging AI-linked risk vectors, Standard Chartered revised down its Bitcoin price estimates. The bank lowered its year-end 2026 Bitcoin target from US$ 100,000 to US$ 60,000 and halved its 2027 forecast from US$ 200,000 to US$ 100,000.',
+          'Across foreign-exchange and macroeconomic desks, Brazilian and European market participants are closely tracking how sustained crypto deleveraging interacts with broader global risk appetite against the U.S. dollar and the euro. Analysts note that institutional investors continue monitoring converted multi-currency valuations, derivatives hedging costs, and sovereign liquidity cushions as digital assets navigate heightened short-term volatility near the US$ 40,000 psychological threshold.',
+        ],
+      },
+      es: {
+        tag: 'Criptoactivos y Flujo Institucional',
+        title:
+          'Bitcoin (BTC) cae más de 14% y se acerca a los US$ 40 mil; conozca los factores detrás del desplome',
+        summary:
+          'Temores sobre avances en computación cuántica e inteligencia artificial, fuertes rescates en ETFs al contado de EE. UU. y deterioro del sentimiento golpean a la principal criptomoneda.',
+        dateAuthor: '05/12/2026 • Redacción DinhEuro',
+        source:
+          'Binance, The Block, Agencia de Seguridad Nacional de EE. UU. (NSA) e informe de Standard Chartered',
+        readingTime: '5 min',
+        keywords: [
+          'bitcoin btc cae 14 por ciento 43926 2026',
+          'salidas etfs bitcoin ibit blackrock fbtc fidelity',
+          'indice fear greed 2 miedo extremo criptoactivos',
+          'computacion cuantica ia criptografia poscuantica nsa',
+          'standard chartered proyeccion bitcoin 2026 2027',
+        ],
+        imageAlt:
+          'Infografía de DinhEuro sobre la caída histórica cripto: Bitcoin (BTC) retrocede 14,31% en 24h a US$ 43.926, con salidas de ETFs por US$ 715,6 millones e índice Fear & Greed en 2 puntos (miedo extremo)',
+        fullContent: [
+          'El mercado de criptoactivos enfrenta una fuerte ola vendedora este sábado (5). El Bitcoin (BTC) registraba una caída acumulada del 14,31% en las últimas 24 horas, negociándose en torno a US$ 43.926,06 durante la mañana, según datos de la plataforma Binance. Durante la jornada, el activo llegó a tocar un mínimo de US$ 41.949,04 tras haber alcanzado un máximo reciente de US$ 52.537,17.',
+          'Con el retroceso actual, la principal criptomoneda del mundo acumula una desvalorización del 65,2% frente a su récord histórico de US$ 126.198,07.',
+          '## Miedo extremo y pesimismo dominan el mercado',
+          'La presión bajista refleja un rápido deterioro en la confianza de los inversores. El índice Fear & Greed (Miedo y Codicia), principal termómetro del sector cripto, se desplomó hasta 2 puntos —nivel clasificado como "miedo extremo"—. En un sondeo de sentimiento realizado por Binance, el 74% de los participantes expresó una visión pesimista a corto plazo.',
+          '## Riesgos tecnológicos: Computación Cuántica e Inteligencia Artificial',
+          'El movimiento negativo cobró fuerza tras nuevas alertas de autoridades de seguridad y firmas tecnológicas sobre la urgencia de migrar sistemas financieros digitales hacia estándares de criptografía poscuántica.',
+          'El temor entre los inversores radica en que el avance acelerado de la computación cuántica, combinado con herramientas de Inteligencia Artificial (IA) capaces de detectar brechas en códigos con mayor rapidez, pueda amenazar en el futuro los algoritmos que protegen billeteras digitales y validan transacciones en la red blockchain. Recientemente, la Agencia de Seguridad Nacional de Estados Unidos (NSA) reforzó la recomendación de realizar una transición preventiva hacia protocolos resistentes a ataques cuánticos.',
+          'Especialistas en seguridad digital subrayan, no obstante, que no existe ninguna vulneración comprobada en la red de Bitcoin ni indicios de ataques en curso. La reacción del mercado responde a una valoración preventiva frente a un riesgo estructural de largo plazo.',
+          '## Salidas expresivas en los ETFs de Estados Unidos',
+          'Además del debate tecnológico, el flujo institucional presionó las cotizaciones. Los fondos cotizados (ETFs) de Bitcoin al contado en Estados Unidos registraron rescates netos por US$ 715,6 millones el jueves (3), según un relevamiento del portal The Block.',
+          '• IBIT (BlackRock): encabezó los retiros, con una salida neta de US$ 420,4 millones.',
+          '• FBTC (Fidelity): registró rescates por US$ 203,6 millones en la misma jornada.',
+          'Ni siquiera la publicación de cifras más débiles del mercado laboral en Estados Unidos el viernes (4) —que moderó las apuestas por nuevas alzas de tasas de la Reserva Federal— bastó para contener la aversión al riesgo en el segmento cripto.',
+          '## Bancos revisan proyecciones para 2026 y 2027',
+          'Ante el aumento de la volatilidad y los nuevos vectores de riesgo vinculados a la inteligencia artificial, Standard Chartered revisó a la baja sus estimaciones de precio. La entidad recortó su proyección de Bitcoin para el cierre de 2026 de US$ 100 mil a US$ 60 mil, y redujo a la mitad la estimación para 2027, de US$ 200 mil a US$ 100 mil.',
+          'En el radar cambiario y macroeconómico, inversores brasileños y europeos observan de cerca cómo el desapalancamiento del sector cripto interactúa con el apetito global por riesgo frente al dólar estadounidense y al euro, monitoreando cotizaciones convertidas, coberturas en derivados y colchones de liquidez institucional en torno al umbral psicológico de los US$ 40 mil.',
+        ],
+      },
+    },
+  },
+  {
     id: 'brasil-sinaliza-negociacao-bilateral-canada-tec-mercosul-2026',
     isoDate: '2026-12-04',
     imageUrl: '/assets/aistudio/image_7bd52c1f.png',

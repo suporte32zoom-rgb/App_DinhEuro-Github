@@ -152,7 +152,14 @@ function detectTopicBucket(article: PublishedNewsArticle): TopicBucket {
   }
   if (id.includes('nvidia') || id.includes('anthropic')) return 'tech_ai';
   if (id.includes('cop31')) return 'climate_energy';
-  if (id.includes('coinbase') || id.includes('deribit')) return 'crypto_infra';
+  if (
+    id.includes('coinbase') ||
+    id.includes('deribit') ||
+    id.includes('bitcoin') ||
+    id.includes('btc')
+  ) {
+    return 'crypto_infra';
+  }
   if (id.includes('greves-jovens') || id.includes('espanha')) return 'europe_society';
   return 'geopolitics';
 }

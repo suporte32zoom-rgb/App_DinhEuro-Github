@@ -60,6 +60,94 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'bitcoin-recua-14-por-cento-aproxima-40-mil-etfs-quantica-2026',
+    isoDate: '2026-12-05',
+    imageUrl: '/assets/aistudio/image_9cd4b388.png',
+    translations: {
+      pt: {
+        tag: 'Criptoativos & Fluxo Institucional',
+        title:
+          'Bitcoin (BTC) recua mais de 14% e se aproxima dos US$ 40 mil; entenda os fatores por trás da queda',
+        summary:
+          'Receios sobre avanços na computação quântica e inteligência artificial, resgates bilionários em ETFs à vista nos EUA e piora no sentimento dos investidores derrubam a principal criptomoeda do mercado.',
+        dateAuthor: '05/12/2026 • Redação DinhEuro',
+        source:
+          'Binance, The Block, Agência de Segurança Nacional dos EUA (NSA) e relatório Standard Chartered',
+        readingTime: '4 min',
+        keywords: [
+          'bitcoin btc recua 14 por cento 43926 2026',
+          'saidas etfs bitcoin ibit blackrock fbtc fidelity',
+          'indice fear greed 2 medo extremo criptoativos',
+          'computacao quantica ia seguranca blockchain nsa',
+          'standard chartered projecao bitcoin 2026 2027',
+        ],
+        imageAlt:
+          'Infográfico DinhEuro com alerta de queda histórica no mercado de criptoativos: Bitcoin (BTC) recua 14,31% em 24h a US$ 43.926, saídas de ETFs somam US$ 715,6 milhões e índice Fear & Greed marca 2 pontos em medo extremo',
+        fullContent: [
+          'O mercado de criptoativos enfrenta uma forte onda vendedora neste sábado (5), com o Bitcoin (BTC) acumulando queda de 14,31% em 24 horas e negociado na faixa de US$ 43.926,06 pela manhã, após tocar mínima de US$ 41.949,04 segundo dados da Binance. O recuo amplia a desvalorização para 65,2% frente à máxima histórica de US$ 126.198,07 e levou o índice Fear & Greed a despencar para 2 pontos ("medo extremo"), com 74% dos participantes apontando viés pessimista no curto prazo.',
+          '## Riscos tecnológicos e resgates de US$ 715,6 milhões em ETFs',
+          'Além do alerta renovado da NSA sobre transição preventiva para criptografia pós-quântica diante do avanço conjunto de computação quântica e IA — embora sem falhas comprovadas na rede —, o fluxo institucional pesou com resgates líquidos de US$ 715,6 milhões nos ETFs à vista nos EUA na quinta-feira (3), liderados por IBIT da BlackRock (-US$ 420,4 milhões) e FBTC da Fidelity (-US$ 203,6 milhões), segundo o portal The Block.',
+          '## Revisão de projeções para 2026 e 2027',
+          'Mesmo com dados mais fracos do mercado de trabalho norte-americano aliviando apostas de aperto monetário do Fed, a aversão ao risco prevaleceu e levou o Standard Chartered a cortar sua projeção do Bitcoin no fim de 2026 de US$ 100 mil para US$ 60 mil e de 2027 de US$ 200 mil para US$ 100 mil.',
+        ],
+      },
+      en: {
+        tag: 'Digital Assets & Institutional Flows',
+        title:
+          'Bitcoin (BTC) Slides Over 14% Near US$ 40,000; What Is Driving the Sell-Off',
+        summary:
+          'Concerns over advances in quantum computing and artificial intelligence, heavy outflows from U.S. spot ETFs, and deteriorating investor sentiment drag down the leading cryptocurrency.',
+        dateAuthor: 'Dec 05, 2026 • DinhEuro Editorial',
+        source:
+          'Binance, The Block, U.S. National Security Agency (NSA), and Standard Chartered research',
+        readingTime: '4 min',
+        keywords: [
+          'bitcoin btc drops 14 percent 43926 2026',
+          'us spot bitcoin etf outflows ibit blackrock fbtc fidelity',
+          'crypto fear greed index 2 extreme fear',
+          'quantum computing ai blockchain cryptography nsa',
+          'standard chartered bitcoin forecast 2026 2027',
+        ],
+        imageAlt:
+          'DinhEuro market briefing graphic showing Bitcoin (BTC) down 14.31% over 24 hours at US$ 43,926 alongside US$ 715.6 million in ETF outflows and a Fear & Greed reading of 2 (extreme fear)',
+        fullContent: [
+          'Digital asset markets came under heavy selling pressure on Saturday (December 5) as Bitcoin (BTC) fell 14.31% over 24 hours to trade around US$ 43,926.06 in morning trading after touching an intraday low of US$ 41,949.04, per Binance data. The slide deepens the pullback to 65.2% below its all-time peak of US$ 126,198.07 and pushed the Fear & Greed Index down to 2 points ("extreme fear"), with 74% of surveyed participants expressing near-term bearish sentiment.',
+          '## Technological Risks and US$ 715.6 Million in ETF Outflows',
+          'Renewed U.S. National Security Agency (NSA) guidance urging preventive migration toward post-quantum cryptography—amid faster quantum and AI vulnerability research, despite zero proven breaches on the Bitcoin network—combined with US$ 715.6 million in net U.S. spot ETF redemptions on Thursday (December 3), led by BlackRock’s IBIT (-US$ 420.4 million) and Fidelity’s FBTC (-US$ 203.6 million), according to The Block.',
+          '## Banks Cut 2026 and 2027 Targets',
+          'Even softer U.S. labor data easing Federal Reserve tightening fears failed to arrest risk aversion, prompting Standard Chartered to cut its year-end 2026 Bitcoin target from US$ 100,000 to US$ 60,000 and halve its 2027 estimate from US$ 200,000 to US$ 100,000.',
+        ],
+      },
+      es: {
+        tag: 'Criptoactivos y Flujo Institucional',
+        title:
+          'Bitcoin (BTC) cae más de 14% y se acerca a los US$ 40 mil; conozca los factores detrás del desplome',
+        summary:
+          'Temores sobre avances en computación cuántica e inteligencia artificial, fuertes rescates en ETFs al contado de EE. UU. y deterioro del sentimiento golpean a la principal criptomoneda.',
+        dateAuthor: '05/12/2026 • Redacción DinhEuro',
+        source:
+          'Binance, The Block, Agencia de Seguridad Nacional de EE. UU. (NSA) e informe de Standard Chartered',
+        readingTime: '4 min',
+        keywords: [
+          'bitcoin btc cae 14 por ciento 43926 2026',
+          'salidas etfs bitcoin ibit blackrock fbtc fidelity',
+          'indice fear greed 2 miedo extremo criptoactivos',
+          'computacion cuantica ia criptografia blockchain nsa',
+          'standard chartered proyeccion bitcoin 2026 2027',
+        ],
+        imageAlt:
+          'Infografía de DinhEuro sobre la caída histórica cripto: Bitcoin (BTC) retrocede 14,31% en 24h a US$ 43.926, con salidas de ETFs por US$ 715,6 millones e índice Fear & Greed en 2 puntos (miedo extremo)',
+        fullContent: [
+          'El mercado de criptoactivos enfrenta una intensa ola vendedora este sábado (5), con el Bitcoin (BTC) retrocediendo 14,31% en 24 horas hasta cotizar cerca de US$ 43.926,06 por la mañana tras tocar un mínimo de US$ 41.949,04 según datos de Binance. El descenso amplía la corrección al 65,2% desde su máximo histórico de US$ 126.198,07 y hundió el índice Fear & Greed a 2 puntos ("miedo extremo"), con un 74% de participantes con sesgo bajista a corto plazo.',
+          '## Riesgos tecnológicos y salidas de US$ 715,6 millones en ETFs',
+          'A las advertencias de la NSA para acelerar la migración hacia criptografía poscuántica frente al avance conjunto de computación cuántica e IA —sin brechas comprobadas en la red Bitcoin— se sumaron rescates netos por US$ 715,6 millones en ETFs al contado de EE. UU. el jueves (3), encabezados por IBIT de BlackRock (-US$ 420,4 millones) y FBTC de Fidelity (-US$ 203,6 millones), según The Block.',
+          '## Recorte de proyecciones para 2026 y 2027',
+          'Ni siquiera cifras laborales más débiles en EE. UU. que moderaron apuestas sobre tasas de la Fed lograron frenar la aversión al riesgo, llevando a Standard Chartered a recortar su meta de cierre de 2026 de US$ 100 mil a US$ 60 mil y su previsión de 2027 de US$ 200 mil a US$ 100 mil.',
+        ],
+      },
+    },
+  },
+  {
     id: 'brasil-sinaliza-negociacao-bilateral-canada-tec-mercosul-2026',
     isoDate: '2026-12-04',
     imageUrl: '/assets/aistudio/image_7bd52c1f.png',
