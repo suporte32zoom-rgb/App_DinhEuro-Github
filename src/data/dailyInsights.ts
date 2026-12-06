@@ -60,6 +60,94 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'dolar-forte-impulsiona-luxo-viagens-baby-boomers-europa-natal-2026',
+    isoDate: '2026-12-06',
+    imageUrl: '/assets/aistudio/image_49345ac6.png',
+    translations: {
+      pt: {
+        tag: 'Câmbio Global & Turismo de Luxo',
+        title:
+          'Dólar forte impulsiona compras de luxo e viagens de baby boomers americanos à Europa neste Natal',
+        summary:
+          'Detentores de 52% da riqueza das famílias nos Estados Unidos, consumidores mais velhos ampliam em 36% os gastos internacionais com artigos de alto padrão enquanto o euro opera em patamar enfraquecido.',
+        dateAuthor: '06/12/2026 • Redação DinhEuro',
+        source:
+          'Bank of America Institute, Federal Reserve, Veeve, Comissão Europeia, Resolution Foundation e Fortune',
+        readingTime: '5 min',
+        keywords: [
+          'dolar forte baby boomers compras luxo europa natal 2026',
+          'indice dolar dxy 103 44 euro enfraquecido cambio',
+          'bank of america institute gastos internacionais 36 por cento',
+          'federal reserve 97 4 trilhoes riqueza familias eua',
+          'reservas natal londres paris veeve 41 por cento',
+        ],
+        imageAlt:
+          'Ilustração DinhEuro com turistas americanos em viagem de compras na Europa entre símbolos de dólar e euro diante de pontos turísticos de Paris, Londres e Roma',
+        fullContent: [
+          'Com o Índice Dólar (DXY) na máxima de 19 meses (103,44 pontos) e o euro no menor patamar frente à divisa americana desde abril de 2025, consumidores baby boomers dos Estados Unidos (nascidos entre 1946 e 1964) aceleram gastos com turismo e luxo na Europa neste Natal. Segundo o Bank of America Institute, as despesas da geração com artigos de alto padrão no exterior saltaram 36% em outubro na comparação anual — ritmo 12 vezes superior à média das demais faixas etárias.',
+          '## Riqueza de US$ 97,4 trilhões e salto em Londres e Paris',
+          'Dados do Federal Reserve do 2º trimestre de 2026 mostram que os baby boomers detêm US$ 97,4 trilhões (52% da riqueza familiar dos EUA), enquanto americanos com 55 anos ou mais concentram três quartos do total. Esse poder de compra levou cidadãos dos EUA a responderem por 41% das reservas natalinas de imóveis de luxo da Veeve em Londres e Paris, ante 22% em 2024–2025, e manteve quase 40% dos gastos internacionais com cartões do Bank of America concentrados na Europa.',
+          '## Inflação europeia e janela cambial até 2027',
+          'Enquanto a inflação de 4% na Zona do Euro limita o consumo europeu a 1,3% em 2026 e o turismo estrangeiro nos EUA cai 5,7%, o BofA Global Research projeta que a janela cambial favorável aos americanos deve persistir ao longo do primeiro semestre de 2027.',
+        ],
+      },
+      en: {
+        tag: 'Global FX & Luxury Travel',
+        title:
+          'Strong Dollar Fuels US Baby Boomers’ Luxury Shopping and Christmas Travel to Europe',
+        summary:
+          'Holding 52% of U.S. household wealth, older consumers lift overseas luxury spending by 36% as the euro trades at weakened levels against the greenback.',
+        dateAuthor: 'Dec 06, 2026 • DinhEuro Editorial',
+        source:
+          'Bank of America Institute, Federal Reserve, Veeve, European Commission, Resolution Foundation, and Fortune',
+        readingTime: '5 min',
+        keywords: [
+          'strong dollar us baby boomers luxury shopping europe christmas 2026',
+          'dollar index dxy 103 44 weak euro exchange rate',
+          'bank of america institute overseas luxury spending 36 percent',
+          'federal reserve 97 4 trillion baby boomer wealth',
+          'london paris christmas rentals veeve 41 percent',
+        ],
+        imageAlt:
+          'DinhEuro editorial illustration showing American travelers shopping in Europe framed by dollar and euro symbols alongside Paris, London, and Rome landmarks',
+        fullContent: [
+          'With the U.S. Dollar Index (DXY) reaching a 19-month high of 103.44 in November and the euro trading at its weakest level since April 2025, American baby boomers (born 1946–1964) are leading a surge in European holiday travel and luxury purchases. Bank of America Institute figures show boomer overseas luxury card spending jumped 36% year-over-year in October—roughly 12 times faster than the average across other age cohorts.',
+          '## US$ 97.4 Trillion in Wealth and London–Paris Booking Surge',
+          'Federal Reserve Q2 2026 Distributional Financial Accounts show baby boomers hold US$ 97.4 trillion, or 52% of U.S. household net worth, with Americans aged 55 and older owning three-quarters of total wealth. Reflecting that purchasing power, luxury rental platform Veeve reports U.S. guests now represent 41% of Christmas bookings in London and Paris (up from 22% in 2024–2025), while Europe captured nearly 40% of Bank of America overseas card outlays across the first ten months of 2026.',
+          '## European Inflation and the 2027 FX Window',
+          'As 4% Eurozone inflation caps European consumption growth at 1.3% and foreign visits to the U.S. drop 5.7%, BofA Global Research expects this favorable FX window for American travelers to endure through the first half of 2027.',
+        ],
+      },
+      es: {
+        tag: 'Divisas Globales y Turismo de Lujo',
+        title:
+          'El dólar fuerte impulsa compras de lujo y viajes de baby boomers estadounidenses a Europa esta Navidad',
+        summary:
+          'Con el 52% de la riqueza de los hogares de EE. UU., los consumidores mayores amplían un 36% su gasto internacional en artículos de alta gama mientras el euro opera debilitado.',
+        dateAuthor: '06/12/2026 • Redacción DinhEuro',
+        source:
+          'Bank of America Institute, Reserva Federal, Veeve, Comisión Europea, Resolution Foundation y Fortune',
+        readingTime: '5 min',
+        keywords: [
+          'dolar fuerte baby boomers compras lujo europa navidad 2026',
+          'indice dolar dxy 103 44 euro debilitado cambio',
+          'bank of america institute gasto lujo exterior 36 por ciento',
+          'reserva federal 97 4 billones riqueza hogares eeuu',
+          'reservas navidad londres paris veeve 41 por ciento',
+        ],
+        imageAlt:
+          'Ilustración editorial de DinhEuro con turistas estadounidenses de compras en Europa rodeados de símbolos de dólar y euro frente a monumentos de París, Londres y Roma',
+        fullContent: [
+          'Con el Índice Dólar (DXY) en máximos de 19 meses (103,44 puntos) y el euro en su nivel más bajo frente al billete verde desde abril de 2025, los baby boomers de Estados Unidos (nacidos entre 1946 y 1964) lideran una ola de viajes y compras de lujo en Europa esta Navidad. Según el Bank of America Institute, su gasto en artículos de alta gama en el exterior creció un 36% interanual en octubre, cerca de 12 veces más rápido que el promedio de otras generaciones.',
+          '## Riqueza de US$ 97,4 billones y auge en Londres y París',
+          'Las Cuentas Financieras Distributivas de la Reserva Federal del 2.º trimestre de 2026 muestran que los baby boomers concentran US$ 97,4 billones (52% de la riqueza familiar en EE. UU.), mientras los mayores de 55 años reúnen tres cuartas partes del total. En la plataforma Veeve, los viajeros estadounidenses ya alcanzan el 41% de las reservas navideñas en Londres y París frente al 22% en 2024–2025, y Europa absorbió casi el 40% del gasto exterior con tarjetas del Bank of America.',
+          '## Inflación europea y ventana cambiaria hasta 2027',
+          'Mientras la inflación del 4% en la Eurozona frena el consumo europeo al 1,3% y el turismo receptivo en EE. UU. retrocede un 5,7%, BofA Global Research prevé que la ventana cambiaria favorable persistirá durante el primer semestre de 2027.',
+        ],
+      },
+    },
+  },
+  {
     id: 'bitcoin-recua-14-por-cento-aproxima-40-mil-etfs-quantica-2026',
     isoDate: '2026-12-05',
     imageUrl: '/assets/aistudio/image_9cd4b388.png',

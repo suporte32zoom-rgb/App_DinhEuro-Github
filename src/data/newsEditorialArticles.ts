@@ -13,6 +13,137 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'dolar-forte-impulsiona-luxo-viagens-baby-boomers-europa-natal-2026',
+    isoDate: '2026-12-06',
+    imageUrl: '/assets/aistudio/image_49345ac6.png',
+    categories: ['Macro & Câmbio', 'Mercados & B3', 'Macro & Bancos Centrais'],
+    translations: {
+      pt: {
+        tag: 'Câmbio Global & Turismo de Luxo',
+        title:
+          'Dólar forte impulsiona compras de luxo e viagens de baby boomers americanos à Europa neste Natal',
+        summary:
+          'Detentores de 52% da riqueza das famílias nos Estados Unidos, consumidores mais velhos ampliam em 36% os gastos internacionais com artigos de alto padrão enquanto o euro opera em patamar enfraquecido.',
+        dateAuthor: '06/12/2026 • Redação DinhEuro',
+        source:
+          'Bank of America Institute, Federal Reserve (Contas Financeiras Distributivas), Veeve, Comissão Europeia, Resolution Foundation e Fortune',
+        readingTime: '6 min',
+        keywords: [
+          'dolar forte baby boomers compras luxo europa natal 2026',
+          'indice dolar dxy 103 44 euro enfraquecido cambio',
+          'bank of america institute gastos internacionais 36 por cento',
+          'federal reserve 97 4 trilhoes riqueza familias eua',
+          'reservas natal londres paris veeve 41 por cento',
+        ],
+        imageAlt:
+          'Ilustração DinhEuro com turistas americanos em viagem de compras na Europa entre símbolos de dólar e euro diante de pontos turísticos de Paris, Londres e Roma',
+        fullContent: [
+          'A valorização do dólar no mercado internacional neste fim de 2026 está redefinindo o fluxo global de turismo e consumo de alto padrão. Impulsionados pelo ganho de poder de compra frente ao euro e à libra esterlina, consumidores norte-americanos da geração baby boomer (nascidos entre 1946 e 1964) lideram uma forte onda de gastos com viagens e artigos de luxo na Europa durante a temporada de Natal.',
+          'Levantamento divulgado pelo Bank of America Institute revela que as despesas dos baby boomers com produtos de luxo no exterior cresceram cerca de 36% em outubro na comparação anual — ritmo aproximadamente 12 vezes superior à média registrada entre as demais gerações. Mesmo diante de uma desaceleração no consumo doméstico geral, essa faixa etária segue sustentando a demanda internacional.',
+          '## Concentração de patrimônio sustenta o consumo no exterior',
+          'Os números refletem a forte concentração de riqueza nas mãos dos americanos mais velhos. De acordo com dados das Contas Financeiras Distributivas do Federal Reserve (Fed) referentes ao segundo trimestre de 2026:',
+          '• US$ 97,4 trilhões: patrimônio líquido acumulado pelos baby boomers, o equivalente a cerca de 52% de toda a riqueza das famílias norte-americanas.',
+          '• Três quartos do total: parcela do patrimônio nacional detida pelos norte-americanos com 55 anos ou mais.',
+          '• Desigualdade geracional: entre 2022 e 2025, o patrimônio líquido mediano avançou cerca de 38% em lares chefiados por pessoas com 75 anos ou mais, enquanto recuou 23% entre chefes de família com menos de 35 anos.',
+          'Enquanto os 5% mais ricos ampliaram em cerca de 10% os gastos internacionais com luxo em outubro, famílias de baixa e média renda reduziram despesas com viagens — cerca de 40% dos lares de menor renda sequer planejaram viajar na última temporada de verão nos EUA.',
+          '## Londres e Paris concentram alta nas reservas de Natal',
+          'O impacto do câmbio também aparece no mercado europeu de hospedagem de alto padrão. Segundo dados da plataforma de locação de imóveis de luxo Veeve, os norte-americanos já representam 41% das reservas de Natal em Londres e Paris neste ano — quase o dobro dos 22% registrados na temporada 2024–2025 e acima dos 30% observados em 2025–2026.',
+          'O percentual coloca os turistas dos Estados Unidos bem à frente de visitantes britânicos (14%), australianos (10%) e franceses (9%). Mais da metade dessas estadias envolve viagens multigeracionais em família, reunindo hóspedes com mais de 40 anos de diferença de idade sob o mesmo teto.',
+          'No acumulado dos dez primeiros meses de 2026, a Europa absorveu quase 40% de todos os gastos realizados por norte-americanos no exterior com cartões do Bank of America.',
+          '## Câmbio favorável ao dólar e pressão inflacionária na Europa',
+          'O movimento de compras ganha tração com o comportamento recente das moedas. Em novembro, o Índice Dólar (DXY) atingiu a máxima de 19 meses, alcançando 103,44 pontos, enquanto o euro recuou ao menor nível frente à moeda norte-americana desde abril de 2025. Na prática, estadias, gastronomia e artigos de grife em capitais europeias ficaram proporcionalmente mais baratos para quem recebe em dólar.',
+          'Do outro lado do Atlântico, o cenário é oposto:',
+          '• Zona do Euro: a inflação alcançou 4% em outubro, pressionando a renda disponível das famílias e limitando a expansão do consumo europeu a 1,3% em 2026, segundo estimativas da Comissão Europeia.',
+          '• Reino Unido: projeções da Resolution Foundation indicam queda de 0,6% na renda média real das famílias britânicas neste ano.',
+          '• Fluxo inverso em queda: o número de visitantes estrangeiros nos Estados Unidos recuou 5,7% nos primeiros nove meses de 2026, com quedas expressivas entre turistas da França (-15,3%) e da Alemanha (-14,9%).',
+          'Para o BofA Global Research, essa janela cambial favorável aos consumidores norte-americanos deve persistir ao longo do primeiro semestre de 2027, antes de uma eventual perda de força do dólar frente às principais divisas globais no segundo semestre do próximo ano.',
+        ],
+      },
+      en: {
+        tag: 'Global FX & Luxury Travel',
+        title:
+          'Strong Dollar Fuels US Baby Boomers’ Luxury Shopping and Christmas Travel to Europe',
+        summary:
+          'Holding 52% of U.S. household wealth, older consumers lift overseas luxury spending by 36% as the euro trades at weakened levels against the greenback.',
+        dateAuthor: 'Dec 06, 2026 • DinhEuro Editorial',
+        source:
+          'Bank of America Institute, Federal Reserve (Distributional Financial Accounts), Veeve, European Commission, Resolution Foundation, and Fortune',
+        readingTime: '6 min read',
+        keywords: [
+          'strong dollar us baby boomers luxury shopping europe christmas 2026',
+          'dollar index dxy 103 44 weak euro exchange rate',
+          'bank of america institute overseas luxury spending 36 percent',
+          'federal reserve 97 4 trillion baby boomer wealth',
+          'london paris christmas rentals veeve 41 percent',
+        ],
+        imageAlt:
+          'DinhEuro editorial illustration showing American travelers shopping in Europe framed by dollar and euro symbols alongside Paris, London, and Rome landmarks',
+        fullContent: [
+          'Dollar strength across international currency markets in late 2026 is reshaping global tourism and high-end consumer flows. Boosted by stronger purchasing power against the euro and the British pound, American baby boomers (born between 1946 and 1964) are driving a powerful surge in European travel and luxury spending over the Christmas season.',
+          'Research published by the Bank of America Institute shows baby boomers’ overseas luxury purchases rose roughly 36% year-over-year in October—about 12 times faster than the average pace recorded across all other generations. Even amid softer overall domestic consumption, this older cohort continues to anchor international demand.',
+          '## Wealth Concentration Sustains Overseas Spending',
+          'The figures underscore the substantial concentration of net worth held by older Americans. According to Federal Reserve Distributional Financial Accounts data for the second quarter of 2026:',
+          '• US$ 97.4 trillion: cumulative net wealth held by baby boomers, equal to roughly 52% of total U.S. household wealth.',
+          '• Three-quarters of the total: share of national household wealth owned by Americans aged 55 and older.',
+          '• Generational divergence: between 2022 and 2025, median net worth rose roughly 38% for households headed by individuals aged 75 and older, while falling 23% among household heads under age 35.',
+          'While the wealthiest 5% expanded overseas luxury spending by around 10% in October, lower- and middle-income households scaled back travel budgets—roughly 40% of lower-income U.S. households did not plan to travel at all during the latest summer season.',
+          '## London and Paris Lead Christmas Booking Surge',
+          'Exchange-rate dynamics are also clearly visible in Europe’s luxury hospitality market. According to high-end home-rental platform Veeve, American guests now account for 41% of Christmas bookings in London and Paris this year—nearly double the 22% share recorded in the 2024–2025 season and well above the 30% seen in 2025–2026.',
+          'That share places U.S. travelers far ahead of British (14%), Australian (10%), and French (9%) visitors. More than half of these stays involve multi-generational family trips bringing together guests spanning more than 40 years in age under a single roof.',
+          'Over the first ten months of 2026, Europe absorbed nearly 40% of all international spending made abroad using Bank of America cards.',
+          '## Dollar Advantage Meets European Inflation Pressure',
+          'Shopping momentum has been reinforced by recent currency moves. In November, the U.S. Dollar Index (DXY) climbed to a 19-month peak of 103.44 points, while the euro fell to its lowest level against the greenback since April 2025. In practical terms, hotels, fine dining, and designer goods across European capitals have become substantially more affordable for dollar earners.',
+          'Across the Atlantic, domestic conditions point in the opposite direction:',
+          '• Eurozone: inflation reached 4% in October, squeezing household disposable income and capping European consumption growth at 1.3% for 2026, according to European Commission estimates.',
+          '• United Kingdom: Resolution Foundation projections point to a 0.6% decline in average real British household income this year.',
+          '• Inbound tourism decline: foreign arrivals to the United States fell 5.7% during the first nine months of 2026, led by sharp drops among visitors from France (-15.3%) and Germany (-14.9%).',
+          'BofA Global Research expects this favorable exchange-rate window for U.S. consumers to persist through the first half of 2027, before potential dollar softening against major global peers in the second half of next year.',
+        ],
+      },
+      es: {
+        tag: 'Divisas Globales y Turismo de Lujo',
+        title:
+          'El dólar fuerte impulsa compras de lujo y viajes de baby boomers estadounidenses a Europa esta Navidad',
+        summary:
+          'Con el 52% de la riqueza de los hogares de EE. UU., los consumidores mayores amplían un 36% su gasto internacional en artículos de alta gama mientras el euro opera debilitado.',
+        dateAuthor: '06/12/2026 • Redacción DinhEuro',
+        source:
+          'Bank of America Institute, Reserva Federal (Cuentas Financieras Distributivas), Veeve, Comisión Europea, Resolution Foundation y Fortune',
+        readingTime: '6 min',
+        keywords: [
+          'dolar fuerte baby boomers compras lujo europa navidad 2026',
+          'indice dolar dxy 103 44 euro debilitado cambio',
+          'bank of america institute gasto lujo exterior 36 por ciento',
+          'reserva federal 97 4 billones riqueza hogares eeuu',
+          'reservas navidad londres paris veeve 41 por ciento',
+        ],
+        imageAlt:
+          'Ilustración editorial de DinhEuro con turistas estadounidenses de compras en Europa rodeados de símbolos de dólar y euro frente a monumentos de París, Londres y Roma',
+        fullContent: [
+          'La apreciación del dólar en el mercado internacional en este cierre de 2026 está redefiniendo el flujo global de turismo y consumo de alta gama. Impulsados por el mayor poder adquisitivo frente al euro y la libra esterlina, los consumidores estadounidenses de la generación baby boomer (nacidos entre 1946 y 1964) lideran una intensa ola de gastos en viajes y artículos de lujo en Europa durante la temporada navideña.',
+          'Un estudio divulgado por el Bank of America Institute revela que el gasto de los baby boomers en productos de lujo en el exterior creció alrededor de un 36% interanual en octubre, un ritmo aproximadamente 12 veces superior al promedio de las demás generaciones. Incluso ante una desaceleración del consumo interno general, esta franja etaria sigue sosteniendo la demanda internacional.',
+          '## La concentración de patrimonio sostiene el consumo exterior',
+          'Las cifras reflejan la fuerte concentración de riqueza en manos de los estadounidenses de mayor edad. Según datos de las Cuentas Financieras Distributivas de la Reserva Federal (Fed) correspondientes al segundo trimestre de 2026:',
+          '• US$ 97,4 billones: patrimonio neto acumulado por los baby boomers, equivalente a cerca del 52% de toda la riqueza de los hogares estadounidenses.',
+          '• Tres cuartas partes del total: proporción del patrimonio nacional en manos de ciudadanos de 55 años o más.',
+          '• Brecha generacional: entre 2022 y 2025, la riqueza neta mediana aumentó un 38% en hogares encabezados por personas de 75 años o más, mientras retrocedió un 23% entre jefes de hogar menores de 35 años.',
+          'Mientras el 5% más rico amplió cerca de un 10% su gasto internacional en lujo en octubre, las familias de ingresos medios y bajos redujeron sus presupuestos de viaje: alrededor del 40% de los hogares de menores ingresos ni siquiera planeó viajar durante el último verano en Estados Unidos.',
+          '## Londres y París concentran el alza en reservas navideñas',
+          'El impacto cambiario también se refleja en el mercado europeo de alojamiento de alto nivel. Según la plataforma de alquiler de residencias de lujo Veeve, los viajeros estadounidenses ya representan el 41% de las reservas de Navidad en Londres y París este año, casi el doble del 22% registrado en la temporada 2024–2025 y por encima del 30% observado en 2025–2026.',
+          'Ese porcentaje sitúa a los turistas de Estados Unidos muy por delante de británicos (14%), australianos (10%) y franceses (9%). Más de la mitad de estas estancias corresponde a viajes familiares multigeneracionales que reúnen bajo un mismo techo a huéspedes con más de 40 años de diferencia.',
+          'En los diez primeros meses de 2026, Europa absorbió casi el 40% de todo el gasto internacional realizado por estadounidenses con tarjetas del Bank of America.',
+          '## Tipo de cambio favorable al dólar y presión inflacionaria en Europa',
+          'La dinámica de compras cobró impulso con la evolución reciente de las divisas. En noviembre, el Índice Dólar (DXY) alcanzó un máximo de 19 meses al llegar a 103,44 puntos, mientras el euro retrocedió a su menor nivel frente a la moneda estadounidense desde abril de 2025. En la práctica, hoteles, gastronomía y artículos de firma en capitales europeas resultaron proporcionalmente más económicos para quienes perciben ingresos en dólares.',
+          'Al otro lado del Atlántico, el panorama es inverso:',
+          '• Zona del Euro: la inflación alcanzó el 4% en octubre, presionando la renta disponible de las familias y limitando la expansión del consumo europeo al 1,3% en 2026, según estimaciones de la Comisión Europea.',
+          '• Reino Unido: proyecciones de la Resolution Foundation anticipan una caída del 0,6% en el ingreso real promedio de los hogares británicos este año.',
+          '• Menor flujo inverso: la llegada de visitantes extranjeros a Estados Unidos cayó un 5,7% en los nueve primeros meses de 2026, con descensos pronunciados de turistas procedentes de Francia (-15,3%) y Alemania (-14,9%).',
+          'Para BofA Global Research, esta ventana cambiaria favorable a los consumidores estadounidenses debería persistir durante el primer semestre de 2027, antes de un eventual debilitamiento del dólar frente a las principales divisas globales en la segunda mitad del próximo año.',
+        ],
+      },
+    },
+  },
+  {
     id: 'bitcoin-recua-14-por-cento-aproxima-40-mil-etfs-quantica-2026',
     isoDate: '2026-12-05',
     imageUrl: '/assets/aistudio/image_9cd4b388.png',

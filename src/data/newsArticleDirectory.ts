@@ -139,7 +139,15 @@ function detectTopicBucket(article: PublishedNewsArticle): TopicBucket {
   ) {
     return 'monetary_rates';
   }
-  if (id.includes('cambio-comercial') || id.includes('euro-comercial') || id.includes('aladi')) return 'fx_trade';
+  if (
+    id.includes('cambio-comercial') ||
+    id.includes('euro-comercial') ||
+    id.includes('aladi') ||
+    id.includes('dolar-forte') ||
+    id.includes('baby-boomers')
+  ) {
+    return 'fx_trade';
+  }
   if (id.includes('b3-commodities')) return 'b3_commodities';
   if (id.includes('drex')) return 'digital_drex';
   if (

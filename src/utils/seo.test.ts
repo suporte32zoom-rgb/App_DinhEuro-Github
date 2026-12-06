@@ -158,7 +158,9 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   );
   assert.ok(source.includes('export const MAX_DAILY_INSIGHTS = 12;'));
   const idMatches = source.match(/^\s+id:\s*'[^']+',/gm) || [];
-  assert.equal(idMatches.length, 30);
+  assert.equal(idMatches.length, 31);
+  assert.ok(source.includes("id: 'dolar-forte-impulsiona-luxo-viagens-baby-boomers-europa-natal-2026'"));
+  assert.ok(source.includes("imageUrl: '/assets/aistudio/image_49345ac6.png'"));
   assert.ok(source.includes("id: 'bitcoin-recua-14-por-cento-aproxima-40-mil-etfs-quantica-2026'"));
   assert.ok(source.includes("imageUrl: '/assets/aistudio/image_9cd4b388.png'"));
   assert.ok(source.includes("id: 'brasil-sinaliza-negociacao-bilateral-canada-tec-mercosul-2026'"));
@@ -243,8 +245,9 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   assert.ok(newsViewSource.includes('tNews.editorialCriteria.title'));
 
   const { NEWS_EDITORIAL_ARTICLES } = await import('../data/newsEditorialArticles.ts');
-  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 27);
+  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 28);
   const expectedNewsIds = [
+    'dolar-forte-impulsiona-luxo-viagens-baby-boomers-europa-natal-2026',
     'bitcoin-recua-14-por-cento-aproxima-40-mil-etfs-quantica-2026',
     'brasil-sinaliza-negociacao-bilateral-canada-tec-mercosul-2026',
     'lula-critica-socios-cupula-mercosul-fragmentacao-comercial-2026',
@@ -1062,7 +1065,11 @@ test('dedicated /noticias/:slug article pages replace modal triggers with full-p
   const { extractNewsArticleSlug } = await import('../context/MarketContext.tsx');
   const { syncArticleHeadMetadata } = await import('./seo.ts');
 
-  assert.equal(PUBLISHED_ARTICLES.length, 34);
+  assert.equal(PUBLISHED_ARTICLES.length, 35);
+  assert.equal(
+    extractNewsArticleSlug('/noticias/dolar-forte-impulsiona-luxo-viagens-baby-boomers-europa-natal-2026/'),
+    'dolar-forte-impulsiona-luxo-viagens-baby-boomers-europa-natal-2026'
+  );
   assert.equal(
     extractNewsArticleSlug('/noticias/bitcoin-recua-14-por-cento-aproxima-40-mil-etfs-quantica-2026/'),
     'bitcoin-recua-14-por-cento-aproxima-40-mil-etfs-quantica-2026'
