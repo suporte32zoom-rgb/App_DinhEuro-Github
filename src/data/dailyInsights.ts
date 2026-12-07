@@ -60,6 +60,94 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'nova-pec-ajuste-fiscal-congresso-real-euro-juros-2026',
+    isoDate: '2026-12-07',
+    imageUrl: '/assets/aistudio/image_ec702330.png',
+    translations: {
+      pt: {
+        tag: 'Política Fiscal & Câmbio',
+        title:
+          'Nova PEC do ajuste fiscal chega ao Congresso hoje (7): o que está em jogo para o Real, o Euro e os juros',
+        summary:
+          'Com a votação do Orçamento de 2027 marcada para 17 de dezembro, governo envia segunda etapa da contenção de gastos ao Senado; entenda como o pacote afeta o risco fiscal, a taxa Selic e o poder de compra do brasileiro frente ao Euro e ao Dólar.',
+        dateAuthor: '07/12/2026 • Redação DinhEuro',
+        source:
+          'Banco Central do Brasil (Boletim Focus), Congresso Nacional e agências de notícias',
+        readingTime: '6 min',
+        keywords: [
+          'nova pec ajuste fiscal congresso dezembro 2026',
+          'ploa 2027 superavit primario eduardo braga',
+          'plano moretti 50 1 bilhoes luiz carlos trabuco',
+          'euro comercial 6 16 6 17 selic 13 75 focus',
+          'camilo santana davi alcolumbre hugo motta senado',
+        ],
+        imageAlt:
+          'Congresso Nacional em Brasília ao entardecer com a bandeira do Brasil hasteada em destaque diante das torres e cúpulas iluminadas',
+        fullContent: [
+          'As mesas de câmbio operam nesta segunda-feira (7) atentas ao protocolo da Proposta de Emenda à Constituição (PEC) que inaugura a segunda fase do ajuste fiscal, sob pressão para votação antes da PLOA de 2027 em 17 de dezembro. Com o Euro Comercial oscilando entre R$ 6,16 e R$ 6,17, o relator Eduardo Braga sinalizou que sem esse corte de gastos não há margem para projetar superávit primário no Orçamento.',
+          '## Os pilares da PEC e o Plano Moretti no Senado',
+          'Estruturado com participação de Luiz Carlos Trabuco e do ministro Bruno Moretti (Plano Moretti, com ganho estimado de até R$ 50,1 bilhões em 2027), o texto cria gatilhos para gastos obrigatórios vinculados à dívida pública, revê emendas parlamentares de execução obrigatória e reorganiza precatórios, preservando pisos de Saúde, Educação e benefícios sociais sob relatoria de Camilo Santana.',
+          '## O que observar para Euro, Dólar e Selic',
+          'Com Selic em 13,75% e IPCA de 2026 em 5,17% no Boletim Focus, aprovação célere até 17 de dezembro tende a aliviar o prêmio de risco e acomodar o câmbio, enquanto eventual fatiamento mantém a volatilidade elevada para importadores e viajantes.',
+        ],
+      },
+      en: {
+        tag: 'Fiscal Policy & FX',
+        title:
+          'New Fiscal Adjustment Constitutional Amendment Reaches Congress Today (7): What Is at Stake for the Real, Euro, and Rates',
+        summary:
+          'With the 2027 Budget vote set for December 17, the government sends the second phase of spending curbs to the Senate; see how the package affects fiscal risk, the Selic rate, and purchasing power against the Euro and Dollar.',
+        dateAuthor: 'Dec 07, 2026 • DinhEuro Editorial',
+        source:
+          'Central Bank of Brazil (Focus Survey), National Congress of Brazil, and wire agencies',
+        readingTime: '6 min',
+        keywords: [
+          'brazil fiscal adjustment pec congress december 2026',
+          '2027 budget ploa primary surplus eduardo braga',
+          'plano moretti 50 1 billion luiz carlos trabuco',
+          'commercial euro 6 16 6 17 selic 13 75 focus',
+          'camilo santana davi alcolumbre hugo motta senate',
+        ],
+        imageAlt:
+          'Brazil’s National Congress in Brasília at dusk with the illuminated twin towers, domes, and the Brazilian flag flying prominently in the foreground',
+        fullContent: [
+          'Currency desks open Monday (December 7) focused on the filing of the Constitutional Amendment Bill (PEC) launching phase two of Brazil’s fiscal adjustment ahead of the December 17 vote on the 2027 Budget (PLOA). With the Commercial Euro trading near R$ 6.16–6.17, Budget rapporteur Senator Eduardo Braga signaled there is no technical room to forecast a primary surplus without this second round of spending curbs.',
+          '## Core Pillars and the Senate Fast-Track Strategy',
+          'Crafted with incoming Finance Minister nominee Luiz Carlos Trabuco and Planning Minister Bruno Moretti (Plano Moretti, targeting up to R$ 50.1 billion in 2027 primary balance improvement), the bill introduces debt-linked triggers on mandatory spending, trims mandatory congressional earmarks, and alters court-ordered debt (precatórios) rules while preserving Health, Education, and social floors under Senate rapporteur Camilo Santana.',
+          '## Outlook for Euro, Dollar, and Selic',
+          'With Focus consensus at 13.75% Selic and 5.17% 2026 IPCA inflation, swift passage by December 17 could ease FX risk premia, whereas delays would keep volatility elevated for importers and travelers.',
+        ],
+      },
+      es: {
+        tag: 'Política Fiscal y Divisas',
+        title:
+          'Nueva PEC del ajuste fiscal llega hoy (7) al Congreso: qué está en juego para el Real, el Euro y las tasas',
+        summary:
+          'Con la votación del Presupuesto 2027 fijada para el 17 de diciembre, el gobierno envía la segunda fase de contención del gasto al Senado; vea el impacto sobre el riesgo fiscal, la tasa Selic y el poder adquisitivo frente al Euro y al Dólar.',
+        dateAuthor: '07/12/2026 • Redacción DinhEuro',
+        source:
+          'Banco Central de Brasil (Boletín Focus), Congreso Nacional y agencias de noticias',
+        readingTime: '6 min',
+        keywords: [
+          'nueva pec ajuste fiscal congreso diciembre 2026',
+          'ploa 2027 superavit primario eduardo braga',
+          'plan moretti 50 1 mil millones luiz carlos trabuco',
+          'euro comercial 6 16 6 17 selic 13 75 focus',
+          'camilo santana davi alcolumbre hugo motta senado',
+        ],
+        imageAlt:
+          'Congreso Nacional de Brasil en Brasilia al anochecer con la bandera nacional izada frente a las torres y cúpulas iluminadas',
+        fullContent: [
+          'Las mesas cambiarias abren este lunes (7) pendientes de la radicación de la Propuesta de Enmienda Constitucional (PEC) que inicia la segunda fase del ajuste fiscal antes de la votación del Presupuesto 2027 prevista para el 17 de diciembre. Con el Euro Comercial oscilando entre R$ 6,16 y R$ 6,17, el ponente Eduardo Braga advirtió que sin este recorte no hay margen técnico para proyectar superávit primario.',
+          '## Pilares de la PEC y el Plan Moretti en el Senado',
+          'Diseñado con la participación de Luiz Carlos Trabuco y del ministro Bruno Moretti (Plan Moretti, con mejora estimada de hasta R$ 50,1 mil millones en 2027), el texto introduce gatillos automáticos sobre gastos obligatorios vinculados a la deuda pública, revisa enmiendas parlamentarias y reordena pagos judiciales (precatórios), preservando Salud, Educación y pisos sociales bajo la ponencia de Camilo Santana.',
+          '## Qué vigilar para Euro, Dólar y Selic',
+          'Con la Selic en 13,75% y el IPCA de 2026 en 5,17% según el Boletín Focus, una aprobación rápida hasta el 17 de diciembre aliviaría la prima de riesgo cambiaria, mientras que eventuales demoras prolongarían la volatilidad.',
+        ],
+      },
+    },
+  },
+  {
     id: 'dolar-forte-impulsiona-luxo-viagens-baby-boomers-europa-natal-2026',
     isoDate: '2026-12-06',
     imageUrl: '/assets/aistudio/image_49345ac6.png',

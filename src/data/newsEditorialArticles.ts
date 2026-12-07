@@ -13,6 +13,137 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'nova-pec-ajuste-fiscal-congresso-real-euro-juros-2026',
+    isoDate: '2026-12-07',
+    imageUrl: '/assets/aistudio/image_ec702330.png',
+    categories: ['Política & Fiscal', 'Macro & Câmbio', 'Macro & Bancos Centrais'],
+    translations: {
+      pt: {
+        tag: 'Política Fiscal & Câmbio',
+        title:
+          'Nova PEC do ajuste fiscal chega ao Congresso hoje (7): o que está em jogo para o Real, o Euro e os juros',
+        summary:
+          'Com a votação do Orçamento de 2027 marcada para 17 de dezembro, governo envia segunda etapa da contenção de gastos ao Senado; entenda como o pacote afeta o risco fiscal, a taxa Selic e o poder de compra do brasileiro frente ao Euro e ao Dólar.',
+        dateAuthor: '07/12/2026 • Redação DinhEuro',
+        source:
+          'Banco Central do Brasil (Boletim Focus), Congresso Nacional e agências de notícias',
+        readingTime: '6 min',
+        keywords: [
+          'nova pec ajuste fiscal congresso dezembro 2026',
+          'ploa 2027 superavit primario eduardo braga',
+          'plano moretti 50 1 bilhoes luiz carlos trabuco',
+          'euro comercial 6 16 6 17 selic 13 75 focus',
+          'camilo santana davi alcolumbre hugo motta senado',
+        ],
+        imageAlt:
+          'Congresso Nacional em Brasília ao entardecer com a bandeira do Brasil hasteada em destaque diante das torres e cúpulas iluminadas',
+        fullContent: [
+          'O mercado financeiro e as mesas de câmbio operam nesta segunda-feira (7) atentos ao protocolo da Proposta de Emenda à Constituição (PEC) que inaugura a segunda fase do ajuste fiscal do governo federal. Validado pelo presidente Luiz Inácio Lula da Silva no fim de semana, o texto chega ao Congresso Nacional sob forte pressão de calendário: o Executivo precisa aprovar as novas travas de gastos antes da votação da Proposta de Lei Orçamentária Anual (PLOA) de 2027, agendada para o próximo dia 17 de dezembro.',
+          'Para quem acompanha as cotações de moedas estrangeiras — com o Euro Comercial oscilando na faixa de R$ 6,16 a R$ 6,17 —, o desfecho dessa articulação em Brasília é o principal termômetro para o comportamento do Real neste encerramento de ano.',
+          '## Por que o ajuste fiscal dita o ritmo do Euro e do Dólar?',
+          'No mercado de câmbio, a relação entre contas públicas e taxa de troca é direta. Quando o governo demonstra capacidade de conter o avanço das despesas obrigatórias e entregar superávit primário, reduz-se o prêmio de risco exigido pelos investidores internacionais para manter recursos no Brasil.',
+          'Sem a aprovação dessa segunda rodada de corte de gastos, o relator do Orçamento de 2027, senador Eduardo Braga, já sinalizou à equipe econômica que não há margem técnica para incluir uma projeção de superávit primário no texto final. Na prática, um Orçamento sem âncora fiscal tende a pressionar os juros futuros e desvalorizar o Real frente ao Dólar e ao Euro, encarecendo desde remessas internacionais e viagens até produtos importados e passagens aéreas.',
+          '## Os pilares da nova PEC: onde o governo pretende cortar',
+          'Diferente de ajustes lineares, o pacote desenhado pela equipe econômica — com participação direta de Luiz Carlos Trabuco, indicado para assumir o Ministério da Fazenda no próximo mandato — atua sobre mecanismos estruturais do Orçamento sem alterar pisos sociais:',
+          '• Gastos Obrigatórios: Criação de gatilhos automáticos de contenção (incluindo rubricas previdenciárias) vinculados ao nível da dívida pública — reduz o ritmo de expansão automática das despesas da União nos próximos anos.',
+          '• Emendas Parlamentares: Revisão e flexibilização dos valores de execução obrigatória destinados ao Legislativo — libera espaço no Orçamento para o cumprimento das metas fiscais.',
+          '• Despesas Fora do Arcabouço: Novas regras para o pagamento de precatórios (dívidas judiciais da União) — contém pressões extraordinárias que hoje escapam ao teto regular de gastos.',
+          '• Áreas Preservadas: Manutenção integral das regras de crescimento para Saúde, Educação e benefícios sociais — preserva o gasto social enquanto concentra o ajuste na rigidez orçamentária.',
+          '## A engenharia política no Senado e o efeito "Plano Moretti"',
+          'Para acelerar a tramitação em apenas dez dias úteis até a votação da PLOA, o Palácio do Planalto repetirá a estratégia adotada na primeira fase do ajuste — conhecida como Plano Moretti, formulada pelo ministro do Planejamento, Bruno Moretti, cuja expectativa é melhorar o resultado primário de 2027 em até R$ 50,1 bilhões.',
+          'O acordo para iniciar a análise pelo Senado Federal foi alinhado entre o presidente Lula e os presidentes das duas Casas, Davi Alcolumbre (Senado) e Hugo Motta (Câmara dos Deputados). A relatoria no Senado ficará a cargo do líder do governo, Camilo Santana, escolhido para comandar a Casa Civil no novo mandato.',
+          '## Análise DinhEuro: o que observar nos próximos dias',
+          'Com a taxa Selic projetada em 13,75% ao ano e o IPCA de 2026 estimado em 5,17% pelo Boletim Focus do Banco Central, o Banco Central depende diretamente da credibilidade fiscal para calibrar os próximos passos da política monetária.',
+          'Para investidores, importadores e viajantes que planejam operações em Euro ou Dólar para o primeiro trimestre de 2027, o calendário desta semana funciona como divisor de águas:',
+          '• Cenário de aprovação rápida até 17/12: tende a aliviar a pressão sobre o câmbio e abrir espaço para acomodação das cotações do Euro e do Dólar.',
+          '• Cenário de fatiamento ou atraso no Congresso: mantém a volatilidade elevada nas mesas de câmbio, exigindo cautela e compras fracionadas para quem precisa adquirir moeda estrangeira no curto prazo.',
+        ],
+      },
+      en: {
+        tag: 'Fiscal Policy & FX',
+        title:
+          'New Fiscal Adjustment Constitutional Amendment Reaches Congress Today (7): What Is at Stake for the Real, Euro, and Rates',
+        summary:
+          'With the 2027 Budget vote set for December 17, the government sends the second phase of spending curbs to the Senate; see how the package affects fiscal risk, the Selic rate, and purchasing power against the Euro and Dollar.',
+        dateAuthor: 'Dec 07, 2026 • DinhEuro Editorial',
+        source:
+          'Central Bank of Brazil (Focus Survey), National Congress of Brazil, and wire agencies',
+        readingTime: '6 min read',
+        keywords: [
+          'brazil fiscal adjustment pec congress december 2026',
+          '2027 budget ploa primary surplus eduardo braga',
+          'plano moretti 50 1 billion luiz carlos trabuco',
+          'commercial euro 6 16 6 17 selic 13 75 focus',
+          'camilo santana davi alcolumbre hugo motta senate',
+        ],
+        imageAlt:
+          'Brazil’s National Congress in Brasília at dusk with the illuminated twin towers, domes, and the Brazilian flag flying prominently in the foreground',
+        fullContent: [
+          'Financial markets and foreign-exchange desks are focused this Monday (December 7) on the filing of the Constitutional Amendment Bill (PEC) launching the second phase of the federal government’s fiscal adjustment. Cleared by President Luiz Inácio Lula da Silva over the weekend, the proposal reaches Brazil’s National Congress under tight calendar pressure: the administration must pass the new spending brakes before the 2027 Annual Budget Bill (PLOA) vote scheduled for December 17.',
+          'For market participants tracking foreign currencies—with the Commercial Euro trading in the R$ 6.16 to R$ 6.17 band—the outcome of negotiations in Brasília serves as the primary barometer for the Brazilian real heading into year-end.',
+          '## Why Fiscal Adjustment Sets the Pace for the Euro and Dollar',
+          'In currency markets, the link between public finances and exchange rates is direct. When the government demonstrates capacity to curb mandatory spending growth and deliver a primary budget surplus, it compresses the sovereign risk premium demanded by international investors to hold Brazilian assets.',
+          'Without approval of this second round of spending cuts, 2027 Budget rapporteur Senator Eduardo Braga has already warned the economic team that there is no technical room to include a primary surplus projection in the final bill. In practice, a budget lacking a credible fiscal anchor tends to push forward DI interest-rate curves higher and weaken the real against the dollar and the euro—raising costs from international remittances and travel to imported goods and airfare.',
+          '## Pillars of the New PEC: Where the Government Aims to Cut',
+          'Unlike across-the-board linear freezes, the package crafted by the economic team—with direct participation from Luiz Carlos Trabuco, tapped to lead the Finance Ministry in the incoming term—targets structural budget mechanisms without altering social spending floors:',
+          '• Mandatory Spending: Introduces automatic containment triggers (including social-security line items) tied to public debt levels, slowing automatic federal expenditure growth over coming years.',
+          '• Parliamentary Earmarks: Reviews and adds flexibility to mandatory legislative allocations, freeing fiscal room inside the budget to meet fiscal targets.',
+          '• Expenditures Outside the Fiscal Framework: Sets updated rules for court-ordered federal debt payments (precatórios), containing extraordinary obligations that currently bypass the regular spending cap.',
+          '• Preserved Areas: Fully maintains statutory growth rules for Health, Education, and social benefits, safeguarding social spending while concentrating adjustment on budget rigidity.',
+          '## Senate Strategy and the "Moretti Plan" Effect',
+          'To speed passage within just ten business days before the PLOA vote, the Planalto Palace will repeat the playbook used during phase one—known as the Moretti Plan, designed by Planning Minister Bruno Moretti—which is expected to improve the 2027 primary fiscal balance by up to R$ 50.1 billion.',
+          'The agreement to begin deliberation in the Federal Senate was coordinated between President Lula and congressional leaders Davi Alcolumbre (Senate) and Hugo Motta (Chamber of Deputies). Government Senate leader Camilo Santana, tapped to head the Presidential Chief of Staff’s office in the new term, will serve as Senate rapporteur.',
+          '## DinhEuro Analysis: What to Watch in Coming Days',
+          'With the Selic benchmark projected at 13.75% per year and 2026 IPCA inflation estimated at 5.17% in the Central Bank’s Focus Survey, monetary policymakers rely directly on fiscal credibility to calibrate upcoming interest-rate steps.',
+          'For investors, importers, and travelers planning EUR or USD transactions for the first quarter of 2027, this week’s legislative calendar acts as a decisive watershed:',
+          '• Rapid approval scenario by Dec 17: tends to ease currency pressure and open room for Euro and Dollar quotes to stabilize.',
+          '• Watered-down or delayed congressional scenario: keeps volatility elevated across FX desks, calling for caution and staggered currency purchases over the near term.',
+        ],
+      },
+      es: {
+        tag: 'Política Fiscal y Divisas',
+        title:
+          'Nueva PEC del ajuste fiscal llega hoy (7) al Congreso: qué está en juego para el Real, el Euro y las tasas',
+        summary:
+          'Con la votación del Presupuesto 2027 fijada para el 17 de diciembre, el gobierno envía la segunda fase de contención del gasto al Senado; vea el impacto sobre el riesgo fiscal, la tasa Selic y el poder adquisitivo frente al Euro y al Dólar.',
+        dateAuthor: '07/12/2026 • Redacción DinhEuro',
+        source:
+          'Banco Central de Brasil (Boletín Focus), Congreso Nacional y agencias de noticias',
+        readingTime: '6 min',
+        keywords: [
+          'nueva pec ajuste fiscal congreso diciembre 2026',
+          'ploa 2027 superavit primario eduardo braga',
+          'plan moretti 50 1 mil millones luiz carlos trabuco',
+          'euro comercial 6 16 6 17 selic 13 75 focus',
+          'camilo santana davi alcolumbre hugo motta senado',
+        ],
+        imageAlt:
+          'Congreso Nacional de Brasil en Brasilia al anochecer con la bandera nacional izada frente a las torres y cúpulas iluminadas',
+        fullContent: [
+          'El mercado financiero y las mesas cambiarias operan este lunes (7) pendientes de la radicación de la Propuesta de Enmienda Constitucional (PEC) que inaugura la segunda fase del ajuste fiscal del gobierno federal. Validado por el presidente Luiz Inácio Lula da Silva durante el fin de semana, el texto llega al Congreso Nacional bajo fuerte presión de calendario: el Ejecutivo necesita aprobar los nuevos frenos al gasto antes de la votación del Proyecto de Ley de Presupuesto Anual (PLOA) de 2027, fijada para el próximo 17 de diciembre.',
+          'Para quienes siguen las cotizaciones de divisas extranjeras —con el Euro Comercial oscilando en el rango de R$ 6,16 a R$ 6,17—, el desenlace de esta negociación en Brasilia constituye el principal termómetro para el comportamiento del real en este cierre de año.',
+          '## Por qué el ajuste fiscal marca el ritmo del Euro y del Dólar',
+          'En el mercado cambiario, la relación entre cuentas públicas y tipo de cambio es directa. Cuando el gobierno demuestra capacidad para contener el avance de los gastos obligatorios y alcanzar superávit primario, se reduce la prima de riesgo exigida por los inversores internacionales para mantener capitales en Brasil.',
+          'Sin la aprobación de esta segunda ronda de recorte de gastos, el ponente del Presupuesto 2027, el senador Eduardo Braga, ya advirtió al equipo económico que no existe margen técnico para incluir una proyección de superávit primario en el texto final. En la práctica, un Presupuesto sin ancla fiscal tiende a presionar las tasas futuras y depreciar al real frente al dólar y al euro, encareciendo desde remesas internacionales y viajes hasta productos importados y pasajes aéreos.',
+          '## Los pilares de la nueva PEC: dónde pretende recortar el gobierno',
+          'A diferencia de los recortes lineales, el paquete diseñado por el equipo económico —con participación directa de Luiz Carlos Trabuco, designado para asumir el Ministerio de Hacienda en el próximo mandato— actúa sobre mecanismos estructurales del Presupuesto sin alterar pisos sociales:',
+          '• Gastos Obligatorios: Creación de gatillos automáticos de contención (incluidas partidas previsionales) vinculados al nivel de deuda pública, reduciendo el ritmo de expansión automática de los egresos de la Unión.',
+          '• Enmiendas Parlamentarias: Revisión y flexibilización de los montos de ejecución obligatoria asignados al Legislativo, liberando margen presupuestario para cumplir las metas fiscales.',
+          '• Gastos Fuera del Marco Fiscal: Nuevas reglas para el pago de precatórios (deudas judiciales de la Unión), conteniendo presiones extraordinarias que hoy escapan al límite regular.',
+          '• Áreas Preservadas: Mantenimiento íntegro de las reglas de crecimiento para Salud, Educación y beneficios sociales, resguardando el gasto social mientras concentra el ajuste en la rigidez presupuestaria.',
+          '## La ingeniería política en el Senado y el efecto "Plan Moretti"',
+          'Para acelerar la tramitación en apenas diez días hábiles hasta la votación de la PLOA, el Palacio del Planalto repetirá la estrategia aplicada en la primera fase del ajuste —conocida como Plan Moretti, formulada por el ministro de Planificación, Bruno Moretti—, cuya expectativa es mejorar el resultado primario de 2027 en hasta R$ 50,1 mil millones.',
+          'El acuerdo para iniciar el trámite por el Senado Federal fue coordinado entre el presidente Lula y los presidentes de ambas Cámaras, Davi Alcolumbre (Senado) y Hugo Motta (Cámara de Diputados). La ponencia en el Senado recaerá en el líder oficialista Camilo Santana, elegido para encabezar la Casa Civil en el próximo mandato.',
+          '## Análisis DinhEuro: qué observar en los próximos días',
+          'Con la tasa Selic proyectada en 13,75% anual y el IPCA de 2026 estimado en 5,17% por el Boletín Focus del Banco Central, la autoridad monetaria depende directamente de la credibilidad fiscal para calibrar sus próximos pasos.',
+          'Para inversores, importadores y viajeros que planifican operaciones en euros o dólares para el primer trimestre de 2027, el calendario de esta semana actúa como parteaguas:',
+          '• Escenario de aprobación rápida hasta el 17/12: tiende a aliviar la presión cambiaria y abrir espacio para la estabilización del Euro y del Dólar.',
+          '• Escenario de fraccionamiento o demora en el Congreso: mantiene elevada la volatilidad en las mesas de cambio, exigiendo cautela y compras escalonadas para quienes necesiten divisa extranjera a corto plazo.',
+        ],
+      },
+    },
+  },
+  {
     id: 'dolar-forte-impulsiona-luxo-viagens-baby-boomers-europa-natal-2026',
     isoDate: '2026-12-06',
     imageUrl: '/assets/aistudio/image_49345ac6.png',
