@@ -158,7 +158,9 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   );
   assert.ok(source.includes('export const MAX_DAILY_INSIGHTS = 12;'));
   const idMatches = source.match(/^\s+id:\s*'[^']+',/gm) || [];
-  assert.equal(idMatches.length, 36);
+  assert.equal(idMatches.length, 37);
+  assert.ok(source.includes("id: 'bolsas-asia-avancam-balanca-comercial-china-juros-japao-2026'"));
+  assert.ok(source.includes("imageUrl: '/assets/aistudio/image_5f5d874c.png'"));
   assert.ok(source.includes("id: 'pacote-fiscal-derruba-bancos-ibovespa-166-5-mil-dolar-euro-2026'"));
   assert.ok(source.includes("imageUrl: '/assets/aistudio/image_adf37b0a.png'"));
   assert.ok(source.includes("id: 'bolsas-europeias-alerta-alta-juros-bce-euro-6-27-2026'"));
@@ -255,8 +257,9 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   assert.ok(newsViewSource.includes('tNews.editorialCriteria.title'));
 
   const { NEWS_EDITORIAL_ARTICLES } = await import('../data/newsEditorialArticles.ts');
-  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 33);
+  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 34);
   const expectedNewsIds = [
+    'bolsas-asia-avancam-balanca-comercial-china-juros-japao-2026',
     'pacote-fiscal-derruba-bancos-ibovespa-166-5-mil-dolar-euro-2026',
     'bolsas-europeias-alerta-alta-juros-bce-euro-6-27-2026',
     'wall-street-espera-alta-juros-pressiona-dolar-euro-fed-2026',
@@ -1080,7 +1083,11 @@ test('dedicated /noticias/:slug article pages replace modal triggers with full-p
   const { extractNewsArticleSlug } = await import('../context/MarketContext.tsx');
   const { syncArticleHeadMetadata } = await import('./seo.ts');
 
-  assert.equal(PUBLISHED_ARTICLES.length, 40);
+  assert.equal(PUBLISHED_ARTICLES.length, 41);
+  assert.equal(
+    extractNewsArticleSlug('/noticias/bolsas-asia-avancam-balanca-comercial-china-juros-japao-2026/'),
+    'bolsas-asia-avancam-balanca-comercial-china-juros-japao-2026'
+  );
   assert.equal(
     extractNewsArticleSlug('/noticias/pacote-fiscal-derruba-bancos-ibovespa-166-5-mil-dolar-euro-2026/'),
     'pacote-fiscal-derruba-bancos-ibovespa-166-5-mil-dolar-euro-2026'

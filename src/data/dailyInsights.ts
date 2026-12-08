@@ -60,6 +60,94 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'bolsas-asia-avancam-balanca-comercial-china-juros-japao-2026',
+    isoDate: '2026-12-08',
+    imageUrl: '/assets/aistudio/image_5f5d874c.png',
+    translations: {
+      pt: {
+        tag: 'Ásia, Comércio & Bancos Centrais',
+        title:
+          'Bolsas da Ásia avançam e descolam de Wall Street com foco na balança comercial da China e juros no Japão',
+        summary:
+          'Na contramão da realização no setor de inteligência artificial nos Estados Unidos, índices de Tóquio, Xangai, Hong Kong e Seul fecham em alta nesta terça-feira (8); mercado analisa resiliência das exportações chinesas, expectativa de superávit comercial robusto e aposta de 88% para alta de juros pelo Banco do Japão na próxima semana.',
+        dateAuthor: '08/12/2026 • Redação DinhEuro',
+        source:
+          'Mercados financeiros asiáticos, Administração Geral das Alfândegas da China e Banco do Japão',
+        readingTime: '5 min',
+        keywords: [
+          'bolsas asia nikkei 225 shanghai composite hang seng kospi',
+          'superavit comercial china 950 bilhoes exportacoes asean',
+          'banco do japao boj alta juros 88 por cento iene carry trade',
+          'descolamento wall street ia semicondutores pboc yuan',
+          'commodities brasil minerio ferro petroleo cambio real',
+        ],
+        imageAlt:
+          'Panorama noturno do distrito financeiro de Lujiazui em Xangai às margens do rio Huangpu com o logotipo oficial do DinhEuro',
+        fullContent: [
+          'As bolsas da Ásia-Pacífico fecharam majoritariamente em alta nesta terça-feira (8), descolando-se da realização em tecnologia e IA em Wall Street. O Nikkei 225 (+0,85% a +1,10%), o Hang Seng (+1,15%), o CSI 300 (+0,78%), o Shanghai Composite (+0,62%) e o KOSPI (+0,68%) lideraram os ganhos com rotação de capital global e estímulos chineses.',
+          '## Superávit chinês e aposta de alta pelo Banco do Japão',
+          'O comércio exterior da China segue sustentando superávits mensais de US$ 90 bilhões a US$ 100 bilhões — acima de US$ 950 bilhões acumulados em 2026 — via diversificação para ASEAN, América Latina e UE e avanço em veículos elétricos, baterias e painéis solares. Em Tóquio, contratos futuros precificam 88,0% de chance de alta de 0,25 p.p. pelo Banco do Japão (BoJ) em 18 de dezembro, fortalecendo o Iene e reduzindo o carry trade.',
+          '## Reflexos para o Brasil e o câmbio',
+          'A firmeza industrial chinesa sustenta a demanda por minério de ferro, petróleo e agro brasileiro, enquanto o aperto sincronizado entre BoJ (dia 18) e BCE (dia 17) amplia a diversificação cambial global além do Dólar.',
+        ],
+      },
+      en: {
+        tag: 'Asia, Trade & Central Banks',
+        title:
+          'Asian Equities Advance and Decouple From Wall Street With Focus on China Trade Balance and Japan Rates',
+        summary:
+          'Bucking AI profit-taking in the United States, benchmarks in Tokyo, Shanghai, Hong Kong, and Seoul closed higher on Tuesday (December 8); markets weigh resilient Chinese exports, a robust trade surplus, and 88% odds of a Bank of Japan rate hike next week.',
+        dateAuthor: 'Dec 08, 2026 • DinhEuro Editorial',
+        source:
+          'Asian equity markets, General Administration of Customs of China, and Bank of Japan',
+        readingTime: '5 min',
+        keywords: [
+          'asian equities nikkei 225 shanghai composite hang seng kospi',
+          'china trade surplus 950 billion exports asean',
+          'bank of japan boj rate hike 88 percent yen carry trade',
+          'decoupling wall street ai semiconductors pboc yuan',
+          'brazil commodities iron ore oil fx real',
+        ],
+        imageAlt:
+          'Twilight skyline of Shanghai Lujiazui financial district along the Huangpu River with the official DinhEuro emblem',
+        fullContent: [
+          'Asia-Pacific stock markets ended mostly higher on Tuesday (December 8), decoupling from technology and AI profit-taking on Wall Street. Tokyo’s Nikkei 225 (+0.85% to +1.10%), Hong Kong’s Hang Seng (+1.15%), CSI 300 (+0.78%), Shanghai Composite (+0.62%), and Seoul’s KOSPI (+0.68%) advanced on global portfolio rotation and Chinese stimulus support.',
+          '## China’s Trade Surplus and Bank of Japan Tightening Bets',
+          'China continues to post monthly trade surpluses of US$ 90–100 billion—exceeding US$ 950 billion year-to-date in 2026—backed by export diversification toward ASEAN, Latin America, and the EU alongside EVs, lithium batteries, and solar panels. In Tokyo, futures price an 88.0% probability of a 25 bps Bank of Japan (BoJ) hike on December 18, supporting the yen and unwinding carry trades.',
+          '## What It Signals for Brazil and FX',
+          'Resilient Chinese industrial demand sustains commodity inflows into Brazil, while synchronized tightening from the BoJ (Dec 18) and ECB (Dec 17) reinforces multi-currency diversification beyond the US dollar.',
+        ],
+      },
+      es: {
+        tag: 'Asia, Comercio y Bancos Centrales',
+        title:
+          'Bolsas de Asia avanzan y se desacoplan de Wall Street con foco en la balanza comercial de China y tasas en Japón',
+        summary:
+          'En sentido contrario a la toma de beneficios en inteligencia artificial en Estados Unidos, Tokio, Shanghái, Hong Kong y Seúl cierran al alza este martes (8); el mercado analiza la resiliencia exportadora china, un sólido superávit comercial y una apuesta del 88% a un alza de tasas del Banco de Japón.',
+        dateAuthor: '08/12/2026 • Redacción DinhEuro',
+        source:
+          'Mercados financieros asiáticos, Administración General de Aduanas de China y Banco de Japón',
+        readingTime: '5 min',
+        keywords: [
+          'bolsas asia nikkei 225 shanghai composite hang seng kospi',
+          'superavit comercial china 950 mil millones exportaciones asean',
+          'banco de japon boj alza tasas 88 por ciento yen carry trade',
+          'desacople wall street ia semiconductores pboc yuan',
+          'materias primas brasil hierro petroleo real',
+        ],
+        imageAlt:
+          'Vista al anochecer del distrito financiero de Lujiazui en Shanghái junto al río Huangpu con el logotipo oficial de DinhEuro',
+        fullContent: [
+          'Las bolsas de Asia-Pacífico cerraron mayoritariamente al alza este martes (8), desacoplándose de la corrección en tecnología e IA de Wall Street. El Nikkei 225 (+0,85% a +1,10%), Hang Seng (+1,15%), CSI 300 (+0,78%), Shanghai Composite (+0,62%) y KOSPI (+0,68%) subieron apoyados por la rotación global de portafolios y los estímulos en China.',
+          '## Superávit chino y apuesta por alza del Banco de Japón',
+          'China mantiene superávits mensuales de US$ 90.000 a US$ 100.000 millones —superando los US$ 950.000 millones acumulados en 2026— gracias a la diversificación hacia ASEAN, América Latina y la UE y al auge en vehículos eléctricos, baterías y paneles solares. En Tokio, los futuros asignan un 88,0% de probabilidad a una subida de 0,25 p.p. del Banco de Japón (BoJ) el 18 de diciembre, fortaleciendo el yen.',
+          '## Señales para Brasil y las divisas',
+          'La solidez industrial china respalda las exportaciones brasileñas de mineral de hierro, petróleo y agro, mientras el ajuste simultáneo del BoJ (día 18) y del BCE (día 17) amplía el reequilibrio cambiario global más allá del dólar.',
+        ],
+      },
+    },
+  },
+  {
     id: 'pacote-fiscal-derruba-bancos-ibovespa-166-5-mil-dolar-euro-2026',
     isoDate: '2026-12-08',
     imageUrl: '/assets/aistudio/image_adf37b0a.png',
