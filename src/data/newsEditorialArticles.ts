@@ -13,6 +13,137 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'novo-pacote-fiscal-100-4-bilhoes-2027-teto-emendas-lci-lca',
+    isoDate: '2026-12-07',
+    imageUrl: '/assets/aistudio/image_488c27e5.png',
+    categories: ['Política & Fiscal', 'Macro & Câmbio', 'Macro & Bancos Centrais'],
+    translations: {
+      pt: {
+        tag: 'Política Fiscal & Mercado Financeiro',
+        title:
+          'Novo pacote fiscal mira ganho de R$ 100,4 bilhões em 2027 com teto para gastos, corte em emendas e imposto sobre LCI/LCA',
+        summary:
+          'Apresentado por Dario Durigan, Bruno Moretti e Luiz Carlos Trabuco nesta segunda-feira (7), plano combina PEC e Projeto de Lei para conter despesas obrigatórias, tributar títulos isentos e estabilizar a dívida pública até 2030.',
+        dateAuthor: '07/12/2026 • Redação DinhEuro',
+        source:
+          'Ministério da Fazenda, Ministério do Planejamento e Orçamento e Congresso Nacional',
+        readingTime: '6 min',
+        keywords: [
+          'novo pacote fiscal 100 4 bilhoes 2027 dario durigan',
+          'bruno moretti luiz carlos trabuco plano equilibrio contas publicas',
+          'trava gastos 1 8 por cento corte 30 emendas precatorios',
+          'iof lci lca 5 por cento csll bancos 25 agronegocio 10',
+          'fundo investimentos estruturantes tcu jaques wagner paulo pimenta',
+        ],
+        imageAlt:
+          'Paulo Pimenta, Bruno Moretti, Dario Durigan e Luiz Carlos Trabuco em coletiva oficial de apresentação do novo pacote fiscal de R$ 100,4 bilhões com o selo DinhEuro',
+        fullContent: [
+          'O governo federal apresentou oficialmente nesta segunda-feira (7) os detalhes da segunda etapa do ajuste fiscal, denominada pela equipe econômica como “Plano de Equilíbrio das Contas Públicas e Ampliação de Investimentos”. O pacote articula uma Proposta de Emenda à Constituição (PEC) e um Projeto de Lei (PL) com o objetivo de reforçar o resultado primário de 2027 em R$ 100,4 bilhões — sendo R$ 78,4 bilhões provenientes das mudanças constitucionais e R$ 22 bilhões oriundos de medidas de ampliação de receitas.',
+          'O anúncio contou com a participação dos ministros Dario Durigan (Fazenda) e Bruno Moretti (Planejamento e Orçamento), além do futuro titular da Fazenda, Luiz Carlos Trabuco, que classificou as propostas como "potentes" e "robustas" para reduzir o custo de financiamento da dívida pública brasileira.',
+          '## Trava no crescimento dos gastos e corte de 30% nas emendas',
+          'O eixo central da PEC estabelece um gatilho automático para conter a expansão real das despesas da União sempre que a dívida pública apresentar trajetória de alta, limitando o avanço dos gastos a um patamar inferior a 1,8% ao ano. Além disso, até 2030, ficará vedada a criação de novos pisos mínimos de gastos ou a vinculação de receitas a despesas específicas.',
+          'Para evitar o surgimento de compromissos permanentes sem lastro financeiro, qualquer nova proposta de despesa obrigatória ou benefício fiscal passará a exigir estimativa prévia de impacto orçamentário e indicação obrigatória de compensação — sob pena de bloqueio automático na execução do Orçamento.',
+          'No front político e tributário, a PEC promove cortes diretos e fecha brechas de compensação:',
+          '• Emendas e Fundos Políticos: Corte linear de 30% nas emendas individuais, de bancada e de comissão, além de redução de 30% nos fundos Partidário e Eleitoral — descomprime o Orçamento e reduz a rigidez das despesas discricionárias.',
+          '• Precatórios: Novas regras de negociação, conformidade e compensação de dívidas judiciais da União — economia estimada em R$ 15 bilhões nos desembolsos de 2027.',
+          '• Compensação Tributária: Proibição da compensação cruzada de créditos tributários para abater débitos com a Previdência Social — complementa o Plano Moretti e protege a arrecadação previdenciária.',
+          '• Seguridade Social e Fundeb: Pente-fino tecnológico contínuo contra fraudes sem alterar critérios de acesso; destinação de 8% do Fundeb ao ensino integral (de R$ 12,8 bi para R$ 25,9 bi/ano) e uso parcial para merenda e transporte — combate pagamentos retroativos por demora na análise e eleva o investimento educacional.',
+          '## LCI, LCA, bancos e agronegócio entram na mira da arrecadação',
+          'Do lado das receitas, o governo atuará por meio de decreto e de um Projeto de Lei para corrigir distorções tributárias e elevar a arrecadação em R$ 22 bilhões:',
+          '• Títulos incentivados (LCI e LCA): o Executivo editará um decreto instituindo a cobrança de IOF sobre novas emissões de Letras de Crédito Imobiliário e do Agronegócio em patamar equivalente a uma alíquota de 5% de Imposto de Renda. Segundo Dario Durigan, a medida busca reduzir a concorrência assimétrica desses papéis frente aos títulos públicos federais.',
+          '• CSLL dos bancos: o Projeto de Lei eleva de 20% para 25% a alíquota da Contribuição Social sobre o Lucro Líquido cobrada das instituições financeiras.',
+          '• Alta renda no agronegócio: instituição de uma alíquota mínima de 10% de IRPF para grandes produtores rurais com rendimentos anuais acima de R$ 600 mil.',
+          '## Fundo estruturante e impacto para o câmbio e os juros',
+          'Metade de toda a economia gerada pela redução de despesas na PEC será direcionada a um novo Fundo de Investimentos Estruturantes, fiscalizado pelo Tribunal de Contas da União (TCU). Os recursos financiarão projetos de infraestrutura, transição energética, minerais estratégicos, inteligência artificial, soberania digital e agricultura sustentável, além de fortalecer garantias jurídicas em concessões e Parcerias Público-Privadas (PPPs) rumo à meta de elevar a taxa de investimento do país a 20% do PIB até 2030.',
+          'Análise DinhEuro: Para o mercado de câmbio e renda fixa, a combinação de gatilho de gastos abaixo de 1,8% com a tributação de LCI/LCA atua em duas frentes imediatas. Primeiro, reduz o prêmio de risco fiscal exigido pelos investidores estrangeiros, fator decisivo para aliviar a pressão sobre o Dólar e o Euro e sustentar a meta de estabilização da dívida em 2030. Segundo, ao reduzir a vantagem tributária dos títulos privados isentos, melhora as condições de rolagem da dívida pública do Tesouro Nacional e contribui para ancorar a curva de juros futuros.',
+          'No Congresso Nacional, a PEC será protocolada pelo senador Jaques Wagner (PT-BA) sob relatoria do ministro da Educação, Camilo Santana (PT-CE), enquanto o Projeto de Lei ficará a cargo do líder do governo na Câmara, Paulo Pimenta (PT-RS).',
+        ],
+      },
+      en: {
+        tag: 'Fiscal Policy & Financial Markets',
+        title:
+          'New Fiscal Package Targets R$ 100.4 Billion Gain in 2027 With Spending Cap, Earmark Cuts, and Tax on LCI/LCA',
+        summary:
+          'Unveiled by Dario Durigan, Bruno Moretti, and Luiz Carlos Trabuco on Monday (7), the plan pairs a Constitutional Amendment and ordinary bill to curb mandatory spending, tax exempt securities, and stabilize public debt by 2030.',
+        dateAuthor: 'Dec 07, 2026 • DinhEuro Editorial',
+        source:
+          'Brazilian Ministry of Finance, Ministry of Planning and Budget, and National Congress',
+        readingTime: '6 min read',
+        keywords: [
+          'brazil fiscal package 100 4 billion 2027 dario durigan',
+          'bruno moretti luiz carlos trabuco public debt stabilization 2030',
+          'spending trigger 1 8 percent 30 percent earmark cut',
+          'iof lci lca 5 percent bank csll 25 agribusiness 10 irpf',
+          'structuring investment fund tcu jaques wagner paulo pimenta',
+        ],
+        imageAlt:
+          'Paulo Pimenta, Bruno Moretti, Dario Durigan, and Luiz Carlos Trabuco at the official press briefing unveiling Brazil’s R$ 100.4 billion fiscal package with the DinhEuro emblem',
+        fullContent: [
+          'Brazil’s federal government formally unveiled on Monday (December 7) the details of the second phase of its fiscal adjustment, termed by the economic team the “Plan for Public Accounts Balance and Investment Expansion.” The package combines a Constitutional Amendment Bill (PEC) and an ordinary bill (PL) aimed at strengthening the 2027 primary fiscal balance by R$ 100.4 billion—comprising R$ 78.4 billion from constitutional changes and R$ 22 billion from revenue-raising measures.',
+          'The announcement featured Finance Minister Dario Durigan, Planning and Budget Minister Bruno Moretti, and incoming Finance Minister nominee Luiz Carlos Trabuco, who described the proposals as “potent” and “robust” in lowering the financing cost of Brazil’s public debt.',
+          '## Spending Growth Brake and 30% Cut in Earmarks',
+          'The centerpiece of the PEC introduces an automatic trigger capping real federal expenditure growth below 1.8% per year whenever public debt is on an upward trajectory. In addition, through 2030, creating new minimum spending floors or earmarking revenues to specific expenditures will be barred.',
+          'To prevent unfunded permanent obligations, any new mandatory spending or tax-benefit proposal will require prior budget-impact estimates and mandatory offsetting funding—under penalty of automatic budget execution freezes.',
+          'On the political and tax front, the PEC implements direct cuts and closes offsetting loopholes:',
+          '• Parliamentary Earmarks and Political Funds: Linear 30% reduction across individual, state-bloc, and committee congressional earmarks, alongside a 30% cut to Party and Electoral Funds—relieving budget pressure and curbing discretionary rigidity.',
+          '• Court-Ordered Debts (Precatórios): Updated negotiation, compliance, and offsetting rules for federal judicial liabilities—projected to save R$ 15 billion in 2027 disbursements.',
+          '• Tax Credit Offsetting: Ban on cross-offsetting tax credits against Social Security payroll liabilities—complementing the Moretti Plan and safeguarding pension revenues.',
+          '• Social Security and Fundeb: Continuous technology-driven anti-fraud screening without altering eligibility criteria; allocation of 8% of Fundeb to full-time schooling (rising from R$ 12.8 billion to R$ 25.9 billion annually) plus partial use for school meals and transport—curbing retroactive review delays while lifting education investment.',
+          '## LCI, LCA, Banks, and Agribusiness Targeted on Revenue',
+          'On the revenue side, the government will act via presidential decree and ordinary legislation to address tax distortions and raise R$ 22 billion:',
+          '• Tax-Incentivized Notes (LCI and LCA): The executive will issue a decree imposing an IOF financial transaction tax on new issuances of Real Estate and Agribusiness Credit Bills at a level equivalent to a 5% income tax rate. According to Dario Durigan, the measure seeks to reduce asymmetric competition against federal Treasury bonds.',
+          '• Banks’ CSLL Rate: The ordinary bill raises the Social Contribution on Net Income (CSLL) levied on financial institutions from 20% to 25%.',
+          '• High-Income Agribusiness: Introduces a 10% minimum personal income tax (IRPF) floor for large rural producers with annual earnings exceeding R$ 600,000.',
+          '## Structuring Fund and Impact on FX and Interest Rates',
+          'Half of all expenditure savings generated under the PEC will flow into a new Structuring Investment Fund overseen by the Federal Court of Accounts (TCU). Proceeds will finance infrastructure, energy transition, strategic minerals, artificial intelligence, digital sovereignty, and sustainable agriculture while strengthening legal guarantees in concessions and Public-Private Partnerships (PPPs) toward raising Brazil’s investment rate to 20% of GDP by 2030.',
+          'DinhEuro Analysis: For foreign-exchange and fixed-income markets, pairing a sub-1.8% spending trigger with LCI/LCA taxation works on two immediate fronts. First, it lowers the fiscal risk premium demanded by international investors—a decisive factor in easing pressure on the U.S. Dollar and Euro and anchoring the 2030 debt-stabilization goal. Second, narrowing the tax edge on exempt private notes improves Treasury debt-rollover conditions and helps anchor the forward yield curve.',
+          'In Congress, the PEC will be filed by Senator Jaques Wagner with Education Minister Camilo Santana serving as Senate rapporteur, while Government House Leader Paulo Pimenta will steer the accompanying ordinary bill.',
+        ],
+      },
+      es: {
+        tag: 'Política Fiscal y Mercado Financiero',
+        title:
+          'Nuevo paquete fiscal apunta a ganancia de R$ 100,4 mil millones en 2027 con techo de gasto, recorte en enmiendas e impuesto a LCI/LCA',
+        summary:
+          'Presentado por Dario Durigan, Bruno Moretti y Luiz Carlos Trabuco este lunes (7), el plan combina PEC y Proyecto de Ley para contener gastos obligatorios, gravar títulos exentos y estabilizar la deuda pública hacia 2030.',
+        dateAuthor: '07/12/2026 • Redacción DinhEuro',
+        source:
+          'Ministerio de Hacienda, Ministerio de Planificación y Presupuesto y Congreso Nacional de Brasil',
+        readingTime: '6 min',
+        keywords: [
+          'nuevo paquete fiscal 100 4 mil millones 2027 dario durigan',
+          'bruno moretti luiz carlos trabuco deuda publica 2030',
+          'techo gasto 1 8 por ciento recorte 30 enmiendas precatorios',
+          'iof lci lca 5 por ciento csll bancos 25 agronegocio 10',
+          'fondo inversiones estructurantes tcu jaques wagner paulo pimenta',
+        ],
+        imageAlt:
+          'Paulo Pimenta, Bruno Moretti, Dario Durigan y Luiz Carlos Trabuco en la rueda de prensa oficial del nuevo paquete fiscal de R$ 100,4 mil millones con el emblema de DinhEuro',
+        fullContent: [
+          'El gobierno federal presentó oficialmente este lunes (7) los detalles de la segunda etapa del ajuste fiscal, denominada por el equipo económico como “Plan de Equilibrio de las Cuentas Públicas y Ampliación de Inversiones”. El paquete articula una Propuesta de Enmienda Constitucional (PEC) y un Proyecto de Ley (PL) con el objetivo de reforzar el resultado primario de 2027 en R$ 100,4 mil millones —R$ 78,4 mil millones procedentes de cambios constitucionales y R$ 22 mil millones de medidas de ampliación de ingresos—.',
+          'El anuncio contó con la participación de los ministros Dario Durigan (Hacienda) y Bruno Moretti (Planificación y Presupuesto), además del futuro titular de Hacienda, Luiz Carlos Trabuco, quien calificó las propuestas como "potentes" y "robustas" para reducir el costo de financiamiento de la deuda pública brasileña.',
+          '## Freno al crecimiento del gasto y recorte del 30% en enmiendas',
+          'El eje central de la PEC establece un gatillo automático para contener la expansión real del gasto de la Unión siempre que la deuda pública muestre trayectoria alcista, limitando su avance por debajo del 1,8% anual. Además, hasta 2030 quedará prohibida la creación de nuevos pisos mínimos de gasto o la vinculación de ingresos a egresos específicos.',
+          'Para evitar el surgimiento de compromisos permanentes sin respaldo financiero, toda nueva propuesta de gasto obligatorio o beneficio fiscal exigirá estimación previa de impacto presupuestario e indicación obligatoria de compensación, bajo pena de bloqueo automático en la ejecución del Presupuesto.',
+          'En el frente político y tributario, la PEC aplica recortes directos y cierra brechas de compensación:',
+          '• Enmiendas y Fondos Políticos: Recorte lineal del 30% en enmiendas individuales, de bancada y de comisión, junto con una reducción del 30% en los fondos Partidario y Electoral, descomprimiendo el Presupuesto y reduciendo la rigidez discrecional.',
+          '• Precatórios: Nuevas reglas de negociación, cumplimiento y compensación de deudas judiciales de la Unión, con un ahorro estimado de R$ 15 mil millones en los desembolsos de 2027.',
+          '• Compensación Tributaria: Prohibición de la compensación cruzada de créditos tributarios para cancelar deudas con la Seguridad Social, complementando el Plan Moretti y protegiendo la recaudación previsional.',
+          '• Seguridad Social y Fundeb: Auditoría tecnológica continua contra fraudes sin modificar criterios de acceso; asignación del 8% del Fundeb a la jornada escolar completa (de R$ 12,8 mil millones a R$ 25,9 mil millones anuales) y uso parcial para alimentación y transporte escolar.',
+          '## LCI, LCA, bancos y agronegocio entran en el foco recaudatorio',
+          'Del lado de los ingresos, el gobierno actuará mediante decreto y Proyecto de Ley para corregir distorsiones tributarias y sumar R$ 22 mil millones:',
+          '• Títulos incentivados (LCI y LCA): el Ejecutivo dictará un decreto que instituye el cobro de IOF sobre nuevas emisiones de Letras de Crédito Inmobiliario y del Agronegocio equivalente a una alícuota del 5% de Impuesto sobre la Renta, buscando reducir la competencia asimétrica frente a los títulos públicos federales según explicó Dario Durigan.',
+          '• CSLL de los bancos: el Proyecto de Ley eleva del 20% al 25% la alícuota de la Contribución Social sobre el Lucro Líquido cobrada a las entidades financieras.',
+          '• Altos ingresos en el agronegocio: creación de una alícuota mínima del 10% de IRPF para grandes productores rurales con ingresos anuales superiores a R$ 600 mil.',
+          '## Fondo estructurante e impacto sobre el cambio y las tasas',
+          'La mitad de todo el ahorro generado por la reducción de gastos en la PEC se destinará a un nuevo Fondo de Inversiones Estructurantes fiscalizado por el Tribunal de Cuentas de la Unión (TCU). Los recursos financiarán infraestructura, transición energética, minerales estratégicos, inteligencia artificial, soberanía digital y agricultura sostenible rumbo a elevar la inversión al 20% del PIB hacia 2030.',
+          'Análisis DinhEuro: Para el mercado cambiario y de renta fija, la combinación de un gatillo de gasto inferior al 1,8% con la tributación de LCI y LCA actúa en dos frentes inmediatos: reduce la prima de riesgo fiscal exigida por inversores extranjeros —aliviando la presión sobre el Dólar y el Euro hacia la meta de estabilización de la deuda en 2030— y mejora las condiciones de refinanciación del Tesoro Nacional, anclando la curva de tasas futuras.',
+          'En el Congreso Nacional, la PEC será radicada por el senador Jaques Wagner bajo ponencia de Camilo Santana, mientras que el Proyecto de Ley quedará a cargo del líder oficialista en la Cámara, Paulo Pimenta.',
+        ],
+      },
+    },
+  },
+  {
     id: 'nova-pec-ajuste-fiscal-congresso-real-euro-juros-2026',
     isoDate: '2026-12-07',
     imageUrl: '/assets/aistudio/image_ec702330.png',

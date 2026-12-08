@@ -60,6 +60,94 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'novo-pacote-fiscal-100-4-bilhoes-2027-teto-emendas-lci-lca',
+    isoDate: '2026-12-07',
+    imageUrl: '/assets/aistudio/image_488c27e5.png',
+    translations: {
+      pt: {
+        tag: 'Política Fiscal & Mercado Financeiro',
+        title:
+          'Novo pacote fiscal mira ganho de R$ 100,4 bilhões em 2027 com teto para gastos, corte em emendas e imposto sobre LCI/LCA',
+        summary:
+          'Apresentado por Dario Durigan, Bruno Moretti e Luiz Carlos Trabuco nesta segunda-feira (7), plano combina PEC e Projeto de Lei para conter despesas obrigatórias, tributar títulos isentos e estabilizar a dívida pública até 2030.',
+        dateAuthor: '07/12/2026 • Redação DinhEuro',
+        source:
+          'Ministério da Fazenda, Ministério do Planejamento e Orçamento e Congresso Nacional',
+        readingTime: '6 min',
+        keywords: [
+          'novo pacote fiscal 100 4 bilhoes 2027 dario durigan',
+          'bruno moretti luiz carlos trabuco plano equilibrio contas publicas',
+          'trava gastos 1 8 por cento corte 30 emendas precatorios',
+          'iof lci lca 5 por cento csll bancos 25 agronegocio 10',
+          'fundo investimentos estruturantes tcu jaques wagner paulo pimenta',
+        ],
+        imageAlt:
+          'Paulo Pimenta, Bruno Moretti, Dario Durigan e Luiz Carlos Trabuco em coletiva oficial de apresentação do novo pacote fiscal de R$ 100,4 bilhões com o selo DinhEuro',
+        fullContent: [
+          'O governo federal detalhou nesta segunda-feira (7) o Plano de Equilíbrio das Contas Públicas e Ampliação de Investimentos, combinando PEC e Projeto de Lei para reforçar o resultado primário de 2027 em R$ 100,4 bilhões — R$ 78,4 bilhões via medidas constitucionais e R$ 22 bilhões em receitas. Apresentado por Dario Durigan, Bruno Moretti e Luiz Carlos Trabuco, o texto limita o crescimento real das despesas abaixo de 1,8% ao ano quando a dívida subir, veda novos pisos até 2030, corta em 30% emendas e fundos partidário e eleitoral, e projeta economia de R$ 15 bilhões com precatórios.',
+          '## Tributação de LCI/LCA, bancos e alta renda rural',
+          'Na frente arrecadatória, o Executivo prevê IOF sobre novas emissões de LCI e LCA equivalente a 5% de IR, elevação da CSLL dos bancos de 20% para 25% e alíquota mínima de 10% de IRPF para produtores rurais com renda anual acima de R$ 600 mil.',
+          '## Fundo estruturante, câmbio e curva de juros',
+          'Metade da economia gerada na PEC abastecerá um Fundo de Investimentos Estruturantes fiscalizado pelo TCU rumo a 20% do PIB em investimentos até 2030. Para câmbio e renda fixa, a trava de gastos abaixo de 1,8% e o fim da assimetria tributária de papéis isentos reduzem o prêmio de risco sobre Dólar e Euro e ancoram a rolagem do Tesouro.',
+        ],
+      },
+      en: {
+        tag: 'Fiscal Policy & Financial Markets',
+        title:
+          'New Fiscal Package Targets R$ 100.4 Billion Gain in 2027 With Spending Cap, Earmark Cuts, and Tax on LCI/LCA',
+        summary:
+          'Unveiled by Dario Durigan, Bruno Moretti, and Luiz Carlos Trabuco on Monday (7), the plan pairs a Constitutional Amendment and ordinary bill to curb mandatory spending, tax exempt securities, and stabilize public debt by 2030.',
+        dateAuthor: 'Dec 07, 2026 • DinhEuro Editorial',
+        source:
+          'Brazilian Ministry of Finance, Ministry of Planning and Budget, and National Congress',
+        readingTime: '6 min',
+        keywords: [
+          'brazil fiscal package 100 4 billion 2027 dario durigan',
+          'bruno moretti luiz carlos trabuco public debt stabilization 2030',
+          'spending trigger 1 8 percent 30 percent earmark cut',
+          'iof lci lca 5 percent bank csll 25 agribusiness 10 irpf',
+          'structuring investment fund tcu jaques wagner paulo pimenta',
+        ],
+        imageAlt:
+          'Paulo Pimenta, Bruno Moretti, Dario Durigan, and Luiz Carlos Trabuco at the official press briefing unveiling Brazil’s R$ 100.4 billion fiscal package with the DinhEuro emblem',
+        fullContent: [
+          'Brazil’s federal government detailed on Monday (December 7) its Plan for Public Accounts Balance and Investment Expansion, pairing a Constitutional Amendment (PEC) and a bill (PL) to strengthen the 2027 primary balance by R$ 100.4 billion—R$ 78.4 billion from constitutional reforms and R$ 22 billion from revenue measures. Presented by Dario Durigan, Bruno Moretti, and Luiz Carlos Trabuco, the PEC caps real expenditure growth below 1.8% annually when debt rises, bans new spending floors through 2030, cuts congressional earmarks and party/electoral funds by 30%, and targets R$ 15 billion in precatórios savings.',
+          '## LCI/LCA Tax, Banks’ CSLL, and High-Income Agribusiness',
+          'On the revenue front, the executive sets an IOF levy on new LCI and LCA issuances equivalent to a 5% income tax, raises financial institutions’ CSLL from 20% to 25%, and introduces a 10% minimum personal income tax floor for rural producers earning above R$ 600,000 annually.',
+          '## Structuring Fund, FX, and Yield Curve Impact',
+          'Half of PEC savings will fund a TCU-overseen Structuring Investment Fund targeting 20% of GDP investment by 2030. For FX and fixed income, curbing spending below 1.8% and narrowing exempt-bond tax advantages compress risk premia on USD and EUR while anchoring Treasury debt rollovers.',
+        ],
+      },
+      es: {
+        tag: 'Política Fiscal y Mercado Financiero',
+        title:
+          'Nuevo paquete fiscal apunta a ganancia de R$ 100,4 mil millones en 2027 con techo de gasto, recorte en enmiendas e impuesto a LCI/LCA',
+        summary:
+          'Presentado por Dario Durigan, Bruno Moretti y Luiz Carlos Trabuco este lunes (7), el plan combina PEC y Proyecto de Ley para contener gastos obligatorios, gravar títulos exentos y estabilizar la deuda pública hacia 2030.',
+        dateAuthor: '07/12/2026 • Redacción DinhEuro',
+        source:
+          'Ministerio de Hacienda, Ministerio de Planificación y Presupuesto y Congreso Nacional de Brasil',
+        readingTime: '6 min',
+        keywords: [
+          'nuevo paquete fiscal 100 4 mil millones 2027 dario durigan',
+          'bruno moretti luiz carlos trabuco deuda publica 2030',
+          'techo gasto 1 8 por ciento recorte 30 enmiendas precatorios',
+          'iof lci lca 5 por ciento csll bancos 25 agronegocio 10',
+          'fondo inversiones estructurantes tcu jaques wagner paulo pimenta',
+        ],
+        imageAlt:
+          'Paulo Pimenta, Bruno Moretti, Dario Durigan y Luiz Carlos Trabuco en la rueda de prensa oficial del nuevo paquete fiscal de R$ 100,4 mil millones con el emblema de DinhEuro',
+        fullContent: [
+          'El gobierno federal presentó este lunes (7) los detalles del Plan de Equilibrio de las Cuentas Públicas y Ampliación de Inversiones, articulando una PEC y un Proyecto de Ley para reforzar el resultado primario de 2027 en R$ 100,4 mil millones —R$ 78,4 mil millones en cambios constitucionales y R$ 22 mil millones en ingresos—. Anunciado por Dario Durigan, Bruno Moretti y Luiz Carlos Trabuco, el texto limita la expansión real del gasto por debajo del 1,8% anual cuando la deuda suba, prohíbe nuevos pisos hasta 2030, recorta 30% en enmiendas y fondos políticos y estima R$ 15 mil millones de ahorro en precatórios.',
+          '## Tributación de LCI/LCA, bancos y agro de altos ingresos',
+          'Del lado recaudatorio, se instituye un IOF sobre nuevas emisiones de LCI y LCA equivalente al 5% de impuesto sobre la renta, se eleva la CSLL bancaria del 20% al 25% y se crea una alícuota mínima del 10% de IRPF para grandes productores rurales con ingresos anuales superiores a R$ 600 mil.',
+          '## Fondo estructurante, divisas y curva de tasas',
+          'La mitad del ahorro constitucional financiará un Fondo de Inversiones Estructurantes fiscalizado por el TCU rumbo al 20% del PIB en inversión hacia 2030, reduciendo la prima de riesgo sobre Dólar y Euro y anclando los vencimientos del Tesoro.',
+        ],
+      },
+    },
+  },
+  {
     id: 'nova-pec-ajuste-fiscal-congresso-real-euro-juros-2026',
     isoDate: '2026-12-07',
     imageUrl: '/assets/aistudio/image_ec702330.png',
