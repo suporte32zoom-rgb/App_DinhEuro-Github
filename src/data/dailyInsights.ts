@@ -60,6 +60,91 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'pacote-fiscal-derruba-bancos-ibovespa-166-5-mil-dolar-euro-2026',
+    isoDate: '2026-12-08',
+    imageUrl: '/assets/aistudio/image_adf37b0a.png',
+    translations: {
+      pt: {
+        tag: 'Mercados, Fiscal & Câmbio',
+        title:
+          'Novo pacote fiscal derruba ações de bancos, leva Ibovespa aos 166,5 mil pontos e impulsiona Dólar e Euro',
+        summary:
+          'Recepção cautelosa ao limite de gastos de 1,8% e à proposta de elevar a CSLL dos bancos de 20% para 25% provoca sexta baixa seguida na B3; na véspera da "Super Quarta" de juros no Brasil e nos EUA, Dólar avança para R$ 5,78 e Euro encosta em R$ 6,28.',
+        dateAuthor: '08/12/2026 • Redação DinhEuro',
+        source: 'B3, Banco Central do Brasil e agências de mercado',
+        readingTime: '5 min',
+        keywords: [
+          'ibovespa 166500 pontos pacote fiscal bancos csll 25',
+          'dolar comercial 5 7837 euro 6 28 super quarta copom fed',
+          'bpac11 itub4 bbdc4 bbas3 b3 bancos',
+          'teto gastos 1 8 por cento lci lca iof cide big techs',
+          'ajuste fiscal dezembro 2026 cambio brasil',
+        ],
+        imageAlt:
+          'Fachada da sede da B3 no centro histórico de São Paulo ao entardecer com a bandeira do Brasil e o logotipo oficial do DinhEuro',
+        fullContent: [
+          'O mercado financeiro brasileiro opera sob forte pressão vendedora nesta terça-feira (8) após a divulgação da segunda etapa do ajuste fiscal. Por volta das 10h52, o Ibovespa recuava 1,41% aos 166.500 pontos — caminhando para sua sexta baixa consecutiva — enquanto o Dólar Comercial avançava 1,61% para R$ 5,7837 e o Euro Comercial operava entre R$ 6,27 e R$ 6,28.',
+          '## Por que os bancos caíram e o pacote frustrou a B3?',
+          'Investidores reagiram negativamente ao teto real de crescimento dos gastos em 1,8% ao ano (acima do 1,5% anteriormente ventilado) e à proposta de elevar a CSLL dos bancos de 20% para 25%, levando a carga nominal sobre o lucro do setor para 50% e pressionando papéis como BTG Pactual (-2,50%), Itaú (-1,31%) e Bradesco (-0,28%), além de novas cobranças sobre LCI/LCA, plataformas digitais e produtores rurais.',
+          '## O impacto da "Super Quarta" no câmbio',
+          'Na contagem regressiva para as decisões simultâneas do Copom e do Federal Reserve nesta quarta-feira (9), a percepção de risco fiscal e resistência no Congresso para cortar 30% das emendas mantém forte demanda por proteção em Dólar e Euro.',
+        ],
+      },
+      en: {
+        tag: 'Markets, Fiscal & FX',
+        title:
+          'New Fiscal Package Weighs on Bank Stocks, Sends Ibovespa to 166.5k Points and Lifts Dollar and Euro',
+        summary:
+          'Cautious reaction to the 1.8% spending cap and a proposal to raise bank CSLL tax from 20% to 25% triggers a sixth straight drop on B3; on the eve of "Super Wednesday" rate decisions in Brazil and the US, the dollar hits R$ 5.78 and the euro nears R$ 6.28.',
+        dateAuthor: 'Dec 08, 2026 • DinhEuro Editorial',
+        source: 'B3 Exchange, Central Bank of Brazil, and market agencies',
+        readingTime: '5 min',
+        keywords: [
+          'ibovespa 166500 points fiscal package brazil bank csll 25',
+          'usd brl 5 7837 eur brl 6 28 super wednesday copom fed',
+          'bpac11 itub4 bbdc4 bbas3 b3 bank stocks',
+          'spending cap 1 8 percent lci lca iof digital cide',
+          'brazil fiscal adjustment december 2026 fx',
+        ],
+        imageAlt:
+          'B3 stock exchange headquarters in downtown São Paulo at dusk with the Brazilian flag and official DinhEuro emblem',
+        fullContent: [
+          'Brazilian financial markets faced heavy selling pressure on Tuesday (December 8) as investors digested the second stage of the federal fiscal adjustment. Around 10:52 a.m. BRT, the Ibovespa fell 1.41% to 166,500 points—heading for its sixth consecutive decline—while the Commercial Dollar rose 1.61% to R$ 5.7837 and the Commercial Euro traded between R$ 6.27 and R$ 6.28.',
+          '## Why Bank Stocks Slid and B3 Reacted Cautiously',
+          'Markets reacted negatively to the 1.8% annual real spending cap (above the 1.5% figure previously leaked) and the proposal to lift bank CSLL tax from 20% to 25%, pushing combined nominal bank profit taxation to 50% and weighing on BTG Pactual (-2.50%), Itaú (-1.31%), and Bradesco (-0.28%), alongside new taxes on LCI/LCA bonds, big tech platforms, and large rural producers.',
+          '## Countdown to "Super Wednesday" in FX',
+          'Ahead of simultaneous monetary policy decisions by Brazil’s Copom and the US Federal Reserve on Wednesday (December 9), skepticism over fiscal execution and Congressional resistance to a 30% cut in parliamentary earmarks keeps hedging demand elevated in dollars and euros.',
+        ],
+      },
+      es: {
+        tag: 'Mercados, Fiscal y Divisas',
+        title:
+          'Nuevo paquete fiscal hunde acciones bancarias, lleva al Ibovespa a 166,5 mil puntos e impulsa al Dólar y al Euro',
+        summary:
+          'La recepción cautelosa al límite de gasto del 1,8% y a la propuesta de elevar la CSLL de los bancos del 20% al 25% provoca la sexta caída consecutiva en la B3; en la víspera del "Súper Miércoles" de tasas en Brasil y EE. UU., el dólar sube a R$ 5,78 y el euro roza R$ 6,28.',
+        dateAuthor: '08/12/2026 • Redacción DinhEuro',
+        source: 'B3, Banco Central de Brasil y agencias de mercado',
+        readingTime: '5 min',
+        keywords: [
+          'ibovespa 166500 puntos paquete fiscal bancos csll 25',
+          'dolar comercial 5 7837 euro 6 28 super miercoles copom fed',
+          'bpac11 itub4 bbdc4 bbas3 b3 bancos',
+          'techo gasto 1 8 por ciento lci lca iof cide digitales',
+          'ajuste fiscal diciembre 2026 divisas brasil',
+        ],
+        imageAlt:
+          'Fachada de la sede de la bolsa B3 en el centro histórico de São Paulo al atardecer con la bandera de Brasil y el logotipo oficial de DinhEuro',
+        fullContent: [
+          'El mercado financiero brasileño opera bajo fuerte presión vendedora este martes (8) tras la presentación de la segunda etapa del ajuste fiscal. Hacia las 10h52 de Brasilia, el Ibovespa caía un 1,41% hasta los 166.500 puntos —encaminándose a su sexta baja seguida—, mientras el Dólar Comercial avanzaba un 1,61% a R$ 5,7837 y el Euro Comercial operaba entre R$ 6,27 y R$ 6,28.',
+          '## Por qué cayeron los bancos y decepcionó el paquete',
+          'Los inversores reaccionaron negativamente al tope real de crecimiento del gasto en 1,8% anual (por encima del 1,5% filtrado previamente) y a la propuesta de subir la CSLL bancaria del 20% al 25%, elevando la carga nominal sobre las ganancias del sector al 50% y presionando a BTG Pactual (-2,50%), Itaú (-1,31%) y Bradesco (-0,28%), además de nuevos tributos sobre LCI/LCA, plataformas digitales y productores rurales.',
+          '## Impacto del "Súper Miércoles" en el tipo de cambio',
+          'En la cuenta regresiva para las decisiones simultáneas del Copom y la Reserva Federal este miércoles (9), la percepción de riesgo fiscal y la resistencia legislativa a recortar un 30% de las enmiendas parlamentarias sostienen una alta demanda de cobertura en dólares y euros.',
+        ],
+      },
+    },
+  },
+  {
     id: 'bolsas-europeias-alerta-alta-juros-bce-euro-6-27-2026',
     isoDate: '2026-12-08',
     imageUrl: '/assets/aistudio/image_66e1c966.png',
