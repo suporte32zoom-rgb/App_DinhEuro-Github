@@ -23,10 +23,17 @@ import {
   getInstitutionalDossiersSchemaInputs,
   syncEditorialArticlesSchema,
 } from '../utils/seo';
-interface EditorialNoteSection {
-  heading: string;
-  lead: string;
-  items: Array<{ label: string; text: string }>;
+import globalMarketsBannerImg from '../assets/images/global_markets_editorial_banner_1796740402233.jpg';
+
+interface GlobalMarketRow {
+  region: string;
+  driver: string;
+  impact: string;
+}
+
+interface EditorialSynthesisItem {
+  label: string;
+  text: string;
 }
 
 const FEATURED_EDITORIAL_NOTE: Record<
@@ -36,171 +43,208 @@ const FEATURED_EDITORIAL_NOTE: Record<
     dateLabel: string;
     title: string;
     subtitle: string;
-    intro: string;
+    intro: string[];
     chartAlt: string;
     chartCaption: string;
-    sections: EditorialNoteSection[];
+    mapTitle: string;
+    mapHeaders: [string, string, string];
+    mapRows: GlobalMarketRow[];
+    synthesisTitle: string;
+    synthesisItems: EditorialSynthesisItem[];
     closingNote: string;
   }
 > = {
   pt: {
-    badge: 'Nota Editorial • Conselho Editorial DinhEuro',
-    dateLabel: 'Atualizado em 05 de dezembro de 2026',
-    title: 'Nota Editorial — Notícias & Macro | DinhEuro',
-    subtitle:
-      'Compromisso com a precisão, transparência e independência na cobertura dos mercados globais e do câmbio.',
-    intro:
-      'A editoria de Notícias & Macro do DinhEuro tem como missão acompanhar, contextualizar e traduzir os principais movimentos da economia brasileira e internacional que impactam diretamente o câmbio, o poder de compra e o planejamento financeiro de pessoas físicas, viajantes e empresas.',
+    badge: 'Nota Editorial — Notícias e Macro • Por Redação DinhEuro',
+    dateLabel: 'Atualizado em 08 de dezembro de 2026',
+    title:
+      'Panorama Global dos Mercados: Aperto monetário nos EUA e na Europa, tensão fiscal no Brasil e resiliência asiática marcam a semana',
+    subtitle: 'Nota Editorial — Notícias e Macro | Por Redação DinhEuro',
+    intro: [
+      'O sistema financeiro internacional atravessa uma das semanas mais decisivas do encerramento de 2026, marcada por uma nítida divergência entre os principais blocos econômicos do planeta. Enquanto os bancos centrais das economias desenvolvidas preparam novas rodadas de aperto monetário para conter pressões inflacionárias persistentes, o mercado brasileiro digere os desdobramentos fiscais internos e as praças asiáticas buscam descolamento apoiadas na força da balança comercial chinesa.',
+      'Para investidores, empresas de comércio exterior e usuários que acompanham as paridades cambiais no DinhEuro, compreender a interação entre esses quatro eixos é essencial para navegar a volatilidade deste fim de ano:',
+    ],
     chartAlt:
-      'Panorama Macro e Mercados — Dezembro 2026 do DinhEuro destacando Euro Comercial em R$ 6,18, Taxa Selic (Focus BCB) em 13,75% ao ano, IPCA 2026 (Focus BCB) em 5,17% e PIB Global 2026 (OCDE) em +3,2%',
+      'Panorama Global dos Mercados — 08/12/2026 do DinhEuro comparando Brasil & Fiscal (Ibovespa 166.500 pts, Dólar R$ 5,78, Euro R$ 6,28), EUA & Fed (4,00%–4,25% a.a., Treasury 10Y > 5,01%), Europa & BCE (2,75% a.a., EUR/USD > 1,08) e Ásia & BoJ (China +US$ 90–100 bi/mês, BoJ alta 88%)',
     chartCaption:
-      'Panorama Macro e Mercados — Dezembro 2026 • Fontes: Banco Central do Brasil (Boletim Focus) e OCDE',
-    sections: [
+      'Panorama Global dos Mercados — 08/12/2026 • Fontes: B3, Banco Central do Brasil, Federal Reserve, BCE, BoJ e Alfândegas da China',
+    mapTitle: 'Mapa Global dos Quatro Mercados (08/12/2026)',
+    mapHeaders: ['Bloco / Região', 'Vetor Principal da Semana', 'Reflexo nos Índices e no Câmbio'],
+    mapRows: [
       {
-        heading: 'O que move os mercados neste fechamento de 2026',
-        lead: 'Nossa cobertura acompanha em tempo real os indicadores que definem a formação de preços no mercado financeiro e nas mesas de câmbio:',
-        items: [
-          {
-            label: 'Cenário Doméstico e Política Monetária (Brasil)',
-            text: 'Monitoramos semanalmente as projeções do Boletim Focus do Banco Central, que apontam o IPCA de 2026 em 5,17%, a taxa Selic em 13,75% ao ano e o crescimento do PIB em 1,70%, variáveis centrais para o diferencial de juros e para a cotação do Euro Comercial (operando na faixa de R$ 6,16 a R$ 6,18).',
-          },
-          {
-            label: 'Economia Global e Juros Internacionais',
-            text: 'Acompanhamos as decisões do Federal Reserve (EUA), do Banco Central Europeu (BCE) e os relatórios multilaterais, como a revisão da OCDE que elevou a projeção de crescimento do PIB global em 2026 para 3,2%, além dos indicadores antecedentes de atividade como o PMI/ISM de serviços nos Estados Unidos (55,8 pontos).',
-          },
-          {
-            label: 'Comércio Exterior e Geopolítica',
-            text: 'Cobrimos os desdobramentos das relações comerciais do Brasil com seus principais parceiros, incluindo os debates sobre a Tarifa Externa Comum (TEC) e os acordos bilaterais no Mercosul, bem como os fluxos institucionais em ativos digitais e mercados globais.',
-          },
-        ],
+        region: 'América Latina (Brasil)',
+        driver:
+          'Digestão da 2ª etapa do ajuste fiscal (teto de gastos de 1,8% e elevação da CSLL dos bancos para 25%) às vésperas do Copom.',
+        impact:
+          'Ibovespa recua 1,41% (166.500 pts) na 6ª queda seguida; Dólar sobe a R$ 5,78 e Euro encosta em R$ 6,28.',
       },
       {
-        heading: 'Diretrizes Editoriais e Fontes Oficiais',
-        lead: 'Todo o conteúdo publicado nesta seção segue rigorosos critérios jornalísticos:',
-        items: [
-          {
-            label: 'Fontes Primárias Verificadas',
-            text: 'Nossas matérias e painéis de indicadores utilizam exclusivamente dados públicos e institucionais provenientes do Banco Central do Brasil (BCB), IBGE, OCDE, Federal Reserve, Instituto de Gestão de Fornecimento (ISM) e agências internacionais de notícias.',
-          },
-          {
-            label: 'Caráter Informativo',
-            text: 'As análises, cotações e comparativos (como a diferença entre Euro Comercial e Euro Turismo) têm finalidade estritamente jornalística e educacional, não constituindo recomendação de compra, venda ou alocação de ativos financeiros.',
-          },
-          {
-            label: 'Atualização Contínua',
-            text: 'Os valores de referência e boletins macroeconômicos são revisados periodicamente conforme o calendário oficial de divulgação dos órgãos emissores.',
-          },
-        ],
+        region: 'Estados Unidos',
+        driver:
+          'Abertura da última reunião do Federal Reserve de 2026, com consenso de alta de 0,25 p.p. para a faixa de 4,00%–4,25% a.a.',
+        impact:
+          'Rendimento do Treasury de 10 anos supera 5,01% a.a. e Índice Dólar (DXY) opera firme em 104,88 pontos.',
+      },
+      {
+        region: 'Europa (Zona do Euro)',
+        driver:
+          'Aposta de 98% para nova alta de juros pelo Banco Central Europeu (BCE) em 17/12 (de 2,50% para 2,75% a.a.) diante de inflação de 4,0%.',
+        impact:
+          'Euro/Dólar (EUR/USD) ganha suporte acima de 1,08 e fortalece a moeda única frente às divisas emergentes.',
+      },
+      {
+        region: 'Ásia-Pacífico',
+        driver:
+          'Resiliência das exportações da China (superávit mensal de US$ 90–100 bi) e aposta de 88% para alta de juros pelo Banco do Japão em 18/12.',
+        impact:
+          'Bolsas de Tóquio, Xangai, Hong Kong e Seul fecham em alta, descolando da realização no setor de IA em Wall Street.',
+      },
+    ],
+    synthesisTitle: 'Síntese Editorial DinhEuro: o que conecta os quatro mercados?',
+    synthesisItems: [
+      {
+        label: 'O retorno do diferencial de juros como motor do câmbio',
+        text: 'Com o Federal Reserve prestes a elevar os juros amanhã (9) e o Banco Central Europeu e o Banco do Japão sinalizando aperto na próxima semana (dias 17 e 18), o custo global do capital entra em 2027 em patamar mais elevado. Esse movimento reduz o apetite por risco em mercados emergentes e cria um piso estrutural mais alto para o Dólar e o Euro frente ao Real.',
+      },
+      {
+        label: 'Prêmio de risco fiscal no Brasil',
+        text: 'No front doméstico, a recepção cautelosa ao ritmo de contenção de despesas do novo pacote fiscal e o impacto tributário sobre o setor bancário amplificam a sensibilidade dos ativos brasileiros, exigindo atenção redobrada à decisão do Copom nesta quarta-feira.',
+      },
+      {
+        label: 'O contrapeso comercial da Ásia',
+        text: 'O desempenho positivo das praças asiáticas e o robusto superávit comercial chinês atuam como importante amortecedor para as commodities globais, sustentando o fluxo comercial do Brasil com a Ásia e a União Europeia no médio prazo.',
       },
     ],
     closingNote:
-      'Dúvidas, sugestões de pauta ou correções podem ser encaminhadas diretamente à nossa redação pelos canais institucionais do DinhEuro.',
+      'Acompanhe abaixo as análises detalhadas, indicadores em tempo real e coberturas completas de cada região preparadas pela Redação DinhEuro.',
   },
   en: {
-    badge: 'Editorial Note • DinhEuro Editorial Board',
-    dateLabel: 'Updated December 05, 2026',
-    title: 'Editorial Note — News & Macro | DinhEuro',
-    subtitle:
-      'Committed to accuracy, transparency, and editorial independence in covering global markets and foreign exchange.',
-    intro:
-      'DinhEuro’s News & Macro desk is dedicated to tracking, contextualizing, and translating the key developments across Brazil’s economy and international markets that directly shape exchange rates, purchasing power, and financial planning for individuals, travelers, and businesses.',
+    badge: 'Editorial Note — News & Macro • By DinhEuro Editorial',
+    dateLabel: 'Updated December 08, 2026',
+    title:
+      'Global Markets Panorama: Monetary Tightening in the US and Europe, Fiscal Tension in Brazil, and Asian Resilience Shape the Week',
+    subtitle: 'Editorial Note — News & Macro | By DinhEuro Editorial',
+    intro: [
+      'The international financial system is navigating one of the most decisive weeks at the close of 2026, marked by a sharp divergence across the world’s major economic blocs. While developed-market central banks prepare fresh monetary tightening rounds to tame sticky inflation, Brazilian markets digest domestic fiscal measures and Asian trading floors decouple on the strength of China’s trade balance.',
+      'For investors, foreign-trade companies, and DinhEuro users tracking exchange-rate parities, understanding how these four axes interact is essential for navigating year-end volatility:',
+    ],
     chartAlt:
-      'DinhEuro Macro & Markets Overview — December 2026 highlighting Commercial Euro at R$ 6.18, Selic Rate (BCB Focus) at 13.75% p.a., 2026 IPCA (BCB Focus) at 5.17%, and 2026 Global GDP (OECD) at +3.2%',
+      'DinhEuro Global Markets Panorama — Dec 08, 2026 comparing Brazil & Fiscal (Ibovespa 166,500 pts, Dollar R$ 5.78, Euro R$ 6.28), US & Fed (4.00%–4.25% p.a., 10Y Treasury > 5.01%), Europe & ECB (2.75% p.a., EUR/USD > 1.08), and Asia & BoJ (China +US$ 90–100bn/mo, BoJ hike odds 88%)',
     chartCaption:
-      'Macro & Markets Overview — December 2026 • Sources: Central Bank of Brazil (Focus Survey) and OECD',
-    sections: [
+      'Global Markets Panorama — Dec 08, 2026 • Sources: B3, Central Bank of Brazil, Federal Reserve, ECB, BoJ, and China Customs',
+    mapTitle: 'Global Map of the Four Markets (Dec 08, 2026)',
+    mapHeaders: ['Bloc / Region', 'Key Weekly Driver', 'Impact on Indices and FX'],
+    mapRows: [
       {
-        heading: 'What Is Driving Markets at Year-End 2026',
-        lead: 'Our coverage monitors in real time the indicators shaping price discovery across financial markets and FX trading desks:',
-        items: [
-          {
-            label: 'Domestic Backdrop and Monetary Policy (Brazil)',
-            text: 'We track the Central Bank of Brazil’s weekly Focus Survey projections, placing 2026 IPCA inflation at 5.17%, the Selic rate at 13.75% per year, and GDP growth at 1.70%—core inputs for interest-rate differentials and the Commercial Euro rate (trading in the R$ 6.16 to R$ 6.18 range).',
-          },
-          {
-            label: 'Global Economy and International Rates',
-            text: 'We follow policy decisions from the U.S. Federal Reserve and the European Central Bank (ECB) alongside multilateral reports—such as the OECD revision lifting 2026 global GDP growth to 3.2%—and leading activity gauges like the U.S. ISM Services PMI (55.8 points).',
-          },
-          {
-            label: 'Foreign Trade and Geopolitics',
-            text: 'We cover developments in Brazil’s trade ties with key partners, including debates over the Common External Tariff (CET) and bilateral agreements within Mercosur, as well as institutional flows across digital assets and global markets.',
-          },
-        ],
+        region: 'Latin America (Brazil)',
+        driver:
+          'Digestion of stage 2 of the fiscal adjustment (1.8% spending cap and bank CSLL tax hike to 25%) on the eve of Copom.',
+        impact:
+          'Ibovespa drops 1.41% (166,500 pts) in its 6th straight loss; Dollar climbs to R$ 5.78 and Euro nears R$ 6.28.',
       },
       {
-        heading: 'Editorial Guidelines and Official Sources',
-        lead: 'All content published in this section adheres to strict journalistic standards:',
-        items: [
-          {
-            label: 'Verified Primary Sources',
-            text: 'Our reporting and indicator panels rely exclusively on public and institutional records from the Central Bank of Brazil (BCB), IBGE, OECD, Federal Reserve, Institute for Supply Management (ISM), and international wire agencies.',
-          },
-          {
-            label: 'Informational Purpose',
-            text: 'Analyses, quotes, and comparisons (such as the distinction between Commercial Euro and Tourism Euro) serve strictly journalistic and educational purposes and do not constitute advice to buy, sell, or allocate financial assets.',
-          },
-          {
-            label: 'Continuous Updates',
-            text: 'Reference benchmarks and macroeconomic bulletins are reviewed periodically in line with the official release calendars of issuing institutions.',
-          },
-        ],
+        region: 'United States',
+        driver:
+          'Opening of the Federal Reserve’s final 2026 meeting, with consensus expecting a 25 bps hike to 4.00%–4.25% p.a.',
+        impact:
+          '10-year Treasury yield tops 5.01% p.a. and the US Dollar Index (DXY) holds firm at 104.88 points.',
+      },
+      {
+        region: 'Europe (Eurozone)',
+        driver:
+          '98% market odds for another ECB rate hike on Dec 17 (from 2.50% to 2.75% p.a.) amid 4.0% inflation.',
+        impact:
+          'EUR/USD gains support above 1.08, strengthening the single currency against emerging-market peers.',
+      },
+      {
+        region: 'Asia-Pacific',
+        driver:
+          'Resilient Chinese exports (monthly surplus of US$ 90–100bn) and 88% odds of a Bank of Japan hike on Dec 18.',
+        impact:
+          'Tokyo, Shanghai, Hong Kong, and Seoul equities close higher, decoupling from US AI profit-taking.',
+      },
+    ],
+    synthesisTitle: 'DinhEuro Editorial Synthesis: What Connects the Four Markets?',
+    synthesisItems: [
+      {
+        label: 'Interest-rate differentials return as the main FX engine',
+        text: 'With the Federal Reserve poised to hike tomorrow (Dec 9) and both the ECB and Bank of Japan signaling tightening next week (Dec 17 and 18), the global cost of capital enters 2027 at a higher baseline. This dampens risk appetite in emerging markets and establishes a firmer structural floor for the Dollar and Euro against the Real.',
+      },
+      {
+        label: 'Brazil’s fiscal risk premium',
+        text: 'Domestically, cautious reception to the new fiscal package’s expenditure cap and higher bank taxation amplifies asset sensitivity, placing heightened focus on Wednesday’s Copom rate decision.',
+      },
+      {
+        label: 'Asia’s trade counterweight',
+        text: 'Positive momentum across Asian exchanges and China’s hefty trade surplus act as a vital cushion for global commodities, supporting Brazil’s medium-term trade flows with Asia and the European Union.',
       },
     ],
     closingNote:
-      'Questions, editorial tips, or correction requests may be sent directly to our newsroom through DinhEuro’s institutional channels.',
+      'Follow the detailed analyses, live indicators, and full regional coverage prepared by DinhEuro Editorial below.',
   },
   es: {
-    badge: 'Nota Editorial • Consejo Editorial DinhEuro',
-    dateLabel: 'Actualizado el 05 de diciembre de 2026',
-    title: 'Nota Editorial — Noticias y Macro | DinhEuro',
-    subtitle:
-      'Compromiso con la precisión, transparencia e independencia en la cobertura de los mercados globales y del tipo de cambio.',
-    intro:
-      'La sección de Noticias y Macro de DinhEuro tiene como misión seguir, contextualizar y traducir los principales movimientos de la economía brasileña e internacional que impactan directamente en las divisas, el poder adquisitivo y la planificación financiera de personas, viajeros y empresas.',
+    badge: 'Nota Editorial — Noticias y Macro • Por Redacción DinhEuro',
+    dateLabel: 'Actualizado el 08 de diciembre de 2026',
+    title:
+      'Panorama Global de los Mercados: Ajuste monetario en EE. UU. y Europa, tensión fiscal en Brasil y resiliencia asiática marcan la semana',
+    subtitle: 'Nota Editorial — Noticias y Macro | Por Redacción DinhEuro',
+    intro: [
+      'El sistema financiero internacional atraviesa una de las semanas más decisivas del cierre de 2026, marcada por una clara divergencia entre los principales bloques económicos del planeta. Mientras los bancos centrales de las economías desarrolladas preparan nuevas rondas de endurecimiento monetario para contener presiones inflacionarias persistentes, el mercado brasileño asimila los efectos fiscales internos y las plazas asiáticas se desacoplan apoyadas en la solidez de la balanza comercial china.',
+      'Para inversores, empresas de comercio exterior y usuarios que siguen las paridades cambiarias en DinhEuro, comprender la interacción entre estos cuatro ejes resulta clave para navegar la volatilidad de fin de año:',
+    ],
     chartAlt:
-      'Panorama Macro y Mercados — Diciembre 2026 de DinhEuro con Euro Comercial en R$ 6,18, Tasa Selic (Focus BCB) en 13,75% anual, IPCA 2026 (Focus BCB) en 5,17% y PIB Global 2026 (OCDE) en +3,2%',
+      'Panorama Global de los Mercados — 08/12/2026 de DinhEuro comparando Brasil y Fiscal (Ibovespa 166.500 pts, Dólar R$ 5,78, Euro R$ 6,28), EE. UU. y Fed (4,00%–4,25% anual, Treasury 10A > 5,01%), Europa y BCE (2,75% anual, EUR/USD > 1,08) y Asia y BoJ (China +US$ 90–100 mil mill./mes, BoJ alza 88%)',
     chartCaption:
-      'Panorama Macro y Mercados — Diciembre 2026 • Fuentes: Banco Central de Brasil (Boletín Focus) y OCDE',
-    sections: [
+      'Panorama Global de los Mercados — 08/12/2026 • Fuentes: B3, Banco Central de Brasil, Reserva Federal, BCE, BoJ y Aduanas de China',
+    mapTitle: 'Mapa Global de los Cuatro Mercados (08/12/2026)',
+    mapHeaders: ['Bloque / Región', 'Vector Principal de la Semana', 'Reflejo en Índices y Tipo de Cambio'],
+    mapRows: [
       {
-        heading: 'Qué mueve los mercados en este cierre de 2026',
-        lead: 'Nuestra cobertura sigue en tiempo real los indicadores que definen la formación de precios en el mercado financiero y en las mesas cambiarias:',
-        items: [
-          {
-            label: 'Escenario Doméstico y Política Monetaria (Brasil)',
-            text: 'Monitoreamos semanalmente las proyecciones del Boletín Focus del Banco Central, que sitúan el IPCA de 2026 en 5,17%, la tasa Selic en 13,75% anual y el crecimiento del PIB en 1,70%, variables centrales para el diferencial de tasas y la cotización del Euro Comercial (en el rango de R$ 6,16 a R$ 6,18).',
-          },
-          {
-            label: 'Economía Global y Tasas Internacionales',
-            text: 'Seguimos las decisiones de la Reserva Federal (EE. UU.), del Banco Central Europeo (BCE) y los informes multilaterales, como la revisión de la OCDE que elevó al 3,2% el crecimiento del PIB global en 2026, además de indicadores adelantados como el PMI/ISM de servicios en Estados Unidos (55,8 puntos).',
-          },
-          {
-            label: 'Comercio Exterior y Geopolítica',
-            text: 'Cubrimos la evolución de las relaciones comerciales de Brasil con sus principales socios, incluidos los debates sobre el Arancel Externo Común (AEC) y los acuerdos bilaterales en el Mercosur, así como los flujos institucionales en activos digitales y mercados globales.',
-          },
-        ],
+        region: 'América Latina (Brasil)',
+        driver:
+          'Asimilación de la 2ª etapa del ajuste fiscal (techo de gasto del 1,8% y subida de CSLL bancaria al 25%) en la víspera del Copom.',
+        impact:
+          'Ibovespa retrocede 1,41% (166.500 pts) en su 6ª caída seguida; el Dólar sube a R$ 5,78 y el Euro roza R$ 6,28.',
       },
       {
-        heading: 'Directrices Editoriales y Fuentes Oficiales',
-        lead: 'Todo el contenido publicado en esta sección sigue rigurosos criterios periodísticos:',
-        items: [
-          {
-            label: 'Fuentes Primarias Verificadas',
-            text: 'Nuestros artículos y paneles de indicadores utilizan exclusivamente datos públicos e institucionales provenientes del Banco Central de Brasil (BCB), IBGE, OCDE, Reserva Federal, Institute for Supply Management (ISM) y agencias internacionales de noticias.',
-          },
-          {
-            label: 'Carácter Informativo',
-            text: 'Los análisis, cotizaciones y comparativas (como la diferencia entre Euro Comercial y Euro Turismo) tienen finalidad estrictamente periodística y educativa, sin constituir recomendación de compra, venta o asignación de activos financieros.',
-          },
-          {
-            label: 'Actualización Continua',
-            text: 'Los valores de referencia y boletines macroeconómicos se revisan periódicamente según el calendario oficial de publicación de los organismos emisores.',
-          },
-        ],
+        region: 'Estados Unidos',
+        driver:
+          'Apertura de la última reunión de la Reserva Federal de 2026, con consenso de alza de 0,25 p.p. hacia el rango de 4,00%–4,25% anual.',
+        impact:
+          'El rendimiento del Treasury a 10 años supera el 5,01% anual y el Índice Dólar (DXY) se mantiene firme en 104,88 puntos.',
+      },
+      {
+        region: 'Europa (Zona del Euro)',
+        driver:
+          'Apuesta del 98% a una nueva subida de tasas del Banco Central Europeo (BCE) el 17/12 (del 2,50% al 2,75% anual) con inflación del 4,0%.',
+        impact:
+          'El par EUR/USD gana soporte por encima de 1,08 y fortalece la moneda única frente a divisas emergentes.',
+      },
+      {
+        region: 'Asia-Pacífico',
+        driver:
+          'Resiliencia exportadora de China (superávit mensual de US$ 90–100 mil millones) y apuesta del 88% a un alza del Banco de Japón el 18/12.',
+        impact:
+          'Tokio, Shanghái, Hong Kong y Seúl cierran al alza, desacoplándose de la toma de beneficios en IA de Wall Street.',
+      },
+    ],
+    synthesisTitle: 'Síntesis Editorial DinhEuro: ¿qué conecta a los cuatro mercados?',
+    synthesisItems: [
+      {
+        label: 'El regreso del diferencial de tasas como motor cambiario',
+        text: 'Con la Reserva Federal lista para subir tasas mañana (9) y el Banco Central Europeo y el Banco de Japón señalando ajustes la próxima semana (días 17 y 18), el costo global del capital entra en 2027 en un nivel más alto. Esto modera el apetito por riesgo en emergentes y eleva el piso estructural del Dólar y del Euro frente al Real.',
+      },
+      {
+        label: 'Prima de riesgo fiscal en Brasil',
+        text: 'En el frente doméstico, la lectura cautelosa sobre el ritmo de contención del gasto del nuevo paquete fiscal y la carga tributaria sobre la banca amplifican la sensibilidad de los activos brasileños antes de la decisión del Copom este miércoles.',
+      },
+      {
+        label: 'El contrapeso comercial de Asia',
+        text: 'El desempeño positivo de las plazas asiáticas y el robusto superávit comercial chino actúan como amortiguador clave para las materias primas globales, sosteniendo el comercio de Brasil con Asia y la Unión Europea a mediano plazo.',
       },
     ],
     closingNote:
-      'Dudas, sugerencias temáticas o correcciones pueden enviarse directamente a nuestra redacción a través de los canales institucionales de DinhEuro.',
+      'Siga abajo los análisis detallados, indicadores en tiempo real y coberturas completas de cada región elaborados por la Redacción DinhEuro.',
   },
 };
 
@@ -276,14 +320,13 @@ export const NewsView: React.FC = () => {
     const collectText = (note: (typeof FEATURED_EDITORIAL_NOTE)['pt']) => [
       note.title,
       note.subtitle,
-      note.intro,
+      ...note.intro,
       note.dateLabel,
+      note.mapTitle,
+      ...note.mapRows.map((row) => `${row.region} ${row.driver} ${row.impact}`),
+      note.synthesisTitle,
+      ...note.synthesisItems.map((item) => `${item.label} ${item.text}`),
       note.closingNote,
-      ...note.sections.flatMap((section) => [
-        section.heading,
-        section.lead,
-        ...section.items.map((item) => `${item.label} ${item.text}`),
-      ]),
     ];
     return (
       collectText(featuredEditorialNote).some((t) => t.toLowerCase().includes(searchLower)) ||
@@ -378,7 +421,7 @@ export const NewsView: React.FC = () => {
         )}
       </div>
 
-      {/* Nota Editorial em Destaque (05/12/2026) no Topo da Lista */}
+      {/* Nota Editorial em Destaque (08/12/2026) no Topo da Lista */}
       {showFeaturedEditorialNote && (
         <article
           aria-labelledby="featured-editorial-note-title"
@@ -408,7 +451,7 @@ export const NewsView: React.FC = () => {
 
           <figure className="rounded-xl border border-[#E2E8F0] dark:border-slate-700/80 bg-[#F8FAFC] dark:bg-slate-900/60 overflow-hidden p-3 sm:p-4">
             <img
-              src="/assets/aistudio/image_8294a02a.png"
+              src={globalMarketsBannerImg}
               alt={featuredEditorialNote.chartAlt}
               referrerPolicy="no-referrer"
               className="w-full max-w-3xl mx-auto h-auto object-contain rounded-lg"
@@ -418,41 +461,67 @@ export const NewsView: React.FC = () => {
             </figcaption>
           </figure>
 
-          <p className="text-xs sm:text-sm text-[#334155] dark:text-slate-300 leading-relaxed">
-            {featuredEditorialNote.intro}
-          </p>
-
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-            {featuredEditorialNote.sections.map((section, sIdx) => (
-              <div
-                key={sIdx}
-                className="rounded-xl bg-[#F8FAFC] dark:bg-slate-900/60 border border-[#E2E8F0] dark:border-slate-800 p-4 space-y-3"
-              >
-                <div className="space-y-1 border-b border-[#E2E8F0] dark:border-slate-800 pb-2.5">
-                  <h3 className="text-sm sm:text-base font-bold text-[#0F172A] dark:text-white">
-                    {section.heading}
-                  </h3>
-                  <p className="text-xs text-[#475569] dark:text-slate-400 leading-relaxed">
-                    {section.lead}
-                  </p>
-                </div>
-                <ul className="space-y-2.5 text-xs sm:text-sm text-[#334155] dark:text-slate-300 leading-relaxed">
-                  {section.items.map((item, iIdx) => (
-                    <li key={iIdx} className="flex gap-2">
-                      <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#009B77] dark:bg-emerald-400 shrink-0" />
-                      <span>
-                        <strong className="text-[#0F172A] dark:text-white">{item.label}:</strong>{' '}
-                        {item.text}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+          <div className="space-y-2.5 text-xs sm:text-sm text-[#334155] dark:text-slate-300 leading-relaxed">
+            {featuredEditorialNote.intro.map((paragraph, pIdx) => (
+              <p key={pIdx}>{paragraph}</p>
             ))}
           </div>
 
-          <p className="text-xs font-medium text-[#475569] dark:text-slate-400 pt-2 border-t border-[#E2E8F0] dark:border-slate-800">
-            {featuredEditorialNote.closingNote}
+          {/* Mapa Global dos Quatro Mercados */}
+          <div className="rounded-xl bg-[#F8FAFC] dark:bg-slate-900/60 border border-[#E2E8F0] dark:border-slate-800 overflow-hidden">
+            <div className="px-4 py-3 border-b border-[#E2E8F0] dark:border-slate-800 bg-[#E6EEFF]/50 dark:bg-slate-900/90">
+              <h3 className="text-sm sm:text-base font-bold text-[#0F172A] dark:text-white">
+                {featuredEditorialNote.mapTitle}
+              </h3>
+            </div>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                <thead>
+                  <tr className="border-b border-[#E2E8F0] dark:border-slate-800 text-[11px] uppercase tracking-wider text-[#475569] dark:text-slate-400 bg-[#FFFFFF] dark:bg-[#0d1627]">
+                    <th className="py-2.5 px-4 font-bold">{featuredEditorialNote.mapHeaders[0]}</th>
+                    <th className="py-2.5 px-4 font-bold">{featuredEditorialNote.mapHeaders[1]}</th>
+                    <th className="py-2.5 px-4 font-bold">{featuredEditorialNote.mapHeaders[2]}</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#E2E8F0] dark:divide-slate-800">
+                  {featuredEditorialNote.mapRows.map((row, rIdx) => (
+                    <tr key={rIdx} className="hover:bg-[#E6EEFF]/30 dark:hover:bg-slate-800/40 transition-colors">
+                      <td className="py-3 px-4 font-bold text-[#003399] dark:text-emerald-300 whitespace-nowrap align-top">
+                        {row.region}
+                      </td>
+                      <td className="py-3 px-4 text-[#334155] dark:text-slate-300 leading-relaxed align-top">
+                        {row.driver}
+                      </td>
+                      <td className="py-3 px-4 font-medium text-[#0F172A] dark:text-slate-200 leading-relaxed align-top">
+                        {row.impact}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          {/* Síntese Editorial DinhEuro */}
+          <div className="rounded-xl bg-[#F8FAFC] dark:bg-slate-900/60 border border-[#E2E8F0] dark:border-slate-800 p-4 sm:p-5 space-y-3">
+            <h3 className="text-sm sm:text-base font-bold text-[#0F172A] dark:text-white border-b border-[#E2E8F0] dark:border-slate-800 pb-2">
+              {featuredEditorialNote.synthesisTitle}
+            </h3>
+            <ul className="space-y-2.5 text-xs sm:text-sm text-[#334155] dark:text-slate-300 leading-relaxed">
+              {featuredEditorialNote.synthesisItems.map((item, iIdx) => (
+                <li key={iIdx} className="flex gap-2">
+                  <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#009B77] dark:bg-emerald-400 shrink-0" />
+                  <span>
+                    <strong className="text-[#0F172A] dark:text-white">{item.label}:</strong>{' '}
+                    {item.text}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <p className="text-xs font-medium text-[#475569] dark:text-slate-400 pt-2 border-t border-[#E2E8F0] dark:border-slate-800 italic">
+            ({featuredEditorialNote.closingNote})
           </p>
         </article>
       )}
