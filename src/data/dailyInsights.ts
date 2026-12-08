@@ -60,6 +60,94 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'wall-street-espera-alta-juros-pressiona-dolar-euro-fed-2026',
+    isoDate: '2026-12-08',
+    imageUrl: '/assets/aistudio/image_531f10a4.png',
+    translations: {
+      pt: {
+        tag: 'Bancos Centrais & Câmbio Global',
+        title:
+          'Wall Street opera em compasso de espera por alta de juros do Federal Reserve e pressiona Dólar e Euro no Brasil',
+        summary:
+          'Com o início da reunião de dois dias do FOMC nesta terça-feira (8), mercados precificam alta de 0,25 ponto percentual para a faixa de 4,00% a 4,25% ao ano; rendimento dos Treasuries de 10 anos supera 5% e impulsiona o Dólar para R$ 5,75 e o Euro para R$ 6,28.',
+        dateAuthor: '08/12/2026 • Redação DinhEuro',
+        source:
+          'Federal Reserve (FOMC), mercado financeiro internacional e Banco Central do Brasil',
+        readingTime: '5 min',
+        keywords: [
+          'federal reserve fomc alta juros dezembro 2026 kevin warsh',
+          'treasury 10 anos 5 01 dxy 104 88 dolar 5 75 euro 6 28',
+          'sp 500 7222 nasdaq 23826 dow jones 50420 wall street',
+          'christopher waller voto divergente aperto monetario 2027',
+          'flight to quality cambio brasil renda fixa eua',
+        ],
+        imageAlt:
+          'Sede do Federal Reserve em Washington com a bandeira dos Estados Unidos ao entardecer e o logotipo oficial do DinhEuro',
+        fullContent: [
+          'Os mercados iniciam esta terça-feira (8) sob cautela com a abertura da última reunião do FOMC de 2026, que deve elevar os juros norte-americanos em 0,25 p.p. para 4,00%–4,25% ao ano na quarta-feira (9). As atenções se concentram no dot plot e na coletiva de Kevin Warsh em busca de sinais para 2027, após alertas de Bank of America e Morgan Stanley sobre possível postura hawkish e eventual voto divergente de Christopher Waller por alta de 0,50 p.p.',
+          '## Treasuries acima de 5% e pressão em Wall Street e no câmbio',
+          'Com o Treasury de 10 anos rompendo 5,01% ao ano e o Índice Dólar (DXY) a 104,88 pontos (+0,20%), futuros de Nova York ensaiam leve recuperação (S&P 500 +0,46%, Nasdaq +0,70% e Dow Jones +0,23%) após a realização no setor de IA.',
+          '## Impacto direto no Brasil: Dólar a R$ 5,75 e Euro a R$ 6,28',
+          'O movimento de busca por proteção global (flight to quality), somado à digestão local das medidas fiscais em Brasília, impulsionou o Dólar Comercial para R$ 5,75 (+1,06%) e o Euro Comercial para R$ 6,28 (+1,50%), exigindo cautela redobrada em remessas e compromissos internacionais até a decisão de quarta-feira.',
+        ],
+      },
+      en: {
+        tag: 'Central Banks & Global FX',
+        title:
+          'Wall Street Awaits Fed Rate Hike as Higher Yields Lift Dollar and Euro in Brazil',
+        summary:
+          'As the FOMC opens its two-day meeting on Tuesday (8), markets price a 25 bps hike to 4.00%–4.25%; 10-year Treasury yields top 5% and push USD/BRL to R$ 5.75 and EUR/BRL to R$ 6.28.',
+        dateAuthor: 'Dec 08, 2026 • DinhEuro Editorial',
+        source:
+          'Federal Reserve (FOMC), international market data, and Central Bank of Brazil',
+        readingTime: '5 min',
+        keywords: [
+          'federal reserve fomc rate hike december 2026 kevin warsh',
+          '10 year treasury 5 01 dxy 104 88 usd brl 5 75 eur brl 6 28',
+          'sp 500 7222 nasdaq 23826 dow jones 50420 wall street',
+          'christopher waller dissent hawkish 2027 outlook',
+          'flight to quality brazil fx fixed income yields',
+        ],
+        imageAlt:
+          'Federal Reserve headquarters in Washington, D.C. at dusk with the U.S. flag and official DinhEuro emblem',
+        fullContent: [
+          'Global markets opened Tuesday (December 8) cautiously ahead of the Federal Reserve’s final 2026 FOMC meeting, with futures pricing a 0.25-percentage-point rate hike to the 4.00%–4.25% range on Wednesday (December 9). Focus centers on updated quarterly projections (dot plot) and Chair Kevin Warsh’s press briefing, amid warnings from Bank of America and Morgan Stanley of a hawkish early-2027 stance and potential dissent from Governor Christopher Waller favoring a 50 bps move.',
+          '## 10-Year Treasury Above 5% and Wall Street Positioning',
+          'As 10-year U.S. Treasury yields broke above 5.01% and the DXY dollar index climbed to 104.88 (+0.20%), U.S. equity futures edged higher pre-market (S&P 500 +0.46%, Nasdaq +0.70%, Dow +0.23%) following Monday’s AI-led tech pullback.',
+          '## Impact on Brazil: Dollar at R$ 5.75 and Euro at R$ 6.28',
+          'Global flight-to-quality flows into 5%+ dollar yields—alongside domestic assessment of Brasília’s fiscal package—pushed Commercial USD to R$ 5.75 (+1.06%) and Commercial EUR to R$ 6.28 (+1.50%), warranting caution for near-term FX payments until Wednesday’s announcement.',
+        ],
+      },
+      es: {
+        tag: 'Bancos Centrales y Divisas Globales',
+        title:
+          'Wall Street opera a la espera del alza de tasas de la Reserva Federal y presiona al Dólar y al Euro en Brasil',
+        summary:
+          'Con el inicio de la reunión del FOMC este martes (8), los mercados descuentan un alza de 0,25 p.p. al rango de 4,00%–4,25%; el Treasury a 10 años supera el 5% e impulsa el Dólar a R$ 5,75 y el Euro a R$ 6,28.',
+        dateAuthor: '08/12/2026 • Redacción DinhEuro',
+        source:
+          'Reserva Federal (FOMC), mercados internacionales y Banco Central de Brasil',
+        readingTime: '5 min',
+        keywords: [
+          'reserva federal fomc alza tasas diciembre 2026 kevin warsh',
+          'treasury 10 anos 5 01 dxy 104 88 dolar 5 75 euro 6 28',
+          'sp 500 7222 nasdaq 23826 dow jones 50420 wall street',
+          'christopher waller voto disidente sesgo hawkish 2027',
+          'flight to quality tipo de cambio brasil renta fija eeuu',
+        ],
+        imageAlt:
+          'Sede de la Reserva Federal en Washington al anochecer con la bandera estadounidense y el logotipo oficial de DinhEuro',
+        fullContent: [
+          'Los mercados globales abren este martes (8) con cautela ante el inicio de la última reunión de 2026 del FOMC, donde el consenso descuenta un alza de 0,25 puntos porcentuales hasta el rango de 4,00%–4,25% anual este miércoles (9). La atención se centra en el dot plot y la rueda de prensa de Kevin Warsh, mientras Bank of America y Morgan Stanley advierten un sesgo restrictivo en el inicio de 2027 y analistas vigilan un eventual voto disidente de Christopher Waller por 0,50 p.p.',
+          '## Treasuries sobre 5% y rebote moderado en Nueva York',
+          'Con el rendimiento del bono estadounidense a 10 años superando el 5,01% anual y el Índice Dólar (DXY) en 104,88 puntos (+0,20%), los futuros de Wall Street ensayan un leve repunte (S&P 500 +0,46%, Nasdaq +0,70% y Dow Jones +0,23%) tras la toma de ganancias en tecnología e IA.',
+          '## Impacto en Brasil: Dólar a R$ 5,75 y Euro a R$ 6,28',
+          'El flujo defensivo hacia rendimientos en dólares por encima del 5%, sumado a la digestión local del paquete fiscal en Brasilia, impulsó el Dólar Comercial a R$ 5,75 (+1,06%) y el Euro Comercial a R$ 6,28 (+1,50%), exigiendo cautela en operaciones cambiarias hasta el anuncio del miércoles.',
+        ],
+      },
+    },
+  },
+  {
     id: 'novo-pacote-fiscal-100-4-bilhoes-2027-teto-emendas-lci-lca',
     isoDate: '2026-12-07',
     imageUrl: '/assets/aistudio/image_488c27e5.png',

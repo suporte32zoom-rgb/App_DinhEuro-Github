@@ -13,6 +13,134 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'wall-street-espera-alta-juros-pressiona-dolar-euro-fed-2026',
+    isoDate: '2026-12-08',
+    imageUrl: '/assets/aistudio/image_531f10a4.png',
+    categories: ['Macro & Bancos Centrais', 'Macro & Câmbio', 'Mercados & B3'],
+    translations: {
+      pt: {
+        tag: 'Bancos Centrais & Câmbio Global',
+        title:
+          'Wall Street opera em compasso de espera por alta de juros do Federal Reserve e pressiona Dólar e Euro no Brasil',
+        summary:
+          'Com o início da reunião de dois dias do FOMC nesta terça-feira (8), mercados precificam alta de 0,25 ponto percentual para a faixa de 4,00% a 4,25% ao ano; rendimento dos Treasuries de 10 anos supera 5% e impulsiona o Dólar para R$ 5,75 e o Euro para R$ 6,28.',
+        dateAuthor: '08/12/2026 • Redação DinhEuro',
+        source:
+          'Federal Reserve (FOMC), mercado financeiro internacional e Banco Central do Brasil',
+        readingTime: '5 min',
+        keywords: [
+          'federal reserve fomc alta juros dezembro 2026 kevin warsh',
+          'treasury 10 anos 5 01 dxy 104 88 dolar 5 75 euro 6 28',
+          'sp 500 7222 nasdaq 23826 dow jones 50420 wall street',
+          'christopher waller voto divergente aperto monetario 2027',
+          'flight to quality cambio brasil renda fixa eua',
+        ],
+        imageAlt:
+          'Sede do Federal Reserve em Washington com a bandeira dos Estados Unidos ao entardecer e o logotipo oficial do DinhEuro',
+        fullContent: [
+          'Os mercados financeiros globais iniciam esta terça-feira (8) sob forte cautela com a abertura da última reunião de política monetária de 2026 do Comitê Federal de Mercado Aberto (FOMC), órgão do Federal Reserve (Fed). O consenso majoritário das mesas de operação e dos contratos futuros aponta que o banco central norte-americano elevará a taxa básica de juros em 0,25 ponto percentual, levando o intervalo de referência para 4,00% a 4,25% ao ano ao término do encontro nesta quarta-feira (9).',
+          'Mais do que o ajuste imediato já incorporado aos preços, investidores concentram as atenções no comunicado oficial, nas projeções econômicas trimestrais (dot plot) e na entrevista coletiva do presidente do Fed, Kevin Warsh, em busca de sinais sobre o ritmo de aperto monetário ao longo do primeiro semestre de 2027.',
+          '## Raio-X dos mercados hoje (08/12/2026)',
+          'Após o recuo registrado na sessão anterior diante da realização em ações de tecnologia e inteligência artificial, os índices futuros de Nova York ensaiam recuperação moderada nesta manhã, enquanto os juros dos títulos soberanos norte-americanos (Treasuries) e a moeda dos Estados Unidos ganham tração global:',
+          '• Taxa Básica do Fed (Projeção) — 4,00% – 4,25% a.a.: Mercado precifica alta de 25 pontos-base na decisão desta semana.',
+          '• Treasury 10 Anos (EUA) — 5,01% a.a.: Rendimento rompe o patamar psicológico de 5%, encarecendo o custo global do capital.',
+          '• Índice Dólar (DXY) — 104,88 pontos (+0,20%): Aproxima-se da máxima de 21 meses (105,31 atingida na sexta-feira).',
+          '• S&P 500 (Fechamento / Futuro) — 7.222,54 pts / Futuro +0,46%: Recuperação técnica no pré-mercado após recuo de 1,02% na sessão anterior.',
+          '• Nasdaq Composite / 100 — 23.826,04 pts / Futuro +0,70%: Reage positivamente após pressão vendedora recente no setor de IA.',
+          '• Dow Jones Industrial Average — 50.420,61 pts / Futuro +0,23%: Opera em leve alta após queda de 0,67% no pregão anterior.',
+          '• Dólar Comercial (USD/BRL) — R$ 5,75 (+1,06%): Avança ante o Real acompanhando o fortalecimento global da divisa americana.',
+          '• Euro Comercial (EUR/BRL) — R$ 6,28 (+1,50%): Pressionado pelo repique do câmbio no mercado doméstico brasileiro.',
+          '## O que está no radar de Wall Street para 2027',
+          'A persistência das pressões inflacionárias nos Estados Unidos levou instituições financeiras como Bank of America e Morgan Stanley a projetarem que o Federal Reserve manterá uma postura rigorosa (hawkish) nos primeiros meses de 2027, com a curva futura embutindo a possibilidade de até duas elevações adicionais no próximo ano caso a atividade econômica não desacelere rumo à meta de inflação de 2%.',
+          'Entre os analistas, também há atenção redobrada para eventuais votos divergentes dentro do comitê — como a possibilidade de o diretor Christopher Waller defender um aperto mais intenso de 0,50 ponto percentual para conter a disseminação dos preços.',
+          '## Análise DinhEuro: impacto direto no câmbio e nos investimentos no Brasil',
+          'Para o mercado brasileiro, o movimento do Federal Reserve atua como um ímã de liquidez global. Com os títulos do Tesouro norte-americano de 10 anos pagando acima de 5,00% ao ano em dólar, cresce a atratividade da renda fixa dos Estados Unidos frente aos mercados emergentes.',
+          'Esse fluxo de proteção (flight to quality), somado à digestão local das medidas fiscais anunciadas pelo governo federal em Brasília, explica a abertura em alta tanto do Dólar Comercial (R$ 5,75) quanto do Euro Comercial (R$ 6,28) nesta terça-feira. Para quem possui compromissos em moeda estrangeira, remessas internacionais ou planejamento de viagens para a Zona do Euro e Estados Unidos, o intervalo até a divulgação da decisão do Fed na quarta-feira exige cautela diante da maior volatilidade cambial.',
+        ],
+      },
+      en: {
+        tag: 'Central Banks & Global FX',
+        title:
+          'Wall Street Awaits Fed Rate Hike as Higher Yields Lift Dollar and Euro in Brazil',
+        summary:
+          'As the FOMC opens its two-day meeting on Tuesday (8), markets price a 25 bps hike to 4.00%–4.25%; 10-year Treasury yields top 5% and push USD/BRL to R$ 5.75 and EUR/BRL to R$ 6.28.',
+        dateAuthor: 'Dec 08, 2026 • DinhEuro Editorial',
+        source:
+          'Federal Reserve (FOMC), international market data, and Central Bank of Brazil',
+        readingTime: '5 min read',
+        keywords: [
+          'federal reserve fomc rate hike december 2026 kevin warsh',
+          '10 year treasury 5 01 dxy 104 88 usd brl 5 75 eur brl 6 28',
+          'sp 500 7222 nasdaq 23826 dow jones 50420 wall street',
+          'christopher waller dissent hawkish 2027 outlook',
+          'flight to quality brazil fx fixed income yields',
+        ],
+        imageAlt:
+          'Federal Reserve headquarters in Washington, D.C. at dusk with the U.S. flag and official DinhEuro emblem',
+        fullContent: [
+          'Global financial markets opened Tuesday (December 8) on edge as the Federal Reserve’s Federal Open Market Committee (FOMC) begins its final monetary-policy meeting of 2026. Broad market consensus and futures pricing point to a 0.25-percentage-point rate increase, lifting the federal funds target range to 4.00%–4.25% per year when the meeting concludes on Wednesday (December 9).',
+          'Beyond the immediate hike already priced in, investors are focusing closely on the policy statement, quarterly economic projections (dot plot), and Chair Kevin Warsh’s press conference for clues on the pace of tightening across the first half of 2027.',
+          '## Market Snapshot Today (Dec 08, 2026)',
+          'Following Monday’s pullback driven by profit-taking across technology and artificial-intelligence shares, New York equity futures staged a modest pre-market rebound while U.S. sovereign yields and the greenback gained global traction:',
+          '• Fed Target Rate (Consensus) — 4.00% – 4.25% p.a.: Markets price a 25 bps rate hike at this week’s decision.',
+          '• U.S. 10-Year Treasury — 5.01% p.a.: Yield breaks above the psychological 5% threshold, raising the global cost of capital.',
+          '• U.S. Dollar Index (DXY) — 104.88 points (+0.20%): Nears Friday’s 21-month peak of 105.31.',
+          '• S&P 500 (Close / Futures) — 7,222.54 pts / Futures +0.46%: Technical pre-market rebound after Monday’s 1.02% decline.',
+          '• Nasdaq Composite / 100 — 23,826.04 pts / Futures +0.70%: Recovers following recent selling pressure in AI equities.',
+          '• Dow Jones Industrial Average — 50,420.61 pts / Futures +0.23%: Edges higher after a 0.67% drop in the prior session.',
+          '• Commercial Dollar (USD/BRL) — R$ 5.75 (+1.06%): Gains against the real alongside global greenback strength.',
+          '• Commercial Euro (EUR/BRL) — R$ 6.28 (+1.50%): Pressured upward by domestic FX repricing in Brazil.',
+          '## What Is on Wall Street’s Radar for 2027',
+          'Persistent U.S. inflation pressures have led major institutions including Bank of America and Morgan Stanley to project that the Federal Reserve will maintain a hawkish posture in early 2027, with forward curves pricing up to two additional rate increases next year if economic activity fails to cool toward the 2% inflation target.',
+          'Analysts are also closely watching for potential dissenting votes inside the committee—including the possibility that Governor Christopher Waller advocates a steeper 0.50-percentage-point hike to curb broadening price pressures.',
+          '## DinhEuro Analysis: Direct Impact on Brazilian FX and Investments',
+          'For Brazilian markets, the Federal Reserve’s stance acts as a global liquidity magnet. With 10-year U.S. Treasury securities yielding above 5.00% per year in dollars, U.S. fixed income becomes increasingly attractive relative to emerging-market assets.',
+          'Those defensive flight-to-quality flows—combined with domestic digestion of the federal government’s fiscal package in Brasília—explain Tuesday’s higher opening for both the Commercial Dollar (R$ 5.75) and Commercial Euro (R$ 6.28). For readers managing foreign-currency obligations, international remittances, or travel budgets to the Eurozone and the United States, the window ahead of Wednesday’s Fed decision warrants caution amid elevated currency volatility.',
+        ],
+      },
+      es: {
+        tag: 'Bancos Centrales y Divisas Globales',
+        title:
+          'Wall Street opera a la espera del alza de tasas de la Reserva Federal y presiona al Dólar y al Euro en Brasil',
+        summary:
+          'Con el inicio de la reunión del FOMC este martes (8), los mercados descuentan un alza de 0,25 p.p. al rango de 4,00%–4,25%; el Treasury a 10 años supera el 5% e impulsa el Dólar a R$ 5,75 y el Euro a R$ 6,28.',
+        dateAuthor: '08/12/2026 • Redacción DinhEuro',
+        source:
+          'Reserva Federal (FOMC), mercados internacionales y Banco Central de Brasil',
+        readingTime: '5 min',
+        keywords: [
+          'reserva federal fomc alza tasas diciembre 2026 kevin warsh',
+          'treasury 10 anos 5 01 dxy 104 88 dolar 5 75 euro 6 28',
+          'sp 500 7222 nasdaq 23826 dow jones 50420 wall street',
+          'christopher waller voto disidente sesgo hawkish 2027',
+          'flight to quality tipo de cambio brasil renta fija eeuu',
+        ],
+        imageAlt:
+          'Sede de la Reserva Federal en Washington al anochecer con la bandera estadounidense y el logotipo oficial de DinhEuro',
+        fullContent: [
+          'Los mercados financieros globales inician este martes (8) bajo fuerte cautela con la apertura de la última reunión de política monetaria de 2026 del Comité Federal de Mercado Abierto (FOMC), órgano de la Reserva Federal (Fed). El consenso mayoritario de las mesas de operación y los futuros apunta a que el banco central estadounidense elevará la tasa de referencia en 0,25 puntos porcentuales hasta el rango de 4,00% a 4,25% anual al cierre del encuentro este miércoles (9).',
+          'Más allá del ajuste inmediato ya descontado en los precios, los inversores concentran su atención en el comunicado oficial, en las proyecciones económicas trimestrales (dot plot) y en la rueda de prensa del presidente de la Fed, Kevin Warsh, en busca de señales sobre el ritmo de ajuste monetario durante el primer semestre de 2027.',
+          '## Radiografía de los mercados hoy (08/12/2026)',
+          'Tras el retroceso de la jornada anterior por toma de beneficios en acciones tecnológicas y de inteligencia artificial, los índices futuros de Nueva York ensayan una recuperación moderada esta mañana, mientras suben los rendimientos de los bonos del Tesoro estadounidense y el dólar gana impulso global:',
+          '• Tasa Básica de la Fed (Proyección) — 4,00% – 4,25% anual: El mercado descuenta un alza de 25 puntos básicos en la decisión de esta semana.',
+          '• Treasury 10 Años (EE. UU.) — 5,01% anual: El rendimiento supera el umbral psicológico del 5%, encareciendo el costo global del capital.',
+          '• Índice Dólar (DXY) — 104,88 puntos (+0,20%): Se aproxima al máximo de 21 meses (105,31 alcanzado el viernes).',
+          '• S&P 500 (Cierre / Futuro) — 7.222,54 pts / Futuro +0,46%: Recuperación técnica en el premercado tras caer un 1,02% en la sesión previa.',
+          '• Nasdaq Composite / 100 — 23.826,04 pts / Futuro +0,70%: Reacciona al alza tras la presión vendedora reciente en el sector de IA.',
+          '• Dow Jones Industrial Average — 50.420,61 pts / Futuro +0,23%: Opera en leve alza después de retroceder un 0,67% en la víspera.',
+          '• Dólar Comercial (USD/BRL) — R$ 5,75 (+1,06%): Avanza frente al real acompañando el fortalecimiento global del billete verde.',
+          '• Euro Comercial (EUR/BRL) — R$ 6,28 (+1,50%): Presionado por el repunte cambiario en el mercado doméstico brasileño.',
+          '## Qué está en el radar de Wall Street para 2027',
+          'La persistencia de las presiones inflacionarias en Estados Unidos llevó a entidades como Bank of America y Morgan Stanley a proyectar que la Reserva Federal mantendrá una postura restrictiva (hawkish) en los primeros meses de 2027, con la curva futura incorporando hasta dos subidas adicionales el próximo año si la actividad económica no se modera hacia la meta de inflación del 2%.',
+          'Entre los analistas también existe atención especial a eventuales votos disidentes dentro del comité, incluida la posibilidad de que el gobernador Christopher Waller defienda un ajuste más intenso de 0,50 puntos porcentuales para contener la propagación de precios.',
+          '## Análisis DinhEuro: impacto directo en el cambio y las inversiones en Brasil',
+          'Para el mercado brasileño, el movimiento de la Reserva Federal actúa como un imán de liquidez global. Con los bonos del Tesoro estadounidense a 10 años rindiendo por encima del 5,00% anual en dólares, crece el atractivo de la renta fija de Estados Unidos frente a los mercados emergentes.',
+          'Ese flujo defensivo (flight to quality), sumado a la digestión local de las medidas fiscales anunciadas en Brasilia, explica la apertura alcista tanto del Dólar Comercial (R$ 5,75) como del Euro Comercial (R$ 6,28) este martes. Para quienes tienen compromisos en moneda extranjera, remesas internacionales o viajes previstos hacia la Zona del Euro y Estados Unidos, el intervalo hasta el anuncio de la Fed el miércoles exige cautela ante una mayor volatilidad cambiaria.',
+        ],
+      },
+    },
+  },
+  {
     id: 'novo-pacote-fiscal-100-4-bilhoes-2027-teto-emendas-lci-lca',
     isoDate: '2026-12-07',
     imageUrl: '/assets/aistudio/image_488c27e5.png',
