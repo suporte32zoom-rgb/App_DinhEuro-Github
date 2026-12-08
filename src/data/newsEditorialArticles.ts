@@ -13,6 +13,134 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'bolsas-europeias-alerta-alta-juros-bce-euro-6-27-2026',
+    isoDate: '2026-12-08',
+    imageUrl: '/assets/aistudio/image_66e1c966.png',
+    categories: ['Macro & Bancos Centrais', 'Macro & Câmbio', 'Mercados & B3'],
+    translations: {
+      pt: {
+        tag: 'BCE, Europa & Câmbio',
+        title:
+          'Bolsas europeias operam em alerta com aposta de nova alta de juros pelo BCE e puxam Euro para R$ 6,27',
+        summary:
+          'Mercado precifica em 98% a chance de o Banco Central Europeu elevar sua taxa básica para 2,75% ao ano na próxima semana; com inflação de 4% na Zona do Euro e discurso firme de dirigentes em Frankfurt, moeda única ganha tração frente ao Real.',
+        dateAuthor: '08/12/2026 • Redação DinhEuro',
+        source:
+          'Banco Central Europeu (BCE), mercados financeiros europeus e Banco Central do Brasil',
+        readingTime: '5 min',
+        keywords: [
+          'bolsas europeias bce taxa deposito 2 75 euro 6 27',
+          'stoxx 600 dax cac 40 ftse 100 vestas thyssenkrupp',
+          'emmanuel moulin pablo hernandez de cos inflacao 4 por cento',
+          'eur usd 1 0825 1 0870 juros 30 anos 3 92',
+          'boe 80 1 boj 88 aperto sincronizado dezembro 2026',
+        ],
+        imageAlt:
+          'Sede do Banco Central Europeu em Frankfurt ao entardecer com a bandeira da União Europeia e o logotipo oficial do DinhEuro',
+        fullContent: [
+          'Os mercados financeiros da Europa operam em clima de cautela nesta terça-feira (8), divididos entre o alívio pontual nos futuros de ações e o alerta vermelho com a trajetória dos juros na Zona do Euro. A apenas nove dias da última reunião de política monetária de 2026 do Banco Central Europeu (BCE), marcada para 17 de dezembro, investidores já precificam uma probabilidade de 98,0% de uma nova elevação de 0,25 ponto percentual na taxa de depósito da instituição — o que levará os juros básicos do bloco dos atuais 2,50% para 2,75% ao ano.',
+          'Caso confirmada, será a terceira alta consecutiva promovida pela autoridade monetária europeia desde junho deste ano, reflexo direto da persistência da inflação ao consumidor na região, que voltou a atingir o patamar de 4,0%, e dos alertas recentes de dirigentes do conselho sobre riscos energéticos e geopolíticos.',
+          '## Raio-X dos mercados europeus hoje (08/12/2026)',
+          'Após o índice pan-europeu STOXX 600 interromper uma sequência de duas semanas de ganhos na sessão anterior — pressionado pela realização no setor de tecnologia e pelo tombo de 18,5% da fabricante dinamarquesa de turbinas eólicas Vestas —, os mercados do continente ensaiam recuperação moderada enquanto digerem dados da produção industrial alemã e balanços corporativos como o da Thyssenkrupp:',
+          '• Taxa de Depósito do BCE (Atual / Projeção) — 2,50% → 2,75% a.a.: Mercado embute 98% de chance de alta de 25 pontos-base em 17/12.',
+          '• Euro Comercial (EUR/BRL) — R$ 6,27 (+1,38%): Avança ante o Real com o reforço da expectativa de juros mais altos na Europa.',
+          '• Euro / Dólar (EUR/USD) — US$ 1,0825 – 1,0870: Moeda europeia ganha suporte com o aperto monetário do BCE e recuo técnico do dólar.',
+          '• STOXX 600 (Pan-Europeu) — Futuro +0,40%: Busca recuperação após recuo de 0,22% a 0,30% no encerramento anterior.',
+          '• DAX (Frankfurt) — Futuro +0,40%: Investidores avaliam produção industrial da Alemanha e juros futuros europeus.',
+          '• CAC 40 (Paris) & FTSE 100 (Londres) — +0,49% / +0,23% (ref.): Operam com viés de cautela à espera das decisões do Fed (amanhã) e do BCE (dia 17).',
+          '• Juros Reais / Títulos 30 Anos (Europa) — 3,92% a.a.: Leilão recente de dívida de longo prazo atraiu demanda sólida e aliviou 6 bps na ponta longa.',
+          '## Discurso firme em Frankfurt e efeito dominó nos bancos centrais',
+          'O endurecimento das apostas ganhou combustível novo após declarações recentes de integrantes do Conselho do BCE. No fim de semana, o dirigente Emmanuel Moulin afirmou que mais uma alta moderada de juros em dezembro é "provavelmente necessária" para ancorar as expectativas de preços. Na mesma linha, o dirigente espanhol Pablo Hernández de Cos alertou que choques prolongados nos custos de energia podem alimentar pressões inflacionárias mais amplas em toda a Zona do Euro, exigindo vigilância redobrada sobre a soberania monetária do bloco.',
+          'O movimento não se restringe à Zona do Euro. Na mesma semana da decisão de Frankfurt (17/12), o mercado também projeta elevações de 0,25 ponto percentual pelo Banco da Inglaterra (BoE), com 80,1% de probabilidade, e pelo Banco do Japão (BoJ) no dia 18, com 88,0% de chance — consolidando um fim de ano de aperto sincronizado entre as principais economias desenvolvidas.',
+          '## Análise DinhEuro: o que a alta de juros do BCE muda para o Euro no Brasil?',
+          'Para o público brasileiro que acompanha o câmbio, remessas internacionais e comércio exterior com o bloco europeu, a postura firme do Banco Central Europeu traz um recado claro: o Euro tende a encontrar piso de sustentação mais elevado neste encerramento de 2026.',
+          'Quando o BCE eleva sua taxa básica para 2,75% ao ano enquanto sinaliza novas altas possíveis para o primeiro trimestre de 2027 (onde os contratos futuros já atribuem quase 50% de chance de a taxa atingir 3,00% até março), aumenta a remuneração dos ativos denominados em Euro. Esse diferencial atrai capital institucional de volta para a moeda europeia, explica a recuperação do par EUR/USD acima de 1,08 e impulsiona o Euro Comercial no Brasil para a faixa de R$ 6,27.',
+          'Para quem possui compromissos financeiros na Europa, importa insumos ou planeja viagens ao continente no início de 2027, o período entre a decisão do Federal Reserve nesta quarta-feira (9) e o anúncio do BCE no dia 17 de dezembro exige acompanhamento diário das cotações diante da elevada sensibilidade do câmbio aos comunicados oficiais.',
+        ],
+      },
+      en: {
+        tag: 'ECB, Europe & FX',
+        title:
+          'European Equities Trade on Alert Over Expected ECB Rate Hike, Lifting the Euro to R$ 6.27',
+        summary:
+          'Markets price a 98% chance that the European Central Bank will lift its deposit rate to 2.75% next week; with 4% Eurozone inflation and hawkish remarks in Frankfurt, the single currency gains ground against the real.',
+        dateAuthor: 'Dec 08, 2026 • DinhEuro Editorial',
+        source:
+          'European Central Bank (ECB), European equity markets, and Central Bank of Brazil',
+        readingTime: '5 min read',
+        keywords: [
+          'european stocks ecb deposit rate 2 75 eur brl 6 27',
+          'stoxx 600 dax cac 40 ftse 100 vestas thyssenkrupp',
+          'emmanuel moulin pablo hernandez de cos eurozone inflation 4 percent',
+          'eur usd 1 0825 1 0870 european 30 year yield 3 92',
+          'boe 80 1 boj 88 synchronized tightening december 2026',
+        ],
+        imageAlt:
+          'European Central Bank headquarters in Frankfurt at dusk with the European Union flag and official DinhEuro emblem',
+        fullContent: [
+          'European financial markets are trading cautiously this Tuesday (December 8), torn between modest relief in equity futures and heightened vigilance over Eurozone interest rates. Just nine days ahead of the European Central Bank’s (ECB) final 2026 monetary-policy meeting on December 17, investors are pricing a 98.0% probability of another 0.25-percentage-point increase in the deposit facility rate—raising the bloc’s benchmark from 2.50% to 2.75% per year.',
+          'If confirmed, it will mark the third consecutive rate increase delivered by the European monetary authority since June, reflecting persistent 4.0% consumer inflation across the currency union alongside recent Governing Council warnings over energy and geopolitical risks.',
+          '## European Market Snapshot Today (Dec 08, 2026)',
+          'After the pan-European STOXX 600 snapped a two-week winning streak in the prior session—weighed down by technology profit-taking and an 18.5% plunge in Danish wind-turbine maker Vestas—continental markets attempted a modest rebound while digesting German industrial-output figures and earnings including Thyssenkrupp:',
+          '• ECB Deposit Rate (Current / Projected) — 2.50% → 2.75% p.a.: Markets price a 98% probability of a 25 bps hike on Dec 17.',
+          '• Commercial Euro (EUR/BRL) — R$ 6.27 (+1.38%): Advances against the real on expectations of firmer European rates.',
+          '• Euro / U.S. Dollar (EUR/USD) — US$ 1.0825 – 1.0870: Single currency gains support from ECB tightening and technical dollar pullback.',
+          '• STOXX 600 (Pan-European) — Futures +0.40%: Seeks recovery after sliding 0.22% to 0.30% at the prior close.',
+          '• DAX (Frankfurt) — Futures +0.40%: Investors weigh German industrial production and European rate futures.',
+          '• CAC 40 (Paris) & FTSE 100 (London) — +0.49% / +0.23% (ref.): Trade cautiously ahead of Fed (tomorrow) and ECB (Dec 17) rate decisions.',
+          '• European 30-Year Long Yields — 3.92% p.a.: Recent long-dated debt auction drew solid demand and eased yields by 6 bps at the long end.',
+          '## Hawkish Signals in Frankfurt and Global Central Bank Domino Effect',
+          'Tightening bets gained fresh fuel following weekend remarks from ECB Governing Council officials. Policymaker Emmanuel Moulin stated that another moderate rate increase in December is "probably necessary" to anchor price expectations. Echoing that stance, Spanish policymaker Pablo Hernández de Cos warned that prolonged energy-cost shocks could feed broader inflationary pressures across the Eurozone, requiring heightened vigilance over the bloc’s monetary credibility.',
+          'The trend extends beyond the Eurozone. During the same week as Frankfurt’s December 17 decision, markets also price 0.25-percentage-point hikes from the Bank of England (BoE) at 80.1% odds and from the Bank of Japan (BoJ) on December 18 at 88.0%—cementing a synchronized year-end tightening cycle across major advanced economies.',
+          '## DinhEuro Analysis: What an ECB Hike Means for the Euro in Brazil',
+          'For Brazilian readers tracking exchange rates, international remittances, and bilateral trade with Europe, the European Central Bank’s firm posture sends a clear signal: the Euro is likely to find a higher support floor heading into year-end 2026.',
+          'As the ECB lifts its benchmark rate to 2.75% while signaling potential further hikes in the first quarter of 2027—where futures already price nearly 50% odds of 3.00% by March—yield compensation on Euro-denominated assets rises. That differential draws institutional capital back toward the European currency, underpins EUR/USD above 1.08, and lifts Brazil’s Commercial Euro toward R$ 6.27.',
+          'For anyone holding European financial commitments, importing industrial inputs, or planning early-2027 trips to Europe, the stretch between Wednesday’s Federal Reserve decision (Dec 9) and the ECB’s December 17 announcement warrants close daily monitoring amid acute FX sensitivity to official policy guidance.',
+        ],
+      },
+      es: {
+        tag: 'BCE, Europa y Divisas',
+        title:
+          'Las bolsas europeas operan en alerta por apuesta de nueva alza de tasas del BCE y llevan el Euro a R$ 6,27',
+        summary:
+          'El mercado asigna un 98% de probabilidad a que el Banco Central Europeo suba su tasa básica al 2,75% anual la próxima semana; con una inflación del 4% en la Eurozona y mensajes firmes desde Fráncfort, el euro gana tracción frente al real.',
+        dateAuthor: '08/12/2026 • Redacción DinhEuro',
+        source:
+          'Banco Central Europeo (BCE), mercados financieros europeos y Banco Central de Brasil',
+        readingTime: '5 min',
+        keywords: [
+          'bolsas europeas bce tasa deposito 2 75 euro 6 27',
+          'stoxx 600 dax cac 40 ftse 100 vestas thyssenkrupp',
+          'emmanuel moulin pablo hernandez de cos inflacion 4 por ciento',
+          'eur usd 1 0825 1 0870 bonos 30 anos 3 92',
+          'boe 80 1 boj 88 ajuste sincronizado diciembre 2026',
+        ],
+        imageAlt:
+          'Sede del Banco Central Europeo en Fráncfort al anochecer con la bandera de la Unión Europea y el logotipo oficial de DinhEuro',
+        fullContent: [
+          'Los mercados financieros de Europa operan en clima de cautela este martes (8), divididos entre el alivio puntual en los futuros bursátiles y la alerta por la trayectoria de las tasas en la Zona del Euro. A solo nueve días de la última reunión de política monetaria de 2026 del Banco Central Europeo (BCE), prevista para el 17 de diciembre, los inversores descuentan una probabilidad del 98,0% de una nueva subida de 0,25 puntos porcentuales en la tasa de depósito, elevándola del 2,50% al 2,75% anual.',
+          'De confirmarse, será la tercera alza consecutiva aplicada por la autoridad monetaria europea desde junio de este año, reflejo directo de la persistencia de la inflación al consumidor en el bloque, que volvió al 4,0%, y de las recientes advertencias de miembros del consejo sobre riesgos energéticos y geopolíticos.',
+          '## Radiografía de los mercados europeos hoy (08/12/2026)',
+          'Después de que el índice paneuropeo STOXX 600 interrumpiera una racha de dos semanas de ganancias en la jornada previa —presionado por la toma de beneficios en tecnología y el desplome del 18,5% del fabricante danés de turbinas eólicas Vestas—, las plazas del continente ensayan una recuperación moderada mientras asimilan la producción industrial alemana y resultados como los de Thyssenkrupp:',
+          '• Tasa de Depósito del BCE (Actual / Proyección) — 2,50% → 2,75% anual: El mercado descuenta un 98% de probabilidad de alza de 25 puntos básicos el 17/12.',
+          '• Euro Comercial (EUR/BRL) — R$ 6,27 (+1,38%): Avanza frente al real impulsado por la expectativa de tasas más altas en Europa.',
+          '• Euro / Dólar (EUR/USD) — US$ 1,0825 – 1,0870: La moneda única gana soporte con el endurecimiento del BCE y retroceso técnico del dólar.',
+          '• STOXX 600 (Paneuropeo) — Futuro +0,40%: Busca recuperarse tras ceder entre 0,22% y 0,30% en el cierre anterior.',
+          '• DAX (Fráncfort) — Futuro +0,40%: Los inversores evalúan la producción industrial de Alemania y los futuros de tasas europeas.',
+          '• CAC 40 (París) y FTSE 100 (Londres) — +0,49% / +0,23% (ref.): Operan con cautela a la espera de la Fed (mañana) y del BCE (día 17).',
+          '• Bonos Europeos a 30 Años — 3,92% anual: Una reciente subasta de deuda de largo plazo atrajo demanda sólida y alivió 6 puntos básicos en el tramo largo.',
+          '## Discurso firme en Fráncfort y efecto dominó en los bancos centrales',
+          'El endurecimiento de las apuestas sumó nuevo impulso tras recientes declaraciones de integrantes del Consejo del BCE. Durante el fin de semana, Emmanuel Moulin afirmó que otra subida moderada en diciembre es "probablemente necesaria" para anclar las expectativas de precios. En la misma línea, el español Pablo Hernández de Cos advirtió que choques prolongados en los costos energéticos pueden alimentar presiones inflacionarias más amplias en toda la Eurozona, exigiendo vigilancia sobre la soberanía monetaria del bloque.',
+          'El movimiento no se limita a la Zona del Euro. En la misma semana de la decisión de Fráncfort (17/12), el mercado también descuenta alzas de 0,25 puntos porcentuales del Banco de Inglaterra (BoE), con un 80,1% de probabilidad, y del Banco de Japón (BoJ) el día 18, con un 88,0%, consolidando un cierre de año de ajuste sincronizado entre las principales economías desarrolladas.',
+          '## Análisis DinhEuro: qué cambia la subida del BCE para el Euro en Brasil',
+          'Para el público brasileño que sigue el tipo de cambio, las remesas internacionales y el comercio exterior con Europa, la postura firme del Banco Central Europeo envía una señal clara: el Euro tiende a consolidar un piso más elevado en este cierre de 2026.',
+          'Cuando el BCE eleva su tasa básica al 2,75% anual y deja abierta la puerta a nuevas alzas en el primer trimestre de 2027 —donde los futuros ya asignan casi un 50% de probabilidad a alcanzar el 3,00% en marzo—, aumenta la remuneración de los activos denominados en euros. Ese diferencial atrae capital institucional, respalda al par EUR/USD por encima de 1,08 e impulsa el Euro Comercial en Brasil hasta R$ 6,27.',
+          'Para quienes tienen compromisos financieros en Europa, importan insumos o planifican viajes a comienzos de 2027, el tramo entre la decisión de la Reserva Federal este miércoles (9) y el anuncio del BCE el 17 de diciembre requiere seguimiento diario ante la alta sensibilidad cambiaria.',
+        ],
+      },
+    },
+  },
+  {
     id: 'wall-street-espera-alta-juros-pressiona-dolar-euro-fed-2026',
     isoDate: '2026-12-08',
     imageUrl: '/assets/aistudio/image_531f10a4.png',
