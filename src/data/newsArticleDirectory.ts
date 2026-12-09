@@ -126,7 +126,7 @@ function detectTopicBucket(article: PublishedNewsArticle): TopicBucket {
   if (id.includes('trabuco') || id.includes('pacote-fiscal') || id.includes('pec-ajuste-fiscal')) {
     return 'fiscal_ministry';
   }
-  if (id.includes('tarifas') || id.includes('salvaguardas') || id.includes('terras-raras') || id.includes('tec-mercosul')) {
+  if (id.includes('tarifas') || id.includes('salvaguardas') || id.includes('terras-raras') || id.includes('tec-mercosul') || id.includes('diversify-eu')) {
     return 'trade_tariffs';
   }
   if (

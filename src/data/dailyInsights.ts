@@ -60,6 +60,94 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'giro-europa-bolsas-cautela-monetaria-diversify-eu-melrose-nexans-2026',
+    isoDate: '2026-12-09',
+    imageUrl: '/assets/aistudio/image_fd0a1161.png',
+    translations: {
+      pt: {
+        tag: 'Europa, Indústria & Comércio',
+        title:
+          'Giro Europa: Bolsas avançam sob cautela monetária enquanto Bruxelas mira a China e fusões agitam o setor industrial',
+        summary:
+          'Índice pan-europeu STOXX 600 sobe cerca de 0,4% antes das decisões de juros do Fed e do BCE; Comissão Europeia lança o pacote Diversify EU para reduzir dependência comercial de Pequim, enquanto Melrose Industries dispara mais de 20% e Nexans tomba na bolsa de Paris.',
+        dateAuthor: '09/12/2026 • Redação DinhEuro',
+        source:
+          'Mercados financeiros europeus, Comissão Europeia e comunicados corporativos',
+        readingTime: '5 min',
+        keywords: [
+          'giro europa stoxx 600 fed bce dezembro 2026',
+          'diversify eu bruxelas china interruptor emergencia tarifas',
+          'melrose industries advent bain capital 8 79 bilhoes',
+          'nexans viakable 4 4 bilhoes emissao acoes paris',
+          'setor industrial defesa bancos viagens europa',
+        ],
+        imageAlt:
+          'Mesa de operações financeiras europeia em edifício envidraçado com vista panorâmica para o centro financeiro de Frankfurt',
+        fullContent: [
+          'Os mercados acionários da Europa operam em terreno positivo nesta quarta-feira (9), com o STOXX 600 avançando cerca de 0,4% apoiado por defesa, bancos e viagens, em clima de prudência antes das decisões do Federal Reserve e do Banco Central Europeu (BCE).',
+          '## Bruxelas endurece defesa comercial com o pacote Diversify EU',
+          'A Comissão Europeia lançou o pacote Diversify EU com um mecanismo de reação rápida ("interruptor de emergência") que permite impor tarifas, cotas ou barreiras de importação contra a China sem aval prévio dos Estados-membros.',
+          '## Movimentações corporativas: extremos opostos entre Londres e Paris',
+          'A britânica Melrose Industries saltou mais de 20% após proposta condicional de £ 8,79 bilhões liderada por Advent International e Bain Capital, enquanto a francesa Nexans recuou mais de 20% em Paris após anunciar a compra da mexicana Viakable por US$ 4,4 bilhões com emissão de cerca de € 2,1 bilhões em novas ações.',
+        ],
+      },
+      en: {
+        tag: 'Europe, Industry & Trade',
+        title:
+          'Europe Wrap: Equities Edge Higher Amid Rate Caution as Brussels Targets China and M&A Shakes Industrials',
+        summary:
+          'Pan-European STOXX 600 climbs roughly 0.4% ahead of Fed and ECB rate decisions; European Commission unveils the Diversify EU package to cut trade reliance on Beijing, while Melrose Industries surges over 20% and Nexans slides in Paris.',
+        dateAuthor: 'Dec 09, 2026 • DinhEuro Editorial',
+        source:
+          'European equity markets, European Commission, and corporate filings',
+        readingTime: '5 min',
+        keywords: [
+          'europe markets stoxx 600 fed ecb december 2026',
+          'diversify eu brussels china emergency switch tariffs',
+          'melrose industries advent bain capital 8 79 billion',
+          'nexans viakable 4 4 billion share issuance paris',
+          'european defense banks travel industrial stocks',
+        ],
+        imageAlt:
+          'European financial trading floor inside a glass tower overlooking the Frankfurt financial district skyline',
+        fullContent: [
+          'European equities traded higher on Wednesday (December 9), with the pan-European STOXX 600 up roughly 0.4% on gains across defense, banks, and travel amid measured caution ahead of monetary-policy decisions by the Federal Reserve and the European Central Bank (ECB).',
+          '## Brussels Tightens Trade Defense With Diversify EU',
+          'The European Commission unveiled its Diversify EU economic security package featuring an "emergency switch" mechanism enabling Brussels to impose tariffs, quotas, or import barriers rapidly to counter Chinese trade dependencies without prior member-state approval.',
+          '## Corporate Moves: Opposite Extremes Between London and Paris',
+          'UK-based Melrose Industries jumped more than 20% on a conditional £8.79 billion takeover proposal from Advent International and Bain Capital, whereas French cable maker Nexans slumped over 20% in Paris after unveiling a US$ 4.4 billion acquisition of Mexico’s Viakable backed by roughly €2.1 billion in new equity.',
+        ],
+      },
+      es: {
+        tag: 'Europa, Industria y Comercio',
+        title:
+          'Giro Europa: Bolsas avanzan bajo cautela monetaria mientras Bruselas apunta a China y fusiones agitan al sector industrial',
+        summary:
+          'El índice paneuropeo STOXX 600 sube cerca de 0,4% antes de las decisiones de tasas de la Fed y del BCE; la Comisión Europea lanza el paquete Diversify EU para reducir la dependencia comercial de Pekín, mientras Melrose Industries se dispara más de 20% y Nexans cae en París.',
+        dateAuthor: '09/12/2026 • Redacción DinhEuro',
+        source:
+          'Mercados financieros europeos, Comisión Europea y comunicados corporativos',
+        readingTime: '5 min',
+        keywords: [
+          'giro europa stoxx 600 fed bce diciembre 2026',
+          'diversify eu bruselas china interruptor emergencia aranceles',
+          'melrose industries advent bain capital 8 79 mil millones',
+          'nexans viakable 4 4 mil millones emision acciones paris',
+          'sector industrial defensa bancos viajes europa',
+        ],
+        imageAlt:
+          'Sala de operaciones financieras europea en un edificio acristalado con vista panorámica al distrito financiero de Fráncfort',
+        fullContent: [
+          'Las bolsas europeas operan al alza este miércoles (9), con el STOXX 600 avanzando cerca de un 0,4% impulsado por defensa, bancos y viajes, en un clima de prudencia previo a las decisiones de la Reserva Federal y del Banco Central Europeo (BCE).',
+          '## Bruselas endurece su defensa comercial con Diversify EU',
+          'La Comisión Europea presentó el paquete Diversify EU con un mecanismo de reacción rápida ("interruptor de emergencia") que faculta a Bruselas para aplicar aranceles, cuotas o barreras de importación frente a China sin aval previo de los Estados miembros.',
+          '## Movimientos corporativos opuestos entre Londres y París',
+          'La británica Melrose Industries se disparó más de un 20% tras una oferta condicional de £8.790 millones de Advent International y Bain Capital, mientras que la francesa Nexans se desplomó más de un 20% en París al anunciar la compra de la mexicana Viakable por US$ 4.400 millones con emisión de €2.100 millones en nuevas acciones.',
+        ],
+      },
+    },
+  },
+  {
     id: 'fed-decide-juros-pressao-casa-branca-alta-2026',
     isoDate: '2026-12-09',
     imageUrl: '/assets/aistudio/image_ed38d41e.png',

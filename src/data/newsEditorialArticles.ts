@@ -13,6 +13,113 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'giro-europa-bolsas-cautela-monetaria-diversify-eu-melrose-nexans-2026',
+    isoDate: '2026-12-09',
+    imageUrl: '/assets/aistudio/image_fd0a1161.png',
+    categories: ['Mercados & B3', 'Macro & Bancos Centrais', 'Política & Fiscal'],
+    translations: {
+      pt: {
+        tag: 'Europa, Indústria & Comércio',
+        title:
+          'Giro Europa: Bolsas avançam sob cautela monetária enquanto Bruxelas mira a China e fusões agitam o setor industrial',
+        summary:
+          'Índice pan-europeu STOXX 600 sobe cerca de 0,4% antes das decisões de juros do Fed e do BCE; Comissão Europeia lança o pacote Diversify EU para reduzir dependência comercial de Pequim, enquanto Melrose Industries dispara mais de 20% e Nexans tomba na bolsa de Paris.',
+        dateAuthor: '09/12/2026 • Redação DinhEuro',
+        source:
+          'Mercados financeiros europeus, Comissão Europeia e comunicados corporativos',
+        readingTime: '5 min',
+        keywords: [
+          'giro europa stoxx 600 fed bce dezembro 2026',
+          'diversify eu bruxelas china interruptor emergencia tarifas',
+          'melrose industries advent bain capital 8 79 bilhoes',
+          'nexans viakable 4 4 bilhoes emissao acoes paris',
+          'setor industrial defesa bancos viagens europa',
+        ],
+        imageAlt:
+          'Mesa de operações financeiras europeia em edifício envidraçado com vista panorâmica para o centro financeiro de Frankfurt',
+        fullContent: [
+          'Os mercados acionários da Europa operam em terreno positivo nesta quarta-feira (9), combinando ganhos moderados nos índices de referência com movimentações corporativas de forte impacto e uma nova ofensiva regulatória em Bruxelas. O índice pan-europeu STOXX 600 registra alta de aproximadamente 0,4%, sustentado pelo desempenho favorável dos segmentos de defesa, bancos e viagens, mesmo diante do compasso de espera que antecede as próximas decisões de política monetária nas duas margens do Atlântico.',
+          'O clima nas mesas de operação do continente é de prudência calculada. De um lado, os investidores monitoram o anúncio do Federal Reserve (Fed) dos Estados Unidos, cujo veredito sobre os juros serve de baliza para o custo global do financiamento e para o fluxo de capitais internacionais. De outro, o mercado europeu já trabalha com a precificação de uma elevação na taxa básica pelo Banco Central Europeu (BCE) em sua reunião deste mês de dezembro, reflexo da persistência das pressões inflacionárias na Zona do Euro.',
+          '## Bruxelas endurece defesa comercial com o pacote Diversify EU',
+          'No campo geopolítico e regulatório, a Comissão Europeia apresentou o pacote de segurança econômica Diversify EU, desenhado para conter vulnerabilidades estratégicas e diminuir a dependência do bloco em relação à China. O eixo central da iniciativa é um mecanismo de reação rápida apelidado de "interruptor de emergência", que confere a Bruxelas autonomia para aplicar tarifas, cotas ou barreiras de importação de maneira imediata, dispensando o aval prévio dos Estados-membros.',
+          'Com a medida, a União Europeia busca resguardar sua base industrial contra práticas comerciais consideradas desleais e encolher o déficit na balança bilateral com Pequim. Analistas em Frankfurt e Bruxelas avaliam que a criação desse instrumento fortalece o poder de barganha europeu em cadeias críticas — como energia limpa, insumos industriais e tecnologia — ao mesmo tempo em que sinaliza maior rigor protecionista para exportadores asiáticos em 2027.',
+          '## Movimentações corporativas: extremos opostos entre Londres e Paris',
+          'Enquanto os índices gerais avançam de forma contida, o noticiário de fusões e aquisições provoca oscilações expressivas em papéis individuais do setor industrial europeu:',
+          '• Disparada da Melrose Industries (£ 8,79 bilhões): As ações do grupo industrial britânico saltaram mais de 20% após a confirmação de uma proposta condicional de aquisição apresentada por um consórcio liderado pelas gestoras Advent International e Bain Capital. Segundo o conselho de administração da companhia, há disposição para recomendar a oferta em dinheiro caso os termos sejam formalizados até o início de janeiro — desempenho que colocou a empresa na liderança dos ganhos dos segmentos industrial e de defesa na Europa.',
+          '• Tombo da Nexans em Paris (US$ 4,4 bilhões): Na direção oposta, os papéis da fabricante francesa de cabos recuaram mais de 20% na bolsa de Paris depois de a companhia anunciar a compra da mexicana Viakable, avaliada em US$ 4,4 bilhões (valor de empresa). Embora o negócio amplie a presença da Nexans na América do Norte, o mercado penalizou o desenho financeiro da operação, que prevê o aumento do endividamento e a emissão de aproximadamente € 2,1 bilhões em novas ações, elevando o risco de diluição para os atuais acionistas.',
+          '## O que fica no radar do mercado europeu',
+          'Com a conjunção entre política monetária restritiva, endurecimento comercial da União Europeia e reestruturações bilionárias na indústria, o pregão desta quarta-feira evidencia um ambiente de alta seletividade no continente. Gestores institucionais seguem priorizando empresas com balanços sólidos, geração previsível de caixa e baixa dependência de financiamento caro, mantendo o apetite por risco condicionado tanto às sinalizações dos bancos centrais quanto à disciplina financeira das companhias abertas.',
+        ],
+      },
+      en: {
+        tag: 'Europe, Industry & Trade',
+        title:
+          'Europe Wrap: Equities Edge Higher Amid Rate Caution as Brussels Targets China and M&A Shakes Industrials',
+        summary:
+          'Pan-European STOXX 600 climbs roughly 0.4% ahead of Fed and ECB rate decisions; European Commission unveils the Diversify EU package to cut trade reliance on Beijing, while Melrose Industries surges over 20% and Nexans slides in Paris.',
+        dateAuthor: 'Dec 09, 2026 • DinhEuro Editorial',
+        source:
+          'European equity markets, European Commission, and corporate filings',
+        readingTime: '5 min read',
+        keywords: [
+          'europe markets stoxx 600 fed ecb december 2026',
+          'diversify eu brussels china emergency switch tariffs',
+          'melrose industries advent bain capital 8 79 billion',
+          'nexans viakable 4 4 billion share issuance paris',
+          'european defense banks travel industrial stocks',
+        ],
+        imageAlt:
+          'European financial trading floor inside a glass tower overlooking the Frankfurt financial district skyline',
+        fullContent: [
+          'European equity markets are trading in positive territory this Wednesday (December 9), pairing moderate gains across benchmark indices with high-impact corporate dealmaking and a new regulatory push in Brussels. The pan-European STOXX 600 index rose approximately 0.4%, supported by solid advances in defense, banking, and travel stocks despite a wait-and-see mood ahead of key monetary-policy decisions on both sides of the Atlantic.',
+          'The mood across continental trading desks remains one of calculated caution. On one side, investors are closely tracking today’s Federal Reserve (Fed) rate announcement in the United States, whose policy path serves as a global anchor for financing costs and cross-border capital flows. On the other, European markets are already pricing in an interest-rate hike by the European Central Bank (ECB) later this month amid persistent inflation pressures across the Eurozone.',
+          '## Brussels Tightens Trade Defense With the Diversify EU Package',
+          'On the geopolitical and regulatory front, the European Commission unveiled its Diversify EU economic-security package, designed to curb strategic vulnerabilities and reduce the bloc’s commercial dependence on China. At the core of the initiative sits a fast-track trade defense tool dubbed the "emergency switch," empowering Brussels to impose tariffs, quotas, or import restrictions immediately without requiring prior sign-off from individual member states.',
+          'Through the measure, the European Union aims to shield its industrial base from trade practices deemed unfair while narrowing its bilateral trade deficit with Beijing. Strategists in Frankfurt and Brussels note that the instrument strengthens European leverage across critical supply chains—including clean energy, industrial inputs, and advanced manufacturing—while signaling stiffer trade-defense enforcement for Asian exporters heading into 2027.',
+          '## Corporate Dealmaking: Opposite Extremes Between London and Paris',
+          'While broad regional benchmarks posted measured gains, mergers-and-acquisitions headlines triggered dramatic swings in individual European industrial shares:',
+          '• Melrose Industries Surges (£8.79 billion): Shares in the UK industrial group jumped more than 20% after confirming a conditional takeover proposal from a consortium led by private-equity firms Advent International and Bain Capital. The company’s board indicated it is prepared to recommend the all-cash offer should formal terms be finalized by early January, placing Melrose at the top of European industrial and defense gainers.',
+          '• Nexans Tumbles in Paris (US$ 4.4 billion): In the opposite direction, shares in the French cable manufacturer dropped over 20% on the Paris bourse after announcing the US$ 4.4 billion enterprise-value acquisition of Mexican rival Viakable. Although the transaction expands Nexans’ North American footprint, investors penalized its financing structure, which combines higher leverage with roughly €2.1 billion in new equity issuance—raising dilution concerns for existing shareholders.',
+          '## What Remains on the European Market Radar',
+          'Taken together, restrictive monetary policy, tougher EU trade-defense rules, and multibillion-euro industrial restructuring underscore an increasingly selective market environment across Europe. Institutional portfolio managers continue to favor balance-sheet resilience, predictable cash generation, and disciplined capital allocation, leaving risk appetite tightly tethered to central-bank guidance and corporate financial execution.',
+        ],
+      },
+      es: {
+        tag: 'Europa, Industria y Comercio',
+        title:
+          'Giro Europa: Bolsas avanzan bajo cautela monetaria mientras Bruselas apunta a China y fusiones agitan al sector industrial',
+        summary:
+          'El índice paneuropeo STOXX 600 sube cerca de 0,4% antes de las decisiones de tasas de la Fed y del BCE; la Comisión Europea lanza el paquete Diversify EU para reducir la dependencia comercial de Pekín, mientras Melrose Industries se dispara más de 20% y Nexans cae en París.',
+        dateAuthor: '09/12/2026 • Redacción DinhEuro',
+        source:
+          'Mercados financieros europeos, Comisión Europea y comunicados corporativos',
+        readingTime: '5 min',
+        keywords: [
+          'giro europa stoxx 600 fed bce diciembre 2026',
+          'diversify eu bruselas china interruptor emergencia aranceles',
+          'melrose industries advent bain capital 8 79 mil millones',
+          'nexans viakable 4 4 mil millones emision acciones paris',
+          'sector industrial defensa bancos viajes europa',
+        ],
+        imageAlt:
+          'Sala de operaciones financieras europea en un edificio acristalado con vista panorámica al distrito financiero de Fráncfort',
+        fullContent: [
+          'Los mercados bursátiles de Europa operan en terreno positivo este miércoles (9), combinando avances moderados en los índices de referencia con movimientos corporativos de alto impacto y una nueva ofensiva regulatoria en Bruselas. El índice paneuropeo STOXX 600 registra una subida cercana al 0,4%, respaldado por el buen desempeño de defensa, banca y viajes, incluso en medio de la espera previa a las decisiones monetarias a ambos lados del Atlántico.',
+          'El clima en las mesas de operación del continente es de prudencia calculada. Por un lado, los inversores siguen de cerca el anuncio de la Reserva Federal (Fed) de Estados Unidos, cuya decisión sirve de referencia global para el costo del financiamiento y los flujos de capital. Por otro, el mercado europeo ya descuenta una subida de tasas del Banco Central Europeo (BCE) en su reunión de este mes de diciembre ante la persistencia inflacionaria en la Zona del Euro.',
+          '## Bruselas endurece la defensa comercial con el paquete Diversify EU',
+          'En el plano geopolítico y regulatorio, la Comisión Europea presentó el paquete de seguridad económica Diversify EU, diseñado para contener vulnerabilidades estratégicas y reducir la dependencia comercial del bloque respecto a China. El eje central de la iniciativa es un mecanismo de reacción rápida apodado "interruptor de emergencia", que otorga a Bruselas autonomía para aplicar aranceles, cuotas o barreras de importación de forma inmediata sin aval previo de los Estados miembros.',
+          'Con esta medida, la Unión Europea busca proteger su base industrial frente a prácticas consideradas desleales y reducir el déficit comercial bilateral con Pekín. Analistas en Fráncfort y Bruselas destacan que el instrumento refuerza la capacidad negociadora europea en cadenas estratégicas —como energía limpia e insumos industriales— y anticipa un marco comercial más estricto para los exportadores asiáticos en 2027.',
+          '## Movimientos corporativos: extremos opuestos entre Londres y París',
+          'Mientras los índices generales avanzan con moderación, las noticias de fusiones y adquisiciones generan fuertes oscilaciones en valores industriales:',
+          '• Disparo de Melrose Industries (£8.790 millones): Las acciones del grupo industrial británico saltaron más de un 20% tras confirmarse una propuesta condicional de adquisición presentada por un consorcio liderado por Advent International y Bain Capital. El consejo de administración mostró disposición a recomendar la oferta en efectivo si se formaliza antes de comienzos de enero, impulsando al grupo a liderar las alzas industriales y de defensa en Europa.',
+          '• Desplome de Nexans en París (US$ 4.400 millones): En sentido opuesto, los títulos del fabricante francés de cables cayeron más de un 20% en la bolsa de París tras anunciar la compra de la mexicana Viakable por US$ 4.400 millones (valor de empresa). Aunque la operación amplía su presencia en Norteamérica, el mercado castigó el diseño financiero, que combina mayor endeudamiento con una emisión aproximada de €2.100 millones en nuevas acciones, elevando el riesgo de dilución.',
+          '## Qué queda en el radar del mercado europeo',
+          'Con la confluencia de política monetaria restrictiva, endurecimiento comercial de la Unión Europea y reestructuraciones multimillonarias en la industria, la jornada confirma un escenario de elevada selectividad en el continente, donde el apetito por riesgo sigue condicionado tanto a las señales de los bancos centrales como a la disciplina financiera corporativa.',
+        ],
+      },
+    },
+  },
+  {
     id: 'fed-decide-juros-pressao-casa-branca-alta-2026',
     isoDate: '2026-12-09',
     imageUrl: '/assets/aistudio/image_ed38d41e.png',
