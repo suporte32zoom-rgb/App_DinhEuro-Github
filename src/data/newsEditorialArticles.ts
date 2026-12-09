@@ -13,6 +13,116 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'fed-decide-juros-pressao-casa-branca-alta-2026',
+    isoDate: '2026-12-09',
+    imageUrl: '/assets/aistudio/image_ed38d41e.png',
+    categories: ['Macro & Bancos Centrais', 'Macro & Câmbio', 'Mercados & B3'],
+    translations: {
+      pt: {
+        tag: 'Bancos Centrais & EUA',
+        title:
+          'Sob pressão da Casa Branca, Fed decide juros hoje com mercado apostando em alta de 0,25 p.p. para conter inflação',
+        summary:
+          'Na última reunião do FOMC em 2026, autoridade monetária liderada por Kevin Warsh busca manter o controle sobre a inflação diante de cobranças públicas do presidente Donald Trump por cortes nas taxas; investidores aguardam novas projeções econômicas e sinais sobre os juros em 2027.',
+        dateAuthor: '09/12/2026 • Redação DinhEuro',
+        source:
+          'Federal Reserve (FOMC), Tesouro dos Estados Unidos e cobertura econômica de Nova York',
+        readingTime: '5 min',
+        keywords: [
+          'fed decide juros hoje kevin warsh donald trump 2026',
+          'fomc alta 0 25 ponto percentual inflacao eua',
+          'projecoes economicas 2027 treasuries dolar wall street',
+          'autonomia tecnica federal reserve casa branca',
+          'renda fixa eua politica monetaria dezembro 2026',
+        ],
+        imageAlt:
+          'Analistas em mesa de operações financeiras monitorando gráficos de mercados, cotações em tempo real e transmissão sobre a decisão do Federal Reserve',
+        fullContent: [
+          'O Comitê Federal de Mercado Aberto (FOMC, na sigla em inglês) do Federal Reserve anuncia nesta quarta-feira (9) sua última decisão de política monetária de 2026 no centro das atenções de Wall Street. O mercado financeiro norte-americano precifica amplamente uma alta de 0,25 ponto percentual nas taxas de juros, movimento com o qual o banco central dos Estados Unidos busca conter a inflação persistente e reancorar as expectativas de preços de médio prazo.',
+          'À frente da autoridade monetária, o presidente Kevin Warsh conduz a reunião sob forte escrutínio institucional e político. O presidente dos Estados Unidos, Donald Trump, vem fazendo críticas públicas à política restritiva de juros e pressionando por cortes nas taxas, criando um ambiente de tensão entre a Casa Branca e o banco central no encerramento do ano e elevando o peso simbólico do comunicado de hoje para a credibilidade monetária norte-americana.',
+          '## O que o mercado dos Estados Unidos observa hoje',
+          'Além da definição da taxa básica, os agentes financeiros norte-americanos concentram suas atenções em três pontos-chave do comunicado e dos eventos desta quarta-feira, que devem ditar o posicionamento das carteiras institucionais até o início do próximo trimestre:',
+          '• Ritmo dos juros em 2027: Investidores analisarão minuciosamente as projeções econômicas trimestrais divulgadas pelo FOMC para avaliar a trajetória esperada para a inflação, o crescimento dos EUA, o mercado de trabalho e a intensidade de eventuais novos apertos monetários ao longo do próximo ano.',
+          '• Coletiva de imprensa de Kevin Warsh: O discurso do presidente do Federal Reserve após a decisão será examinado palavra por palavra em busca de pistas sobre o grau de consenso dentro do comitê, eventuais dissidências nos votos e os critérios práticos adotados pelo colegiado para os próximos passos da política monetária.',
+          '• Autonomia técnica do banco central: Mesas de operação de renda fixa e ações em Nova York avaliam como o Fed equilibrará o mandato legal de estabilidade de preços e pleno emprego diante das cobranças diretas do Executivo por afrouxamento monetário.',
+          '## Impactos nos títulos do Tesouro e nos ativos norte-americanos',
+          'Com a perspectiva de aperto monetário confirmado e projeções mais conservadoras para 2027, os rendimentos dos títulos do Tesouro dos Estados Unidos (Treasuries) e o comportamento do Dólar no mercado doméstico e global permanecem extremamente sensíveis a qualquer sinalização mais dura (hawkish) na coletiva de Kevin Warsh.',
+          'Na prática, juros básicos mais elevados nos Estados Unidos encarecem o custo de financiamento corporativo, pressionam múltiplos de ações de crescimento em Nova York e reforçam a atratividade da renda fixa norte-americana em dólar. Esse reposicionamento costuma reduzir o apetite por risco em praças emergentes e influenciar diretamente a formação de preços nas mesas de câmbio internacionais.',
+          'Além dos efeitos imediatos sobre a curva de juros norte-americana, analistas destacam que a eventual manutenção de juros altos por mais tempo nos Estados Unidos amplia a competição global por liquidez. Fundos institucionais passam a exigir prêmios maiores para alocar recursos em ativos de maior risco fora do mercado norte-americano, enquanto companhias com dívidas indexadas ao dólar ajustam suas estratégias de proteção cambial e renegociação de passivos para o primeiro semestre de 2027.',
+          'Para investidores, gestores de tesouraria e quem acompanha as cotações de moedas, a combinação entre a leitura técnica do FOMC nesta tarde e a resposta das taxas futuras dos Treasuries definirá o humor de Wall Street e o ritmo do fluxo de capitais nesta reta final de 2026.',
+        ],
+      },
+      en: {
+        tag: 'Central Banks & US',
+        title:
+          'Under White House Pressure, Fed Decides Rates Today With Markets Pricing a 0.25 p.p. Hike to Curb Inflation',
+        summary:
+          'At the final FOMC meeting of 2026, the monetary authority led by Kevin Warsh seeks to keep inflation anchored despite public calls from President Donald Trump for rate cuts; investors await fresh economic projections and signals for 2027.',
+        dateAuthor: 'Dec 09, 2026 • DinhEuro Editorial',
+        source:
+          'Federal Reserve (FOMC), U.S. Department of the Treasury, and New York market coverage',
+        readingTime: '5 min read',
+        keywords: [
+          'fed rate decision today kevin warsh donald trump 2026',
+          'fomc 25 bps hike us inflation control',
+          'economic projections 2027 treasuries us dollar wall street',
+          'federal reserve independence white house pressure',
+          'us fixed income monetary policy december 2026',
+        ],
+        imageAlt:
+          'Financial analysts at a trading desk monitoring multi-screen market charts, real-time quotes, and live broadcast coverage of the Federal Reserve decision',
+        fullContent: [
+          'The Federal Open Market Committee (FOMC) of the Federal Reserve announces its final 2026 monetary-policy decision this Wednesday (December 9) at the very center of Wall Street’s attention. U.S. financial markets broadly price in a 0.25-percentage-point interest-rate hike as the central bank moves to contain persistent inflation and keep medium-term price expectations firmly anchored.',
+          'At the helm of the monetary authority, Chair Kevin Warsh presides over the meeting under intense institutional and political scrutiny. U.S. President Donald Trump has issued repeated public criticisms of restrictive monetary policy while pressing for lower interest rates, creating heightened friction between the White House and the central bank at year-end and amplifying the symbolic weight of today’s policy statement for U.S. monetary credibility.',
+          '## What U.S. Markets Are Watching Today',
+          'Beyond the benchmark rate decision itself, U.S. financial participants are focusing on three pivotal elements of Wednesday’s statement and events that will shape institutional positioning heading into early 2027:',
+          '• Pace of interest rates in 2027: Investors will closely dissect the quarterly Summary of Economic Projections released by the FOMC to gauge the expected path for inflation, U.S. GDP growth, labor-market resilience, and the scope for any additional tightening next year.',
+          '• Kevin Warsh’s press conference: The Fed Chair’s post-decision remarks will be parsed word for word for clues regarding the level of consensus inside the committee, potential voting dissents, and the concrete thresholds governing upcoming policy moves.',
+          '• Technical autonomy of the central bank: Fixed-income and equity trading desks in New York are evaluating how the Fed will uphold its dual mandate of price stability and maximum employment amid direct executive-branch pressure for monetary easing.',
+          '## Impact on U.S. Treasuries and American Assets',
+          'With further tightening largely priced in and the prospect of more conservative projections for 2027, U.S. Treasury yields and dollar trading dynamics remain acutely sensitive to any hawkish signal delivered during Kevin Warsh’s press briefing.',
+          'In practice, higher U.S. policy rates increase corporate borrowing costs, compress valuation multiples on high-growth equities in New York, and bolster the relative appeal of dollar-denominated fixed income. That repricing tends to temper risk appetite across emerging markets while directly guiding currency parity adjustments on global foreign-exchange desks.',
+          'Beyond immediate moves along the U.S. yield curve, market strategists emphasize that keeping rates higher for longer in the world’s largest economy intensifies global competition for institutional liquidity. Global asset allocators typically demand wider risk premiums before deploying capital outside U.S. sovereign debt, prompting multinational companies with dollar-linked liabilities to reinforce hedging structures and debt-refinancing plans heading into the first half of 2027.',
+          'Meanwhile, equity sectors tied to domestic consumption, regional banking, and capital-intensive technology remain closely tethered to guidance around the neutral policy rate and inflation persistence. For investors, corporate treasurers, and currency watchers alike, the interplay between today’s FOMC policy guidance and the subsequent reaction along the Treasury yield curve will set Wall Street’s tone and capital-flow direction through the closing weeks of 2026.',
+        ],
+      },
+      es: {
+        tag: 'Bancos Centrales y EE. UU.',
+        title:
+          'Bajo presión de la Casa Blanca, la Fed decide tasas hoy con el mercado apostando por un alza de 0,25 p.p. para contener la inflación',
+        summary:
+          'En la última reunión del FOMC en 2026, la autoridad monetaria liderada por Kevin Warsh busca mantener controlada la inflación frente a reclamos públicos del presidente Donald Trump por recortes; inversores aguardan proyecciones y señales sobre 2027.',
+        dateAuthor: '09/12/2026 • Redacción DinhEuro',
+        source:
+          'Reserva Federal (FOMC), Tesoro de Estados Unidos y cobertura económica de Nueva York',
+        readingTime: '5 min',
+        keywords: [
+          'fed decide tasas hoy kevin warsh donald trump 2026',
+          'fomc alza 0 25 punto porcentual inflacion eeuu',
+          'proyecciones economicas 2027 treasuries dolar wall street',
+          'autonomia tecnica reserva federal casa blanca',
+          'renta fija eeuu politica monetaria diciembre 2026',
+        ],
+        imageAlt:
+          'Analistas en mesa de operaciones financieras observando gráficos bursátiles, cotizaciones en tiempo real y transmisión sobre la decisión de la Reserva Federal',
+        fullContent: [
+          'El Comité Federal de Mercado Abierto (FOMC, por sus siglas en inglés) de la Reserva Federal anuncia este miércoles (9) su última decisión de política monetaria de 2026 en el centro de la atención de Wall Street. El mercado financiero estadounidense descuenta ampliamente una subida de 0,25 puntos porcentuales en las tasas de interés, movimiento con el que el banco central busca contener la inflación persistente y reanclar las expectativas de precios a mediano plazo.',
+          'Al frente de la autoridad monetaria, el presidente Kevin Warsh encabeza la reunión bajo un intenso escrutinio institucional y político. El presidente de Estados Unidos, Donald Trump, ha formulado críticas públicas a la política restrictiva y ha presionado por recortes de tasas, generando un clima de tensión entre la Casa Blanca y el banco central en el cierre del año y elevando el peso simbólico del comunicado de hoy.',
+          '## Qué observa hoy el mercado de Estados Unidos',
+          'Más allá de la definición de la tasa básica, los operadores estadounidenses concentran su atención en tres puntos clave del comunicado y de la agenda de este miércoles que orientarán el posicionamiento de las carteras hacia el inicio del próximo año:',
+          '• Ritmo de las tasas en 2027: Los inversores analizarán en detalle las proyecciones económicas trimestrales del FOMC para evaluar la trayectoria esperada para la inflación, el crecimiento económico estadounidense, el empleo y la magnitud de eventuales nuevos ajustes en 2027.',
+          '• Conferencia de prensa de Kevin Warsh: El discurso del titular de la Reserva Federal tras la decisión será examinado palabra por palabra en busca de pistas sobre el grado de consenso interno, posibles disidencias y los criterios para los próximos pasos monetarios.',
+          '• Autonomía técnica del banco central: Las mesas de renta fija y acciones en Nueva York evalúan cómo equilibrará la Fed su mandato de estabilidad de precios y pleno empleo frente a los pedidos directos del Ejecutivo por una flexibilización monetaria.',
+          '## Impacto en los bonos del Tesoro y activos estadounidenses',
+          'Con la perspectiva de un ajuste monetario confirmado y proyecciones potencialmente más conservadoras para 2027, los rendimientos de los bonos del Tesoro de Estados Unidos (Treasuries) y la cotización del dólar permanecen altamente sensibles a cualquier señal más restrictiva (hawkish) en la rueda de prensa de Warsh.',
+          'En la práctica, tasas más altas en Estados Unidos encarecen el financiamiento corporativo, presionan las valoraciones tecnológicas en Nueva York y fortalecen el atractivo de la renta fija en dólares, modulando el apetito global por riesgo y los flujos cambiarios internacionales en esta recta final de 2026.',
+          'Más allá de la reacción inmediata en la curva de rendimientos estadounidense, los analistas señalan que sostener tasas elevadas durante más tiempo en la principal economía mundial intensifica la competencia global por liquidez. Los gestores institucionales suelen exigir primas de riesgo más altas para asignar capital fuera de los bonos soberanos de Estados Unidos, mientras empresas con pasivos en dólares refuerzan sus coberturas financieras de cara al primer semestre de 2027.',
+          'Para inversores, tesorerías corporativas y quienes siguen las cotizaciones cambiarias, la combinación entre las proyecciones oficiales del FOMC de esta tarde y la respuesta posterior de los Treasuries marcará el pulso de Wall Street y la dirección de los flujos globales de capital hacia el cierre de 2026.',
+        ],
+      },
+    },
+  },
+  {
     id: 'bolsas-asia-avancam-balanca-comercial-china-juros-japao-2026',
     isoDate: '2026-12-08',
     imageUrl: '/assets/aistudio/image_5f5d874c.png',
