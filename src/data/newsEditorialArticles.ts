@@ -13,6 +13,116 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'super-quarta-america-latina-fed-copom-cambio-bolsa-2026',
+    isoDate: '2026-12-09',
+    imageUrl: '/assets/aistudio/image_42402745.png',
+    categories: ['Macro & Bancos Centrais', 'Macro & Câmbio', 'Mercados & B3'],
+    translations: {
+      pt: {
+        tag: 'América Latina, Câmbio & Juros',
+        title:
+          'Super Quarta coloca América Latina em alerta com decisões simultâneas do Fed e do Copom, câmbio pressionado e rotação na bolsa',
+        summary:
+          'Enquanto o mercado espera Selic mantida em 13,75% ao ano e possível nova alta de juros nos Estados Unidos, o avanço do dólar desafia operações de carry trade; no Brasil, Ibovespa recua abaixo dos 168 mil pontos em meio à migração de carteiras para México e Peru e alertas sobre dívida soberana na região.',
+        dateAuthor: '09/12/2026 • Redação DinhEuro',
+        source:
+          'Federal Reserve (FOMC), Banco Central do Brasil (Copom), B3 e análises institucionais da América Latina',
+        readingTime: '5 min',
+        keywords: [
+          'super quarta america latina fed copom selic 13 75',
+          'carry trade deutsche bank peso mexicano real colombiano',
+          'ibovespa 167726 pontos morgan stanley itau bba mexico peru',
+          'divida soberana rating brasil mexico colombia bolivia uruguai',
+          'cambio emergentes dezembro 2026',
+        ],
+        imageAlt:
+          'Auditório financeiro com painel Mercados da América Latina e bandeiras do Brasil, México, Colômbia, Chile, Peru e Uruguai sobre a mesa',
+        fullContent: [
+          'Os mercados financeiros da América Latina atravessam esta quarta-feira (9) sob forte expectativa com a agenda simultânea de política monetária nas duas principais referências econômicas do continente: Estados Unidos e Brasil. Na chamada Super Quarta, investidores calibram posições diante da possibilidade de o Federal Reserve (Fed) promover uma nova elevação nos juros norte-americanos, enquanto, no Brasil, o Comitê de Política Monetária (Copom) deve conservar a taxa Selic no nível restritivo de 13,75% ao ano como barreira contra a desancoragem das expectativas de inflação.',
+          'O aperto das condições financeiras externas impõe pressão adicional sobre os ativos emergentes, exigindo seletividade tanto no mercado de câmbio quanto na alocação em renda variável e títulos soberanos latino-americanos. Com o custo global do capital entrando em 2027 em patamar mais exigente, gestores internacionais revisam o prêmio de risco exigido para manter exposição em mercados locais.',
+          '## Câmbio sob pressão e desafio para o carry trade',
+          'A perspectiva de juros mais elevados por mais tempo nos Estados Unidos fortalece o Dólar em escala global e reduz a margem de atratividade das operações de carry trade — estratégia em que investidores tomam recursos em moedas de juros baixos para aplicar em divisas emergentes de maior rendimento. Quando o rendimento livre de risco nos Estados Unidos avança, o diferencial líquido favorável às economias latino-americanas encolhe e aumenta a sensibilidade das taxas de câmbio a ruídos fiscais ou políticos.',
+          'De acordo com projeções recentes do Deutsche Bank, o cenário aponta para uma depreciação adicional de moedas relevantes da região ao longo de 2027, atingindo o peso mexicano, o real brasileiro e o peso colombiano, o que reforça a postura defensiva do capital estrangeiro e estimula a busca por proteção cambial por parte de importadores e empresas endividadas em dólar.',
+          '## Ibovespa abaixo dos 168 mil pontos e rotação para México e Peru',
+          'Na renda variável brasileira, o Ibovespa encerrou o último pregão em queda de 0,68%, aos 167.726 pontos, pressionado pela cautela fiscal doméstica e pela perspectiva de juros restritivos prolongados. Esse ambiente também vem provocando uma realocação regional de recursos por parte de grandes casas de análise:',
+          '• Redução de exposição ao Brasil: Instituições globais e regionais, entre elas Morgan Stanley e Itaú BBA, diminuíram a alocação recomendada para ativos brasileiros diante do balanço mais apertado entre juros altos, custo de capital corporativo e risco fiscal.',
+          '• Preferência por México e Peru: Como alternativa dentro da própria América Latina, esses estrategistas passaram a priorizar praças como México e Peru, avaliadas hoje com relação mais favorável entre risco e retorno, além de maior previsibilidade relativa nos fluxos externos.',
+          '## Dívida soberana e o alerta fiscal na América Latina',
+          'No front de crédito soberano, embora a região tenha preservado perspectiva neutra e saldo positivo de revisões de classificação ao longo de 2026, agências de rating chamam atenção para a necessidade de ajustes estruturais consistentes. Economias como Brasil, México, Colômbia, Bolívia e Uruguai exibem trajetórias ascendentes de endividamento público — um quadro que, na ausência de medidas críveis de consolidação fiscal, pode voltar a testar a confiança dos investidores internacionais e pressionar os spreads soberanos nos próximos trimestres.',
+          'Para investidores, importadores e empresas expostas ao comércio latino-americano, a combinação entre os comunicados de hoje do Fed e do Copom, a leitura das curvas de juros futuros e a evolução do endividamento público será determinante para calibrar proteções cambiais e alocações regionais na entrada de 2027.',
+        ],
+      },
+      en: {
+        tag: 'Latin America, FX & Rates',
+        title:
+          'Super Wednesday Puts Latin America on Alert With Simultaneous Fed and Copom Decisions, FX Pressure and Equity Rotation',
+        summary:
+          'As markets expect Brazil’s Selic rate held at 13.75% per year alongside a potential US rate hike, a firmer dollar challenges carry trades; in Brazil, the Ibovespa slips below 168,000 points amid portfolio rotation toward Mexico and Peru and sovereign-debt warnings.',
+        dateAuthor: 'Dec 09, 2026 • DinhEuro Editorial',
+        source:
+          'Federal Reserve (FOMC), Central Bank of Brazil (Copom), B3 Exchange, and Latin American institutional research',
+        readingTime: '5 min read',
+        keywords: [
+          'super wednesday latin america fed copom selic 13 75',
+          'carry trade deutsche bank mexican peso brazilian real colombian peso',
+          'ibovespa 167726 points morgan stanley itau bba mexico peru',
+          'sovereign debt rating brazil mexico colombia bolivia uruguay',
+          'emerging market fx december 2026',
+        ],
+        imageAlt:
+          'Financial conference room displaying a Latin American Markets macroeconomic screen with flags of Brazil, Mexico, Colombia, Chile, Peru, and Uruguay',
+        fullContent: [
+          'Latin American financial markets enter this Wednesday (December 9) under intense scrutiny ahead of simultaneous monetary-policy decisions across the hemisphere’s two largest reference economies: the United States and Brazil. On so-called "Super Wednesday," investors are calibrating positions for a potential interest-rate hike by the U.S. Federal Reserve (Fed), while in Brazil the Monetary Policy Committee (Copom) is widely expected to keep the Selic benchmark rate at a restrictive 13.75% per year to prevent inflation expectations from unanchoring.',
+          'Tighter external financial conditions place added pressure on emerging-market assets, demanding greater selectivity across foreign-exchange desks, regional equities, and Latin American sovereign bonds. With the global cost of capital heading into 2027 at a more demanding baseline, international asset managers are recalibrating the risk premiums required to maintain local-currency exposure.',
+          '## Currencies Under Pressure and Carry-Trade Headwinds',
+          'The prospect of higher-for-longer U.S. interest rates strengthens the dollar worldwide and erodes the appeal of carry-trade strategies—in which investors borrow in lower-yielding funding currencies to invest in higher-yielding emerging-market currencies. As U.S. risk-free yields climb, the net rate cushion favoring Latin American currencies narrows, increasing FX sensitivity to domestic fiscal or political headlines.',
+          'According to recent projections from Deutsche Bank, the current macro setup points to additional depreciation pressures across major regional currencies throughout 2027, affecting the Mexican peso, Brazilian real, and Colombian peso. That outlook reinforces a defensive stance among foreign institutional investors while prompting importers and dollar-indebted corporates to step up FX hedging.',
+          '## Ibovespa Below 168,000 Points and Rotation Toward Mexico and Peru',
+          'In Brazilian equities, the Ibovespa closed the prior session down 0.68% at 167,726 points, weighed down by domestic fiscal caution and expectations of prolonged restrictive interest rates. That backdrop has also triggered a notable regional portfolio reallocation by major research desks:',
+          '• Trimmed exposure to Brazil: Global and regional institutions, including Morgan Stanley and Itaú BBA, lowered recommended allocations to Brazilian assets amid a tighter balance between elevated rates, corporate funding costs, and fiscal risk.',
+          '• Preference for Mexico and Peru: As alternatives within Latin America, these strategists have shifted preference toward markets such as Mexico and Peru, currently assessed as offering a more favorable risk-reward profile and steadier external flow dynamics.',
+          '## Sovereign Debt and Fiscal Warnings Across Latin America',
+          'On the sovereign credit front, although the region preserved a broadly neutral outlook and a positive balance of rating actions during 2026, credit-rating agencies emphasize the need for durable structural fiscal adjustments. Economies including Brazil, Mexico, Colombia, Bolivia, and Uruguay exhibit rising public-debt trajectories—a dynamic that, absent credible fiscal consolidation measures, could test international investor confidence and widen sovereign spreads in coming quarters.',
+          'For investors, importers, and businesses exposed to Latin American trade corridors, the combined tone of today’s Fed and Copom statements, local yield-curve pricing, and fiscal discipline across regional capitals will remain decisive for FX hedging and portfolio positioning entering 2027.',
+        ],
+      },
+      es: {
+        tag: 'América Latina, Divisas y Tasas',
+        title:
+          'Súper Miércoles pone a América Latina en alerta con decisiones simultáneas de la Fed y el Copom, presión cambiaria y rotación bursátil',
+        summary:
+          'Mientras el mercado prevé la tasa Selic en 13,75% anual y una posible alza de tasas en EE. UU., el avance del dólar desafía el carry trade; en Brasil, el Ibovespa cae bajo 168 mil puntos ante rotación hacia México y Perú y alertas sobre deuda soberana.',
+        dateAuthor: '09/12/2026 • Redacción DinhEuro',
+        source:
+          'Reserva Federal (FOMC), Banco Central de Brasil (Copom), B3 y análisis institucionales de América Latina',
+        readingTime: '5 min',
+        keywords: [
+          'super miercoles america latina fed copom selic 13 75',
+          'carry trade deutsche bank peso mexicano real brasileno colombiano',
+          'ibovespa 167726 puntos morgan stanley itau bba mexico peru',
+          'deuda soberana rating brasil mexico colombia bolivia uruguay',
+          'tipo de cambio emergentes diciembre 2026',
+        ],
+        imageAlt:
+          'Sala financiera con presentación sobre Mercados de América Latina y banderas de Brasil, México, Colombia, Chile, Perú y Uruguay sobre la mesa',
+        fullContent: [
+          'Los mercados financieros de América Latina atraviesan este miércoles (9) bajo fuerte expectativa ante la agenda simultánea de política monetaria en las dos principales referencias económicas del continente: Estados Unidos y Brasil. En el llamado Súper Miércoles, los inversores calibran posiciones frente a la posibilidad de una nueva subida de tasas por parte de la Reserva Federal (Fed), mientras en Brasil el Comité de Política Monetaria (Copom) conservaría la tasa Selic en el nivel restrictivo del 13,75% anual como barrera frente al desanclaje de las expectativas de inflación.',
+          'El endurecimiento de las condiciones financieras externas impone presión adicional sobre los activos emergentes, exigiendo selectividad tanto en el mercado cambiario como en la asignación en renta variable y bonos soberanos latinoamericanos. Con el costo global del capital entrando en 2027 en un nivel más exigente, los gestores internacionales ajustan las primas de riesgo requeridas para sostener exposición regional.',
+          '## Tipo de cambio bajo presión y desafío para el carry trade',
+          'La perspectiva de tasas más altas durante más tiempo en Estados Unidos fortalece al dólar a escala global y reduce el atractivo del carry trade —estrategia en la que los inversores toman financiamiento en divisas de tasas bajas para invertir en monedas emergentes de mayor rendimiento—. Cuando sube el rendimiento libre de riesgo estadounidense, se estrecha el colchón de tasas de las economías latinoamericanas y crece la sensibilidad cambiaria ante ruidos fiscales.',
+          'Según proyecciones recientes de Deutsche Bank, el escenario apunta a una depreciación adicional de divisas clave de la región a lo largo de 2027, alcanzando al peso mexicano, el real brasileño y el peso colombiano, lo que refuerza la postura defensiva del capital extranjero y la demanda corporativa de cobertura cambiaria.',
+          '## Ibovespa bajo los 168 mil puntos y rotación hacia México y Perú',
+          'En la renta variable brasileña, el Ibovespa cerró la jornada previa con una caída del 0,68%, en 167.726 puntos, presionado por la cautela fiscal interna y la expectativa de tasas restrictivas prolongadas. Ese contexto también ha impulsado una reasignación regional de portafolios por parte de grandes casas de análisis:',
+          '• Menor exposición a Brasil: Entidades globales y regionales, entre ellas Morgan Stanley e Itaú BBA, redujeron la ponderación recomendada para activos brasileños ante un equilibrio más exigente entre tasas elevadas, costo de financiamiento y riesgo fiscal.',
+          '• Preferencia por México y Perú: Como alternativa dentro de América Latina, estos estrategas pasaron a priorizar plazas como México y Perú, evaluadas actualmente con una relación más favorable entre riesgo y retorno.',
+          '## Deuda soberana y alerta fiscal en América Latina',
+          'En el frente de crédito soberano, aunque la región mantuvo perspectiva neutral y saldo positivo de revisiones durante 2026, las agencias calificadoras advierten sobre la necesidad de ajustes fiscales estructurales consistentes. Economías como Brasil, México, Colombia, Bolivia y Uruguay muestran trayectorias crecientes de endeudamiento público, un cuadro que, sin medidas creíbles de consolidación fiscal, puede poner a prueba la confianza de los inversores internacionales en los próximos trimestres.',
+          'Para inversores, importadores y empresas vinculadas al comercio latinoamericano, la lectura conjunta de los comunicados de hoy de la Fed y el Copom, la respuesta de las curvas de tasas y la evolución fiscal regional resultarán decisivas para calibrar coberturas cambiarias y portafolios al inicio de 2027.',
+        ],
+      },
+    },
+  },
+  {
     id: 'giro-europa-bolsas-cautela-monetaria-diversify-eu-melrose-nexans-2026',
     isoDate: '2026-12-09',
     imageUrl: '/assets/aistudio/image_fd0a1161.png',

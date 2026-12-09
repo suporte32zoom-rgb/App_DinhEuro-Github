@@ -60,6 +60,94 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'super-quarta-america-latina-fed-copom-cambio-bolsa-2026',
+    isoDate: '2026-12-09',
+    imageUrl: '/assets/aistudio/image_42402745.png',
+    translations: {
+      pt: {
+        tag: 'América Latina, Câmbio & Juros',
+        title:
+          'Super Quarta coloca América Latina em alerta com decisões simultâneas do Fed e do Copom, câmbio pressionado e rotação na bolsa',
+        summary:
+          'Enquanto o mercado espera Selic mantida em 13,75% ao ano e possível nova alta de juros nos Estados Unidos, o avanço do dólar desafia operações de carry trade; no Brasil, Ibovespa recua abaixo dos 168 mil pontos em meio à migração de carteiras para México e Peru e alertas sobre dívida soberana na região.',
+        dateAuthor: '09/12/2026 • Redação DinhEuro',
+        source:
+          'Federal Reserve (FOMC), Banco Central do Brasil (Copom), B3 e análises institucionais da América Latina',
+        readingTime: '5 min',
+        keywords: [
+          'super quarta america latina fed copom selic 13 75',
+          'carry trade deutsche bank peso mexicano real colombiano',
+          'ibovespa 167726 pontos morgan stanley itau bba mexico peru',
+          'divida soberana rating brasil mexico colombia bolivia uruguai',
+          'cambio emergentes dezembro 2026',
+        ],
+        imageAlt:
+          'Auditório financeiro com painel Mercados da América Latina e bandeiras do Brasil, México, Colômbia, Chile, Peru e Uruguai sobre a mesa',
+        fullContent: [
+          'Os mercados da América Latina acompanham nesta quarta-feira (9) a Super Quarta com decisões simultâneas do Federal Reserve nos EUA e do Copom no Brasil, onde a Selic deve ser mantida em 13,75% ao ano para conter expectativas de inflação.',
+          '## Câmbio sob pressão e rotação na bolsa regional',
+          'Com juros altos por mais tempo nos EUA desafiando o carry trade, o Deutsche Bank projeta pressão adicional sobre real brasileiro, peso mexicano e peso colombiano em 2027. Na B3, o Ibovespa recuou 0,68% aos 167.726 pontos diante de realocação recomendada por casas como Morgan Stanley e Itaú BBA para México e Peru.',
+          '## Alerta sobre dívida soberana',
+          'Agências de rating destacam que, apesar do saldo estável em 2026, o avanço da dívida pública em Brasil, México, Colômbia, Bolívia e Uruguai exige consolidação fiscal crível.',
+        ],
+      },
+      en: {
+        tag: 'Latin America, FX & Rates',
+        title:
+          'Super Wednesday Puts Latin America on Alert With Simultaneous Fed and Copom Decisions, FX Pressure and Equity Rotation',
+        summary:
+          'As markets expect Brazil’s Selic rate held at 13.75% per year alongside a potential US rate hike, a firmer dollar challenges carry trades; in Brazil, the Ibovespa slips below 168,000 points amid portfolio rotation toward Mexico and Peru and sovereign-debt warnings.',
+        dateAuthor: 'Dec 09, 2026 • DinhEuro Editorial',
+        source:
+          'Federal Reserve (FOMC), Central Bank of Brazil (Copom), B3 Exchange, and Latin American institutional research',
+        readingTime: '5 min',
+        keywords: [
+          'super wednesday latin america fed copom selic 13 75',
+          'carry trade deutsche bank mexican peso brazilian real colombian peso',
+          'ibovespa 167726 points morgan stanley itau bba mexico peru',
+          'sovereign debt rating brazil mexico colombia bolivia uruguay',
+          'emerging market fx december 2026',
+        ],
+        imageAlt:
+          'Financial conference room displaying a Latin American Markets macroeconomic screen with flags of Brazil, Mexico, Colombia, Chile, Peru, and Uruguay',
+        fullContent: [
+          'Latin American markets face "Super Wednesday" (December 9) under close watch as the US Federal Reserve and Brazil’s Copom deliver simultaneous rate decisions, with the Selic expected to hold at 13.75% per year to anchor inflation expectations.',
+          '## FX Pressure and Regional Equity Rotation',
+          'Higher-for-longer US rates challenge emerging-market carry trades, with Deutsche Bank projecting further depreciation risks across the Mexican peso, Brazilian real, and Colombian peso in 2027. In São Paulo, the Ibovespa slid 0.68% to 167,726 points as strategists including Morgan Stanley and Itaú BBA trimmed Brazil exposure in favor of Mexico and Peru.',
+          '## Sovereign Debt Warning Across the Region',
+          'Credit rating agencies caution that rising public-debt trajectories in Brazil, Mexico, Colombia, Bolivia, and Uruguay demand credible fiscal consolidation to sustain investor confidence.',
+        ],
+      },
+      es: {
+        tag: 'América Latina, Divisas y Tasas',
+        title:
+          'Súper Miércoles pone a América Latina en alerta con decisiones simultáneas de la Fed y el Copom, presión cambiaria y rotación bursátil',
+        summary:
+          'Mientras el mercado prevé la tasa Selic en 13,75% anual y una posible alza de tasas en EE. UU., el avance del dólar desafía el carry trade; en Brasil, el Ibovespa cae bajo 168 mil puntos ante rotación hacia México y Perú y alertas sobre deuda soberana.',
+        dateAuthor: '09/12/2026 • Redacción DinhEuro',
+        source:
+          'Reserva Federal (FOMC), Banco Central de Brasil (Copom), B3 y análisis institucionales de América Latina',
+        readingTime: '5 min',
+        keywords: [
+          'super miercoles america latina fed copom selic 13 75',
+          'carry trade deutsche bank peso mexicano real brasileno colombiano',
+          'ibovespa 167726 puntos morgan stanley itau bba mexico peru',
+          'deuda soberana rating brasil mexico colombia bolivia uruguay',
+          'tipo de cambio emergentes diciembre 2026',
+        ],
+        imageAlt:
+          'Sala financiera con presentación sobre Mercados de América Latina y banderas de Brasil, México, Colombia, Chile, Perú y Uruguay sobre la mesa',
+        fullContent: [
+          'Los mercados latinoamericanos afrontan este Súper Miércoles (9) con máxima cautela ante decisiones simultáneas de la Reserva Federal en EE. UU. y del Copom en Brasil, donde la Selic se mantendría en 13,75% anual para contener presiones inflacionarias.',
+          '## Presión cambiaria y rotación bursátil regional',
+          'Tasas altas por más tiempo en EE. UU. desafían el carry trade regional, y Deutsche Bank prevé presiones adicionales sobre el peso mexicano, el real brasileño y el peso colombiano en 2027. El Ibovespa cayó un 0,68% a 167.726 puntos mientras firmas como Morgan Stanley e Itaú BBA priorizan México y Perú.',
+          '## Alerta sobre deuda soberana',
+          'Las agencias calificadoras advierten que el aumento de la deuda pública en Brasil, México, Colombia, Bolivia y Uruguay exige consolidación fiscal creíble en los próximos trimestres.',
+        ],
+      },
+    },
+  },
+  {
     id: 'giro-europa-bolsas-cautela-monetaria-diversify-eu-melrose-nexans-2026',
     isoDate: '2026-12-09',
     imageUrl: '/assets/aistudio/image_fd0a1161.png',

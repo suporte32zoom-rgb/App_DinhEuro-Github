@@ -158,7 +158,9 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   );
   assert.ok(source.includes('export const MAX_DAILY_INSIGHTS = 12;'));
   const idMatches = source.match(/^\s+id:\s*'[^']+',/gm) || [];
-  assert.equal(idMatches.length, 39);
+  assert.equal(idMatches.length, 40);
+  assert.ok(source.includes("id: 'super-quarta-america-latina-fed-copom-cambio-bolsa-2026'"));
+  assert.ok(source.includes("imageUrl: '/assets/aistudio/image_42402745.png'"));
   assert.ok(source.includes("id: 'giro-europa-bolsas-cautela-monetaria-diversify-eu-melrose-nexans-2026'"));
   assert.ok(source.includes("imageUrl: '/assets/aistudio/image_fd0a1161.png'"));
   assert.ok(source.includes("id: 'fed-decide-juros-pressao-casa-branca-alta-2026'"));
@@ -261,8 +263,9 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   assert.ok(newsViewSource.includes('tNews.editorialCriteria.title'));
 
   const { NEWS_EDITORIAL_ARTICLES } = await import('../data/newsEditorialArticles.ts');
-  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 36);
+  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 37);
   const expectedNewsIds = [
+    'super-quarta-america-latina-fed-copom-cambio-bolsa-2026',
     'giro-europa-bolsas-cautela-monetaria-diversify-eu-melrose-nexans-2026',
     'fed-decide-juros-pressao-casa-branca-alta-2026',
     'bolsas-asia-avancam-balanca-comercial-china-juros-japao-2026',
@@ -1089,7 +1092,11 @@ test('dedicated /noticias/:slug article pages replace modal triggers with full-p
   const { extractNewsArticleSlug } = await import('../context/MarketContext.tsx');
   const { syncArticleHeadMetadata } = await import('./seo.ts');
 
-  assert.equal(PUBLISHED_ARTICLES.length, 43);
+  assert.equal(PUBLISHED_ARTICLES.length, 44);
+  assert.equal(
+    extractNewsArticleSlug('/noticias/super-quarta-america-latina-fed-copom-cambio-bolsa-2026/'),
+    'super-quarta-america-latina-fed-copom-cambio-bolsa-2026'
+  );
   assert.equal(
     extractNewsArticleSlug('/noticias/giro-europa-bolsas-cautela-monetaria-diversify-eu-melrose-nexans-2026/'),
     'giro-europa-bolsas-cautela-monetaria-diversify-eu-melrose-nexans-2026'
