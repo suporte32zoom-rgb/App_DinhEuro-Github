@@ -60,6 +60,94 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'fed-eleva-juros-4-25-sinaliza-2027-wall-street-estabilidade-2026',
+    isoDate: '2026-12-09',
+    imageUrl: '/assets/aistudio/image_c0437350.png',
+    translations: {
+      pt: {
+        tag: 'Fed, Wall Street & Treasuries',
+        title:
+          'Fed eleva juros para faixa de 4% a 4,25% e sinaliza novos apertos em 2027, mas Wall Street fecha perto da estabilidade',
+        summary:
+          'Na segunda alta do ano, FOMC liderado por Kevin Warsh projeta ao menos mais duas elevações em 2027 para conter a inflação; bolsas recuperam perdas após coletiva com impulso dos semicondutores, enquanto rendimento dos Treasuries de 10 anos recua para 4,94%.',
+        dateAuthor: '09/12/2026 • Redação DinhEuro',
+        source:
+          'Federal Reserve (FOMC), Tesouro dos Estados Unidos e fechamento de Wall Street',
+        readingTime: '5 min',
+        keywords: [
+          'fed eleva juros 4 a 4 25 kevin warsh 2027',
+          'wall street sp 500 dow jones nasdaq semicondutores',
+          'nvidia broadcom etf ishares semiconductor',
+          'treasury 10 anos 4 94 por cento pontos base',
+          'politica monetaria eua dezembro 2026',
+        ],
+        imageAlt:
+          'Fachada da Bolsa de Valores de Nova York em Wall Street com bandeiras dos Estados Unidos ao fim do pregão',
+        fullContent: [
+          'O FOMC do Federal Reserve confirmou nesta quarta-feira (9) a segunda alta de juros do ano nos EUA (+0,25 p.p.), levando a taxa básica para 4% a 4,25% ao ano e sinalizando ao menos mais duas elevações em 2027.',
+          '## Wall Street vira após coletiva com força dos semicondutores',
+          'Após as ponderações de Kevin Warsh na coletiva, S&P 500 e Dow Jones zeraram as perdas iniciais e fecharam perto da estabilidade, enquanto o Nasdaq fechou em leve alta impulsionado pelo setor de semicondutores (+3%), com Nvidia (+2,3%) e Broadcom (+1,4%).',
+          '## Renda fixa: rendimento dos Treasuries de 10 anos recua para 4,94%',
+          'Na renda fixa, o rendimento do Treasury de 10 anos recuou cerca de 7 pontos-base para 4,94%, sinalizando leitura equilibrada da curva sem escalada desordenada das taxas.',
+        ],
+      },
+      en: {
+        tag: 'Fed, Wall Street & Treasuries',
+        title:
+          'Fed Hikes Rates to 4%–4.25% Range and Signals More Tightening in 2027, Yet Wall Street Closes Near Flat',
+        summary:
+          'In its second hike of the year, the Kevin Warsh-led FOMC projects at least two additional increases in 2027 to curb inflation; equities recover early losses after the press conference on semiconductor gains as 10-year Treasury yields slip to 4.94%.',
+        dateAuthor: 'Dec 09, 2026 • DinhEuro Editorial',
+        source:
+          'Federal Reserve (FOMC), U.S. Department of the Treasury, and Wall Street closing data',
+        readingTime: '5 min',
+        keywords: [
+          'fed hikes rates 4 to 4 25 kevin warsh 2027',
+          'wall street sp 500 dow jones nasdaq semiconductors',
+          'nvidia broadcom ishares semiconductor etf',
+          '10 year treasury yield 4 94 percent basis points',
+          'us monetary policy december 2026',
+        ],
+        imageAlt:
+          'Facade of the New York Stock Exchange on Wall Street draped with U.S. flags at the end of the trading session',
+        fullContent: [
+          'The Federal Reserve’s FOMC delivered its second interest-rate increase of 2026 on Wednesday (December 9), lifting the benchmark range by 0.25 percentage points to 4%–4.25% while signaling at least two more hikes in 2027.',
+          '## Wall Street Rebounds on Semiconductor Strength',
+          'Following Chair Kevin Warsh’s press conference, the S&P 500 and Dow Jones erased early declines to finish nearly flat, while the Nasdaq edged higher as the semiconductor ETF rallied over 3%, led by Nvidia (+2.3%) and Broadcom (+1.4%).',
+          '## 10-Year Treasury Yield Slides to 4.94%',
+          'In bond markets, the 10-year U.S. Treasury yield fell roughly 7 basis points to 4.94%, signaling balanced market digestion of Warsh’s inflation stance without disorderly rate repricing.',
+        ],
+      },
+      es: {
+        tag: 'Fed, Wall Street y Treasuries',
+        title:
+          'La Fed sube tasas al rango del 4% al 4,25% y señala nuevos ajustes en 2027, pero Wall Street cierra casi estable',
+        summary:
+          'En su segunda alza del año, el FOMC liderado por Kevin Warsh proyecta al menos dos subidas más en 2027 para contener la inflación; las bolsas recuperan pérdidas tras la conferencia impulsadas por semiconductores mientras el Treasury a 10 años cede a 4,94%.',
+        dateAuthor: '09/12/2026 • Redacción DinhEuro',
+        source:
+          'Reserva Federal (FOMC), Tesoro de Estados Unidos y cierre de Wall Street',
+        readingTime: '5 min',
+        keywords: [
+          'fed sube tasas 4 a 4 25 kevin warsh 2027',
+          'wall street sp 500 dow jones nasdaq semiconductores',
+          'nvidia broadcom etf ishares semiconductor',
+          'treasury 10 anos 4 94 por ciento puntos basicos',
+          'politica monetaria eeuu diciembre 2026',
+        ],
+        imageAlt:
+          'Fachada de la Bolsa de Valores de Nueva York en Wall Street con banderas de Estados Unidos al cierre de la jornada',
+        fullContent: [
+          'El FOMC de la Reserva Federal confirmó este miércoles (9) la segunda subida de tasas del año en EE. UU. (+0,25 p.p.), llevando el rango básico al 4%–4,25% anual y proyectando al menos dos alzas adicionales en 2027.',
+          '## Wall Street gira tras la conferencia con impulso de semiconductores',
+          'Después de las declaraciones de Kevin Warsh, el S&P 500 y el Dow Jones borraron las caídas iniciales para cerrar casi estables, mientras el Nasdaq avanzó ligeramente apoyado en semiconductores (+3%), con Nvidia (+2,3%) y Broadcom (+1,4%).',
+          '## El rendimiento del Treasury a 10 años retrocede a 4,94%',
+          'En renta fija, el bono del Tesoro estadounidense a 10 años cedió unos 7 puntos básicos hasta 4,94%, reflejando una lectura equilibrada de la curva tras la rueda de prensa.',
+        ],
+      },
+    },
+  },
+  {
     id: 'super-quarta-america-latina-fed-copom-cambio-bolsa-2026',
     isoDate: '2026-12-09',
     imageUrl: '/assets/aistudio/image_42402745.png',

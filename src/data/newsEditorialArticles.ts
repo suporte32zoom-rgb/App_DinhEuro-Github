@@ -13,6 +13,128 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'fed-eleva-juros-4-25-sinaliza-2027-wall-street-estabilidade-2026',
+    isoDate: '2026-12-09',
+    imageUrl: '/assets/aistudio/image_c0437350.png',
+    categories: ['Macro & Bancos Centrais', 'Mercados & B3', 'Macro & Câmbio'],
+    translations: {
+      pt: {
+        tag: 'Fed, Wall Street & Treasuries',
+        title:
+          'Fed eleva juros para faixa de 4% a 4,25% e sinaliza novos apertos em 2027, mas Wall Street fecha perto da estabilidade',
+        summary:
+          'Na segunda alta do ano, FOMC liderado por Kevin Warsh projeta ao menos mais duas elevações em 2027 para conter a inflação; bolsas recuperam perdas após coletiva com impulso dos semicondutores, enquanto rendimento dos Treasuries de 10 anos recua para 4,94%.',
+        dateAuthor: '09/12/2026 • Redação DinhEuro',
+        source:
+          'Federal Reserve (FOMC), Tesouro dos Estados Unidos e fechamento de Wall Street',
+        readingTime: '5 min',
+        keywords: [
+          'fed eleva juros 4 a 4 25 kevin warsh 2027',
+          'wall street sp 500 dow jones nasdaq semicondutores',
+          'nvidia broadcom etf ishares semiconductor',
+          'treasury 10 anos 4 94 por cento pontos base',
+          'politica monetaria eua dezembro 2026',
+        ],
+        imageAlt:
+          'Fachada da Bolsa de Valores de Nova York em Wall Street com bandeiras dos Estados Unidos ao fim do pregão',
+        fullContent: [
+          'O Comitê Federal de Mercado Aberto (FOMC, na sigla em inglês) do Federal Reserve confirmou nesta quarta-feira (9) a segunda elevação de juros do ano nos Estados Unidos, ajustando a taxa básica em 0,25 ponto percentual, para o intervalo entre 4% e 4,25% ao ano. Além da decisão imediata, as projeções econômicas atualizadas da autoridade monetária indicaram que o ciclo de aperto ainda não terminou: os dirigentes sinalizaram a possibilidade de ao menos mais dois aumentos em 2027 diante da persistência das pressões inflacionárias.',
+          'Apesar do tom firme nas projeções de médio prazo, os mercados financeiros norte-americanos encerraram o dia com reação equilibrada. Durante a entrevista coletiva, o presidente do Federal Reserve, Kevin Warsh, buscou transmitir segurança ao afirmar que o banco central atua para preservar o controle da inflação sem impor um aperto monetário excessivo à atividade econômica — fala que ajudou a dissipar o estresse inicial nas mesas de operação em Nova York.',
+          '## Wall Street vira após coletiva com força dos semicondutores',
+          'Depois de operarem no terreno negativo logo após a divulgação do comunicado oficial do FOMC, os principais índices acionários dos Estados Unidos recuperaram fôlego na reta final do pregão:',
+          '• Índices próximos da estabilidade: O S&P 500 e o Dow Jones encerraram o dia praticamente estáveis, devolvendo as perdas registradas na primeira leitura da decisão de juros, enquanto o Nasdaq Composite conseguiu fechar em leve alta, sustentado pelas ações de tecnologia.',
+          '• Rali nas fabricantes de chips: O segmento de semicondutores liderou o apetite por risco em Wall Street, com o ETF iShares Semiconductor avançando mais de 3% ao longo da sessão.',
+          '• Destaques corporativos: As ações da Nvidia subiram 2,3%, mesmo com a companhia sob escrutínio em torno de seus controles internos e diante do prazo final para a entrega de seu balanço trimestral; já a Broadcom registrou ganho de 1,4%, apoiada na expectativa pela publicação de seus resultados financeiros.',
+          '## Renda fixa: rendimento dos Treasuries de 10 anos recua para 4,94%',
+          'No mercado de títulos públicos norte-americanos, o comportamento também foi marcado por reversão ao longo da tarde. Após oscilar na esteira do comunicado e da sinalização de novos apertos para 2027, a curva de juros devolveu prêmios depois das ponderações de Kevin Warsh na coletiva de imprensa.',
+          'No fechamento, o rendimento da nota do Tesouro dos Estados Unidos de 10 anos recuou cerca de 7 pontos-base, encerrando o dia em torno de 4,94%, refletindo o reajuste das apostas dos investidores sobre o ritmo e o limite do ciclo de alta dos juros norte-americanos.',
+          '## Análise DinhEuro: O que os juros a 4,25% e o recuo dos Treasuries sinalizam para Wall Street',
+          'A decisão do Federal Reserve de elevar a taxa básica para o intervalo de 4% a 4,25% e projetar ao menos mais dois aumentos em 2027 confirma que o banco central norte-americano não pretende afrouxar a guarda diante da inflação persistente. Ainda assim, a reação de fechamento em Nova York mostra um mercado que soube separar o aperto projetado de um choque abrupto na liquidez.',
+          'Na leitura da Redação DinhEuro, o encerramento do pregão deixa três sinais claros para os ativos dos Estados Unidos:',
+          '• Leitura equilibrada da curva de juros: O recuo de cerca de 7 pontos-base no rendimento dos títulos do Tesouro de 10 anos, para 4,94%, indica que os investidores enxergaram firmeza institucional na fala de Kevin Warsh sem o risco de uma escalada desordenada nas taxas.',
+          '• Liderança concentrada em tecnologia e chips: A recuperação do Nasdaq e o salto de mais de 3% no setor de semicondutores — puxado por Nvidia (+2,3%) e Broadcom (+1,4%) — reforçam que o fluxo comprador em Wall Street segue priorizando companhias com forte demanda estrutural e capacidade de absorver um custo de capital mais alto.',
+          '• Seletividade nas ações tradicionais: A estabilidade do S&P 500 e do Dow Jones evidencia que, com a perspectiva de novos ajustes em 2027, os múltiplos das empresas norte-americanas mais dependentes de crédito continuarão sob escrutínio nos próximos trimestres.',
+        ],
+      },
+      en: {
+        tag: 'Fed, Wall Street & Treasuries',
+        title:
+          'Fed Hikes Rates to 4%–4.25% Range and Signals More Tightening in 2027, Yet Wall Street Closes Near Flat',
+        summary:
+          'In its second hike of the year, the Kevin Warsh-led FOMC projects at least two additional increases in 2027 to curb inflation; equities recover early losses after the press conference on semiconductor gains as 10-year Treasury yields slip to 4.94%.',
+        dateAuthor: 'Dec 09, 2026 • DinhEuro Editorial',
+        source:
+          'Federal Reserve (FOMC), U.S. Department of the Treasury, and Wall Street closing data',
+        readingTime: '5 min read',
+        keywords: [
+          'fed hikes rates 4 to 4 25 kevin warsh 2027',
+          'wall street sp 500 dow jones nasdaq semiconductors',
+          'nvidia broadcom ishares semiconductor etf',
+          '10 year treasury yield 4 94 percent basis points',
+          'us monetary policy december 2026',
+        ],
+        imageAlt:
+          'Facade of the New York Stock Exchange on Wall Street draped with U.S. flags at the end of the trading session',
+        fullContent: [
+          'The Federal Open Market Committee (FOMC) of the Federal Reserve confirmed on Wednesday (December 9) the second interest-rate hike of the year in the United States, raising the benchmark policy rate by 0.25 percentage points to a target range of 4% to 4.25% per year. Beyond the immediate adjustment, updated economic projections from monetary policymakers signaled that the tightening cycle is not over: officials penciled in at least two more increases in 2027 amid persistent inflationary pressures.',
+          'Despite the firm medium-term rate path, U.S. financial markets closed the day with a measured, balanced reaction. During his press conference, Federal Reserve Chair Kevin Warsh sought to reassure investors by stating that the central bank is acting to keep inflation under control without imposing excessive monetary restraint on economic activity—remarks that helped ease initial tension across New York trading desks.',
+          '## Wall Street Rebounds After Press Conference Led by Semiconductors',
+          'After slipping into negative territory immediately following the official FOMC statement, major U.S. equity benchmarks regained momentum into the final stretch of the session:',
+          '• Major indices near flat: The S&P 500 and Dow Jones finished virtually unchanged, erasing losses seen on the initial rate-decision headline, while the Nasdaq Composite managed a modest gain supported by technology shares.',
+          '• Chipmaker rally: The semiconductor sector led risk appetite on Wall Street, with the iShares Semiconductor ETF climbing more than 3% during the session.',
+          '• Corporate movers: Nvidia shares rose 2.3%, even as the company remained under scrutiny over its internal controls ahead of its quarterly filing deadline; Broadcom gained 1.4%, supported by anticipation around its upcoming earnings release.',
+          '## Fixed Income: 10-Year Treasury Yield Slides to 4.94%',
+          'U.S. government bond markets also staged an afternoon reversal. After fluctuating immediately after the policy statement and the 2027 tightening guidance, the yield curve gave back risk premiums following Kevin Warsh’s press briefing.',
+          'By the close, the benchmark 10-year U.S. Treasury yield had fallen roughly 7 basis points to around 4.94%, reflecting recalibrated investor expectations regarding the pace and terminal ceiling of the Federal Reserve’s tightening cycle.',
+          '## DinhEuro Analysis: What 4.25% Rates and Lower Treasury Yields Signal for Wall Street',
+          'The Federal Reserve’s decision to lift its benchmark range to 4%–4.25% and project at least two further hikes in 2027 confirms that U.S. policymakers will not lower their guard against persistent inflation. Even so, New York’s closing tape showed a market able to distinguish projected tightening from an abrupt liquidity shock.',
+          'In DinhEuro Editorial’s assessment, Wednesday’s close leaves three clear signals for U.S. assets:',
+          '• Balanced reading of the yield curve: The roughly 7-basis-point retreat in 10-year Treasury yields to 4.94% indicates that investors saw institutional resolve in Kevin Warsh’s messaging without fearing a disorderly spike in long-term borrowing rates.',
+          '• Narrow leadership in tech and semiconductors: The Nasdaq’s recovery and the >3% surge in semiconductors—driven by Nvidia (+2.3%) and Broadcom (+1.4%)—underscore that Wall Street inflows continue favoring companies with strong structural demand and resilience to higher capital costs.',
+          '• Selectivity in traditional equities: Flat closes in the S&P 500 and Dow Jones highlight that with more rate adjustments projected for 2027, valuation multiples for credit-sensitive U.S. businesses will remain under close scrutiny in coming quarters.',
+        ],
+      },
+      es: {
+        tag: 'Fed, Wall Street y Treasuries',
+        title:
+          'La Fed sube tasas al rango del 4% al 4,25% y señala nuevos ajustes en 2027, pero Wall Street cierra casi estable',
+        summary:
+          'En su segunda alza del año, el FOMC liderado por Kevin Warsh proyecta al menos dos subidas más en 2027 para contener la inflación; las bolsas recuperan pérdidas tras la conferencia impulsadas por semiconductores mientras el Treasury a 10 años cede a 4,94%.',
+        dateAuthor: '09/12/2026 • Redacción DinhEuro',
+        source:
+          'Reserva Federal (FOMC), Tesoro de Estados Unidos y cierre de Wall Street',
+        readingTime: '5 min',
+        keywords: [
+          'fed sube tasas 4 a 4 25 kevin warsh 2027',
+          'wall street sp 500 dow jones nasdaq semiconductores',
+          'nvidia broadcom etf ishares semiconductor',
+          'treasury 10 anos 4 94 por ciento puntos basicos',
+          'politica monetaria eeuu diciembre 2026',
+        ],
+        imageAlt:
+          'Fachada de la Bolsa de Valores de Nueva York en Wall Street con banderas de Estados Unidos al cierre de la jornada',
+        fullContent: [
+          'El Comité Federal de Mercado Abierto (FOMC, por sus siglas en inglés) de la Reserva Federal confirmó este miércoles (9) la segunda subida de tasas del año en Estados Unidos, ajustando la tasa básica en 0,25 puntos porcentuales hasta el rango del 4% al 4,25% anual. Más allá de la medida inmediata, las proyecciones económicas actualizadas indicaron que el ciclo restrictivo continúa: los dirigentes señalaron al menos dos alzas adicionales en 2027 ante la persistencia de las presiones inflacionarias.',
+          'Pese al tono firme en las previsiones de mediano plazo, los mercados financieros estadounidenses cerraron la jornada con una reacción equilibrada. Durante la rueda de prensa, el presidente de la Reserva Federal, Kevin Warsh, buscó transmitir confianza al afirmar que el banco central actúa para preservar el control de la inflación sin imponer un ajuste monetario excesivo sobre la actividad económica, palabras que ayudaron a disipar el estrés inicial en Nueva York.',
+          '## Wall Street gira tras la conferencia con impulso de los semiconductores',
+          'Tras operar en terreno negativo luego de conocerse el comunicado del FOMC, los principales índices bursátiles de Estados Unidos recuperaron terreno en la recta final de la sesión:',
+          '• Índices cerca de la estabilidad: El S&P 500 y el Dow Jones finalizaron prácticamente planos, borrando las pérdidas iniciales de la primera lectura de la decisión, mientras que el Nasdaq Composite logró cerrar con una leve alza apoyado en el sector tecnológico.',
+          '• Rally en fabricantes de chips: El segmento de semiconductores lideró el apetito por riesgo en Wall Street, con el ETF iShares Semiconductor avanzando más de un 3% durante la jornada.',
+          '• Destacados corporativos: Las acciones de Nvidia subieron un 2,3%, aun bajo escrutinio sobre sus controles internos y ante el plazo límite para presentar su balance trimestral; por su parte, Broadcom ganó un 1,4% respaldada por la expectativa en torno a sus próximos resultados.',
+          '## Renta fija: el rendimiento de los Treasuries a 10 años retrocede a 4,94%',
+          'En el mercado de deuda soberana estadounidense también se produjo una reversión vespertina. Tras oscilar después del comunicado y de la señal de nuevos ajustes en 2027, la curva de rendimientos cedió primas tras las aclaraciones de Kevin Warsh.',
+          'Al cierre, el rendimiento del bono del Tesoro a 10 años cayó cerca de 7 puntos básicos hasta ubicarse alrededor del 4,94%, reflejando un reajuste en las apuestas de los inversores sobre el ritmo y el techo del ciclo alcista.',
+          '## Análisis DinhEuro: qué señalan tasas al 4,25% y menor rendimiento de los Treasuries',
+          'La decisión de la Reserva Federal de llevar la tasa al 4%–4,25% y proyectar al menos dos aumentos más en 2027 confirma que la autoridad monetaria no bajará la guardia frente a la inflación persistente. Aun así, el cierre en Nueva York mostró a un mercado capaz de diferenciar un endurecimiento proyectado de un choque abrupto de liquidez.',
+          'En la lectura de la Redacción DinhEuro, la jornada deja tres señales claras para los activos estadounidenses:',
+          '• Lectura equilibrada en la curva: La caída de unos 7 puntos básicos en el Treasury a 10 años hasta 4,94% indica que los inversores percibieron firmeza institucional en el discurso de Warsh sin temor a una escalada desordenada de las tasas.',
+          '• Liderazgo en tecnología y semiconductores: La recuperación del Nasdaq y el salto superior al 3% en fabricantes de chips —con Nvidia (+2,3%) y Broadcom (+1,4%)— confirman la preferencia por compañías con sólida demanda estructural y capacidad para absorber mayores costos financieros.',
+          '• Selectividad en acciones tradicionales: La estabilidad del S&P 500 y del Dow Jones refleja que, con nuevos ajustes proyectados para 2027, las empresas más dependientes de crédito seguirán bajo estricto escrutinio en los próximos trimestres.',
+        ],
+      },
+    },
+  },
+  {
     id: 'super-quarta-america-latina-fed-copom-cambio-bolsa-2026',
     isoDate: '2026-12-09',
     imageUrl: '/assets/aistudio/image_42402745.png',

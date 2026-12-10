@@ -138,6 +138,7 @@ function detectTopicBucket(article: PublishedNewsArticle): TopicBucket {
     id.includes('ism-55-8') ||
     id.includes('fed-2026') ||
     id.includes('fed-decide-juros') ||
+    id.includes('fed-eleva-juros') ||
     id.includes('juros-bce') ||
     id.includes('juros-japao') ||
     id.includes('ocde-revisa')
