@@ -60,6 +60,94 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'mercados-america-latina-copom-selic-ibovespa-mexico-colombia-2026',
+    isoDate: '2026-12-09',
+    imageUrl: '/assets/aistudio/image_54e38a1a.png',
+    translations: {
+      pt: {
+        tag: 'América Latina, Copom & PIB',
+        title:
+          'Mercados da América Latina: Copom mantém Selic em 13,75%, Ibovespa encerra sequência de quedas e México revisa PIB para cima',
+        summary:
+          'Banco Central do Brasil sinaliza juros altos por período prolongado diante de incertezas fiscais, enquanto bolsa brasileira sobe 0,23% aos 168.112 pontos; no cenário regional, México projeta avanço de 1,9% em 2026 e alonga dívida até 2047, ao passo que Colômbia enfrenta retração de 0,8% e alertas climáticos do El Niño.',
+        dateAuthor: '09/12/2026 • Redação DinhEuro',
+        source:
+          'Banco Central do Brasil (Copom), B3, Banco do México, Ministério das Finanças do México e indicadores andinos',
+        readingTime: '5 min',
+        keywords: [
+          'copom mantem selic 13 75 dezembro 2026',
+          'ibovespa sobe 0 23 aos 168112 pontos',
+          'mexico revisa pib 1 9 troca divida 2047',
+          'colombia contracao 0 8 el nino inflacao',
+          'mercados america latina dezembro 2026',
+        ],
+        imageAlt:
+          'Mesa de análise financeira da América Latina com bandeiras do Brasil, México, Colômbia, Chile e Peru diante de telas de mercado',
+        fullContent: [
+          'O fechamento desta quarta-feira (9) nos mercados da América Latina expôs velocidades distintas entre os principais países da região diante de juros restritivos e debates fiscais.',
+          '## Brasil: Selic mantida em 13,75% e alívio pontual no Ibovespa',
+          'Na última reunião de 2026, o Copom manteve a Selic em 13,75% ao ano e adotou tom duro ao elevar projeções de inflação, citando incertezas em torno do ajuste fiscal. Na B3, o Ibovespa interrompeu seis pregões de baixa e subiu 0,23%, aos 168.112 pontos.',
+          '## México reforça resiliência e Colômbia sente desaceleração e El Niño',
+          'O México revisou a projeção do PIB de 2026 para 1,9% e concluiu uma troca de dívida de US$ 10 bilhões até 2047, enquanto a Colômbia registrou contração de 0,8% no terceiro trimestre sob alerta de pressões do fenômeno El Niño.',
+        ],
+      },
+      en: {
+        tag: 'Latin America, Copom & GDP',
+        title:
+          'Latin American Markets: Brazil’s Copom Holds Selic at 13.75%, Ibovespa Snaps Losing Streak, and Mexico Lifts GDP Forecast',
+        summary:
+          'Brazil’s central bank signals rates will stay elevated longer amid fiscal uncertainty while the local equity benchmark ticks up 0.23% to 168,112 points; regionally, Mexico projects 1.9% growth in 2026 and extends debt maturities to 2047 as Colombia posts a 0.8% contraction and El Niño risks.',
+        dateAuthor: 'Dec 09, 2026 • DinhEuro Editorial',
+        source:
+          'Central Bank of Brazil (Copom), B3, Bank of Mexico, Mexico Finance Ministry, and Andean macro data',
+        readingTime: '5 min',
+        keywords: [
+          'brazil copom holds selic 13 75 december 2026',
+          'ibovespa rises 0 23 to 168112 points',
+          'mexico lifts gdp forecast 1 9 debt swap 2047',
+          'colombia contraction 0 8 el nino inflation',
+          'latin america financial markets december 2026',
+        ],
+        imageAlt:
+          'Latin American financial research desk with flags of Brazil, Mexico, Colombia, Chile, and Peru in front of trading monitors',
+        fullContent: [
+          'Wednesday’s close (December 9) across Latin American markets highlighted diverging economic trajectories under tight monetary policy and fiscal debate.',
+          '## Brazil: Selic Held at 13.75% and Mild Ibovespa Relief',
+          'At its final policy meeting of 2026, Brazil’s Copom held the Selic rate at 13.75% and raised inflation projections amid fiscal uncertainty, while the Ibovespa snapped a six-day losing streak with a 0.23% gain to 168,112 points.',
+          '## Mexico Lifts Growth Outlook as Colombia Faces Contraction and El Niño',
+          'Mexico raised its 2026 GDP forecast to 1.9% alongside a US$ 10 billion debt swap extending maturities to 2047, whereas Colombia posted a 0.8% quarterly contraction amid growing El Niño inflation risks.',
+        ],
+      },
+      es: {
+        tag: 'América Latina, Copom y PIB',
+        title:
+          'Mercados de América Latina: el Copom mantiene la Selic en 13,75%, el Ibovespa corta racha bajista y México revisa el PIB al alza',
+        summary:
+          'El Banco Central de Brasil anticipa tasas altas por más tiempo ante dudas fiscales mientras la bolsa sube 0,23% a 168.112 puntos; en la región, México proyecta crecer 1,9% en 2026 y extiende deuda hasta 2047, mientras Colombia sufre una caída del 0,8% y alertas por El Niño.',
+        dateAuthor: '09/12/2026 • Redacción DinhEuro',
+        source:
+          'Banco Central de Brasil (Copom), B3, Banco de México, Secretaría de Hacienda de México e indicadores andinos',
+        readingTime: '5 min',
+        keywords: [
+          'copom mantiene selic 13 75 diciembre 2026',
+          'ibovespa sube 0 23 a 168112 puntos',
+          'mexico revisa pib 1 9 canje deuda 2047',
+          'colombia contraccion 0 8 el nino inflacion',
+          'mercados america latina diciembre 2026',
+        ],
+        imageAlt:
+          'Mesa de análisis financiero de América Latina con banderas de Brasil, México, Colombia, Chile y Perú frente a monitores bursátiles',
+        fullContent: [
+          'El cierre de este miércoles (9) en los mercados latinoamericanos dejó en evidencia ritmos económicos divergentes bajo políticas monetarias restrictivas y debates fiscales.',
+          '## Brasil: Selic en 13,75% y alivio puntual en el Ibovespa',
+          'En su última reunión de 2026, el Copom mantuvo la Selic en 13,75% anual y elevó sus proyecciones de inflación por la incertidumbre fiscal, mientras el Ibovespa rompió seis caídas seguidas al subir 0,23% hasta 168.112 puntos.',
+          '## México mejora previsión de PIB y Colombia enfrenta contracción y El Niño',
+          'México elevó su previsión del PIB 2026 al 1,9% y ejecutó un canje de deuda por US$ 10.000 millones hasta 2047, mientras Colombia retrocedió un 0,8% en el tercer trimestre bajo alertas climáticas de El Niño.',
+        ],
+      },
+    },
+  },
+  {
     id: 'fed-eleva-juros-4-25-sinaliza-2027-wall-street-estabilidade-2026',
     isoDate: '2026-12-09',
     imageUrl: '/assets/aistudio/image_c0437350.png',

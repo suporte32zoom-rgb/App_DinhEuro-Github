@@ -13,6 +13,128 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'mercados-america-latina-copom-selic-ibovespa-mexico-colombia-2026',
+    isoDate: '2026-12-09',
+    imageUrl: '/assets/aistudio/image_54e38a1a.png',
+    categories: ['Macro & Bancos Centrais', 'Mercados & B3', 'Política & Fiscal'],
+    translations: {
+      pt: {
+        tag: 'América Latina, Copom & PIB',
+        title:
+          'Mercados da América Latina: Copom mantém Selic em 13,75%, Ibovespa encerra sequência de quedas e México revisa PIB para cima',
+        summary:
+          'Banco Central do Brasil sinaliza juros altos por período prolongado diante de incertezas fiscais, enquanto bolsa brasileira sobe 0,23% aos 168.112 pontos; no cenário regional, México projeta avanço de 1,9% em 2026 e alonga dívida até 2047, ao passo que Colômbia enfrenta retração de 0,8% e alertas climáticos do El Niño.',
+        dateAuthor: '09/12/2026 • Redação DinhEuro',
+        source:
+          'Banco Central do Brasil (Copom), B3, Banco do México, Ministério das Finanças do México e indicadores andinos',
+        readingTime: '5 min',
+        keywords: [
+          'copom mantem selic 13 75 dezembro 2026',
+          'ibovespa sobe 0 23 aos 168112 pontos',
+          'mexico revisa pib 1 9 troca divida 2047',
+          'colombia contracao 0 8 el nino inflacao',
+          'mercados america latina dezembro 2026',
+        ],
+        imageAlt:
+          'Mesa de análise financeira da América Latina com bandeiras do Brasil, México, Colômbia, Chile e Peru diante de telas de mercado',
+        fullContent: [
+          'O fechamento desta quarta-feira (9) nos mercados financeiros da América Latina refletiu a combinação entre decisões restritivas de política monetária, ajustes fiscais em debate e desempenhos econômicos distintos entre as principais praças da região. Enquanto o Brasil manteve a taxa básica de juros em patamar elevado e ensaiou uma recuperação pontual na bolsa, o México reforçou sinais de resiliência na atividade e o mercado da Colômbia assimilou números mais fracos de crescimento.',
+          '## Brasil: Selic mantida em 13,75% e alívio pontual no Ibovespa',
+          'Na última reunião de política monetária de 2026, o Comitê de Política Monetária (Copom) do Banco Central do Brasil decidiu manter a taxa Selic em 13,75% ao ano. No comunicado, a autoridade monetária elevou suas projeções de inflação e adotou postura cautelosa, apontando a desancoragem das expectativas e as incertezas em torno da aprovação do pacote de ajuste fiscal no Congresso Nacional como razões para sustentar os juros em nível restritivo por mais tempo.',
+          'Na renda variável brasileira, o Ibovespa conseguiu interromper uma série de seis sessões consecutivas de baixa, encerrando o pregão com leve alta de 0,23%, aos 168.112 pontos. O movimento ocorreu em meio à digestão da alta de 0,25 ponto percentual promovida pelo Federal Reserve e à cautela dos investidores locais com a tramitação da proposta fiscal, cujo desenho fortemente apoiado no aumento de receitas ainda desperta ceticismo no mercado.',
+          '## México: revisão positiva do PIB e alongamento da dívida até 2047',
+          'Em contraste com a cautela observada no mercado brasileiro, o México apresentou indicadores mais construtivos tanto na atividade econômica quanto na gestão de passivos públicos:',
+          '• Crescimento revisado para 1,9%: Analistas do setor privado e o banco central mexicano elevaram a projeção de expansão do Produto Interno Bruto (PIB) de 2026 para 1,9%, apoiados pelo bom desempenho das exportações manufatureiras e pela resiliência da economia doméstica.',
+          '• Gestão da dívida soberana: Paralelamente, o Ministério das Finanças concluiu uma operação de troca de dívida no montante de US$ 10 bilhões, alongando vencimentos de curto prazo denominados em pesos mexicanos para títulos com maturidade até 2047.',
+          '## Colômbia e riscos climáticos: contração e alerta com o El Niño',
+          'No front andino, a economia da Colômbia registrou contração trimestral de 0,8% no terceiro trimestre de 2026, resultado que levou casas de análise a revisarem para baixo as estimativas de crescimento do país para 2026 e 2027.',
+          'Além da perda de fôlego da atividade econômica e da necessidade de consolidação fiscal em países como Brasil e Colômbia, o fortalecimento do fenômeno climático El Niño neste fim de 2026 acrescenta novos vetores de risco para a região — com potencial de pressão inflacionária sobre alimentos e energia, além de maior exposição a sinistros nos setores segurador e energético latino-americanos.',
+          '## Análise DinhEuro: Divergência fiscal e monetária amplia seletividade na América Latina',
+          'O encerramento desta quarta-feira deixa evidente que a América Latina entra na reta final de 2026 em velocidades distintas, exigindo do investidor regional uma leitura cada vez mais individualizada por país. Na avaliação da Redação DinhEuro, três vetores concentram a atenção para o início de 2027:',
+          '• Prêmio de risco atrelado à credibilidade fiscal: A manutenção da Selic em 13,75% ao ano com tom mais duro do Copom e a desaceleração de 0,8% na Colômbia mostram que mercados com contas públicas sob pressão enfrentam maior custo de financiamento e menor espaço para estimular a atividade sem comprometer a inflação.',
+          '• Vantagem relativa para quem alonga prazos e exporta: O movimento do México — combinando revisão do PIB para 1,9% com a troca de US$ 10 bilhões em dívida até 2047 — reduz vulnerabilidades de curto prazo e explica por que o país segue atraindo fluxo defensivo dentro do bloco latino-americano.',
+          '• Risco climático no radar da inflação de 2027: O avanço do El Niño funciona como um fator adicional de alerta para os bancos centrais da região, já que choques na geração de energia e na oferta agrícola podem dificultar ainda mais o trabalho de desinflação nos próximos trimestres.',
+        ],
+      },
+      en: {
+        tag: 'Latin America, Copom & GDP',
+        title:
+          'Latin American Markets: Brazil’s Copom Holds Selic at 13.75%, Ibovespa Snaps Losing Streak, and Mexico Lifts GDP Forecast',
+        summary:
+          'Brazil’s central bank signals rates will stay elevated longer amid fiscal uncertainty while the local equity benchmark ticks up 0.23% to 168,112 points; regionally, Mexico projects 1.9% growth in 2026 and extends debt maturities to 2047 as Colombia posts a 0.8% contraction and El Niño risks.',
+        dateAuthor: 'Dec 09, 2026 • DinhEuro Editorial',
+        source:
+          'Central Bank of Brazil (Copom), B3, Bank of Mexico, Mexico Finance Ministry, and Andean macro data',
+        readingTime: '5 min read',
+        keywords: [
+          'brazil copom holds selic 13 75 december 2026',
+          'ibovespa rises 0 23 to 168112 points',
+          'mexico lifts gdp forecast 1 9 debt swap 2047',
+          'colombia contraction 0 8 el nino inflation',
+          'latin america financial markets december 2026',
+        ],
+        imageAlt:
+          'Latin American financial research desk with flags of Brazil, Mexico, Colombia, Chile, and Peru in front of trading monitors',
+        fullContent: [
+          'Wednesday’s close (December 9) across Latin American financial markets reflected the interplay between restrictive monetary policy decisions, ongoing fiscal consolidation debates, and diverging economic performances among the region’s major trading hubs. While Brazil kept its benchmark policy rate at an elevated level and staged a modest equity rebound, Mexico reinforced signs of resilience in economic activity and Colombia’s market absorbed weaker growth data.',
+          '## Brazil: Selic Held at 13.75% and Mild Relief for the Ibovespa',
+          'At its final monetary policy meeting of 2026, the Central Bank of Brazil’s Monetary Policy Committee (Copom) voted to hold the Selic benchmark rate at 13.75% per year. In its post-meeting statement, the monetary authority raised its inflation projections and adopted a cautious tone, pointing to unanchored inflation expectations and uncertainty over Congressional approval of the government’s fiscal adjustment package as key reasons to keep interest rates restrictive for a prolonged period.',
+          'In Brazilian equities, the Ibovespa managed to snap a six-session losing streak, ending Wednesday with a slight gain of 0.23% at 168,112 points. The session unfolded as local trading desks digested the Federal Reserve’s 0.25 percentage-point rate hike alongside investor caution over Brazil’s fiscal bill, whose heavy reliance on revenue-raising measures continues to face market skepticism.',
+          '## Mexico: Upward GDP Revision and Sovereign Debt Extension to 2047',
+          'In contrast to the cautious tone prevailing in Brazilian assets, Mexico delivered more constructive signals across both macroeconomic output and public liability management:',
+          '• Growth outlook raised to 1.9%: Private-sector economists and the Bank of Mexico lifted their 2026 Gross Domestic Product (GDP) growth projection to 1.9%, supported by solid manufacturing export performance and resilient domestic demand.',
+          '• Sovereign debt management: Simultaneously, Mexico’s Finance Ministry completed a US$ 10 billion sovereign debt exchange, rolling short-term peso-denominated obligations into longer-dated bonds maturing out to 2047.',
+          '## Colombia and Climate Risks: Economic Contraction and El Niño Alert',
+          'On the Andean front, Colombia’s economy posted a 0.8% quarterly contraction in the third quarter of 2026, prompting research desks to trim growth forecasts for both 2026 and 2027.',
+          'Beyond slowing activity and pressing fiscal consolidation needs in countries such as Brazil and Colombia, a strengthening El Niño weather pattern at the close of 2026 adds fresh risk vectors across the region—carrying potential inflationary pressure on food and power prices alongside heightened claims exposure for Latin American insurance and energy firms.',
+          '## DinhEuro Analysis: Fiscal and Monetary Divergence Sharpens Selectivity Across Latin America',
+          'Wednesday’s market close underscores that Latin America enters the final stretch of 2026 moving at distinct speeds, demanding increasingly country-specific positioning from regional investors. In DinhEuro Editorial’s assessment, three key themes stand out heading into early 2027:',
+          '• Risk premia tied to fiscal credibility: Copom’s decision to hold the Selic at 13.75% with hawkish guidance and Colombia’s 0.8% contraction illustrate that markets with strained public finances face higher borrowing costs and narrower room to support growth without reigniting inflation.',
+          '• Relative edge for debt extension and exports: Mexico’s combination of a 1.9% GDP forecast upgrade and a US$ 10 billion liability exchange to 2047 eases near-term refinancing vulnerabilities and helps explain why defensive institutional flows continue gravitating toward Mexican assets.',
+          '• Climate shocks on the 2027 inflation radar: An intensifying El Niño acts as an additional warning signal for regional central banks, as disruptions to power generation and agricultural supply could further complicate disinflation over the coming quarters.',
+        ],
+      },
+      es: {
+        tag: 'América Latina, Copom y PIB',
+        title:
+          'Mercados de América Latina: el Copom mantiene la Selic en 13,75%, el Ibovespa corta racha bajista y México revisa el PIB al alza',
+        summary:
+          'El Banco Central de Brasil anticipa tasas altas por más tiempo ante dudas fiscales mientras la bolsa sube 0,23% a 168.112 puntos; en la región, México proyecta crecer 1,9% en 2026 y extiende deuda hasta 2047, mientras Colombia sufre una caída del 0,8% y alertas por El Niño.',
+        dateAuthor: '09/12/2026 • Redacción DinhEuro',
+        source:
+          'Banco Central de Brasil (Copom), B3, Banco de México, Secretaría de Hacienda de México e indicadores andinos',
+        readingTime: '5 min',
+        keywords: [
+          'copom mantiene selic 13 75 diciembre 2026',
+          'ibovespa sube 0 23 a 168112 puntos',
+          'mexico revisa pib 1 9 canje deuda 2047',
+          'colombia contraccion 0 8 el nino inflacion',
+          'mercados america latina diciembre 2026',
+        ],
+        imageAlt:
+          'Mesa de análisis financiero de América Latina con banderas de Brasil, México, Colombia, Chile y Perú frente a monitores bursátiles',
+        fullContent: [
+          'El cierre de este miércoles (9) en los mercados financieros de América Latina reflejó la combinación entre decisiones restrictivas de política monetaria, debates fiscales en curso y desempeños económicos dispares entre las principales plazas de la región. Mientras Brasil mantuvo su tasa de referencia en un nivel elevado y ensayó una leve recuperación bursátil, México reforzó señales de resiliencia económica y el mercado colombiano asimiló cifras de crecimiento más débiles.',
+          '## Brasil: Selic mantenida en 13,75% y alivio puntual en el Ibovespa',
+          'En su última reunión de política monetaria de 2026, el Comité de Política Monetaria (Copom) del Banco Central de Brasil decidió mantener la tasa Selic en 13,75% anual. En su comunicado, la autoridad monetaria elevó sus proyecciones de inflación y adoptó una postura cautelosa, citando el desanclaje de las expectativas y la incertidumbre en torno a la aprobación del paquete fiscal en el Congreso como argumentos para sostener tasas restrictivas durante más tiempo.',
+          'En la renta variable brasileña, el Ibovespa logró interrumpir una racha de seis sesiones consecutivas a la baja, cerrando la jornada con un ligero avance del 0,23%, hasta los 168.112 puntos. El movimiento se produjo mientras el mercado digería la subida de 0,25 puntos porcentuales aplicada por la Reserva Federal y mantenía la cautela sobre el proyecto fiscal, cuyo fuerte énfasis en el aumento de ingresos aún genera escepticismo.',
+          '## México: revisión positiva del PIB y extensión de deuda hasta 2047',
+          'En contraste con la cautela observada en los activos brasileños, México presentó señales más constructivas tanto en la actividad económica como en la gestión de sus pasivos soberanos:',
+          '• Crecimiento revisado al 1,9%: Analistas privados y el banco central mexicano elevaron la proyección de expansión del Producto Interno Bruto (PIB) de 2026 al 1,9%, impulsados por las exportaciones manufactureras y la solidez de la demanda interna.',
+          '• Gestión de la deuda soberana: En paralelo, la Secretaría de Hacienda completó una operación de canje de deuda por US$ 10.000 millones, extendiendo vencimientos de corto plazo denominados en pesos mexicanos hacia bonos con vencimiento hasta 2047.',
+          '## Colombia y riesgos climáticos: contracción y alerta por El Niño',
+          'En el frente andino, la economía de Colombia registró una contracción trimestral del 0,8% en el tercer trimestre de 2026, un resultado que llevó a diversas firmas de análisis a recortar sus previsiones de crecimiento para 2026 y 2027.',
+          'Además de la desaceleración económica y la exigencia de consolidación fiscal en países como Brasil y Colombia, el fortalecimiento del fenómeno climático El Niño hacia el cierre de 2026 introduce nuevos vectores de riesgo regional, con potencial presión inflacionaria sobre alimentos y energía, así como mayor siniestralidad en los sectores asegurador y energético latinoamericanos.',
+          '## Análisis DinhEuro: la divergencia fiscal y monetaria amplía la selectividad regional',
+          'El cierre de este miércoles deja claro que América Latina entra en la recta final de 2026 a distintas velocidades, exigiendo una lectura cada vez más diferenciada por país. En la evaluación de la Redacción DinhEuro, tres factores concentran la atención de cara al inicio de 2027:',
+          '• Prima de riesgo ligada a la credibilidad fiscal: La permanencia de la Selic en 13,75% con tono firme del Copom y la contracción del 0,8% en Colombia muestran que las economías con cuentas públicas presionadas enfrentan mayores costos de financiamiento y menor margen para estimular la actividad sin reavivar la inflación.',
+          '• Ventaja relativa para quienes alargan plazos y exportan: La combinación en México de una mejora del PIB al 1,9% y un canje de deuda de US$ 10.000 millones hasta 2047 reduce vulnerabilidades de corto plazo y explica el flujo defensivo hacia sus activos.',
+          '• Riesgo climático en el radar inflacionario de 2027: El avance de El Niño representa una señal de alerta adicional para los bancos centrales de la región, ya que eventuales choques en generación eléctrica y oferta agrícola pueden dificultar la desinflación en los próximos trimestres.',
+        ],
+      },
+    },
+  },
+  {
     id: 'fed-eleva-juros-4-25-sinaliza-2027-wall-street-estabilidade-2026',
     isoDate: '2026-12-09',
     imageUrl: '/assets/aistudio/image_c0437350.png',
