@@ -79,11 +79,16 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Não intercepta scripts/requisições do Google Analytics (GA4/GTM) nem SEO raiz
+  // Não intercepta scripts/requisições do Google AdSense, Google Analytics (GA4/GTM), ads.txt nem SEO raiz
   if (
+    url.hostname.includes('googlesyndication.com') ||
+    url.hostname.includes('doubleclick.net') ||
+    url.hostname.includes('googleadservices.com') ||
+    url.hostname.includes('adtrafficquality.google') ||
     url.hostname.includes('googletagmanager.com') ||
     url.hostname.includes('google-analytics.com') ||
     url.hostname.includes('analytics.google.com') ||
+    url.pathname === '/ads.txt' ||
     url.pathname === '/robots.txt' ||
     url.pathname === '/sitemap.xml'
   ) {

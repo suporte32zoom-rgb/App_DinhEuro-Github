@@ -688,8 +688,8 @@ test('/guia-cambio-remessas and /politica-monetaria-juros editorial pages, 301 r
   assert.ok(seoSource.includes("email: 'admin@dinheuro.com'"), 'seo.ts organization schema must use admin@dinheuro.com');
   assert.ok(!seoSource.includes('admin@dinheiro.com'), 'seo.ts must not contain admin@dinheiro.com');
 
-  // 2. Preserve GA4 and PWA manifest in index.html without Google AdSense code
-  assert.ok(!/adsbygoogle\.js|googlesyndication|google-adsense-account|ca-pub-7845011898892939/i.test(indexHtml), 'Google AdSense code must be removed from index.html');
+  // 2. Preserve AdSense, GA4, and PWA manifest in index.html
+  assert.ok(indexHtml.includes('ca-pub-3011578265816871'), 'Google AdSense client ID must remain in index.html');
   assert.ok(indexHtml.includes('G-XS3S97LWQC'), 'Google Analytics ID must remain in index.html');
   assert.ok(indexHtml.includes('./manifest.webmanifest'), 'PWA manifest link must remain in index.html');
   assert.ok(indexHtml.includes('serviceWorker'), 'PWA service worker registration must remain in index.html');
@@ -1270,7 +1270,7 @@ test('dedicated /noticias/:slug article pages replace modal triggers with full-p
   assert.ok(!forbiddenTerms.test(detailViewSource));
 });
 
-test('public/404.html redirects cleanly without AdSense scripts, unknown SPA routes fall back to "/", and index.html/ads.txt contain no Google AdSense code', async () => {
+test('public/404.html redirects cleanly without AdSense scripts, unknown SPA routes fall back to "/", and ads.txt/robots.txt/index.html AdSense remain intact', async () => {
   const fs = await import('node:fs');
   const path = await import('node:path');
   const { resolveInitialOrPopStateRoute } = await import('../context/MarketContext.tsx');
@@ -1281,10 +1281,20 @@ test('public/404.html redirects cleanly without AdSense scripts, unknown SPA rou
   assert.ok(!/adsbygoogle\.js|googlesyndication|google-adsense-account|ca-pub-/i.test(html404));
 
   const indexHtml = fs.readFileSync(path.resolve(process.cwd(), 'index.html'), 'utf8');
-  assert.ok(!/adsbygoogle\.js|googlesyndication|google-adsense-account|ca-pub-7845011898892939/i.test(indexHtml));
+  assert.ok(
+    indexHtml.includes(
+      'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3011578265816871'
+    )
+  );
+  assert.ok(
+    indexHtml.includes('<meta name="google-adsense-account" content="ca-pub-3011578265816871">')
+  );
 
-  assert.equal(fs.existsSync(path.resolve(process.cwd(), 'public/ads.txt')), false);
-  assert.equal(fs.existsSync(path.resolve(process.cwd(), 'ads.txt')), false);
+  const publicAdsTxt = fs.readFileSync(path.resolve(process.cwd(), 'public/ads.txt'), 'utf8');
+  assert.equal(publicAdsTxt.trim(), 'google.com, pub-3011578265816871, DIRECT, f08c47fec0942fa0');
+
+  const rootAdsTxt = fs.readFileSync(path.resolve(process.cwd(), 'ads.txt'), 'utf8');
+  assert.equal(rootAdsTxt.trim(), 'google.com, pub-3011578265816871, DIRECT, f08c47fec0942fa0');
 
   const robotsTxt = fs.readFileSync(path.resolve(process.cwd(), 'public/robots.txt'), 'utf8');
   assert.ok(robotsTxt.includes('Sitemap: https://dinheuro.com/sitemap.xml'));
