@@ -9,7 +9,6 @@ import {
   FileText,
   Calendar,
   Globe2,
-  SlidersHorizontal,
 } from 'lucide-react';
 import { useMarket } from '../context/MarketContext';
 import { useI18n } from '../i18n/I18nContext';
@@ -22,7 +21,6 @@ import {
   type NewsEditorialCategory,
 } from '../data/newsEditorialArticles';
 import { toInsightSchemaInput } from '../components/DailyInsightsSidebar';
-import { EditorialDraftReviewPanel } from '../components/EditorialDraftReviewPanel';
 import { deriveArticleRegion, getLocalizedRegionName } from '../types/editorialPauta';
 import {
   getInstitutionalDossiersSchemaInputs,
@@ -253,14 +251,13 @@ const FEATURED_EDITORIAL_NOTE: Record<
 };
 
 export const NewsView: React.FC = () => {
-  const { refreshData, openArticle, publishedDynamicNews, editorialDrafts } = useMarket();
+  const { refreshData, openArticle, publishedDynamicNews } = useMarket();
   const { lang } = useI18n();
   const tNews = VIEWS_TRANSLATIONS[lang].news;
   const insightsCopy = DAILY_INSIGHTS_UI_COPY[lang];
   const [filterCategory, setFilterCategory] = useState<string>('all');
   const [newsSearch, setNewsSearch] = useState<string>('');
   const [isRefreshing, setIsRefreshing] = useState(false);
-  const [showEditorialDesk, setShowEditorialDesk] = useState(false);
 
   const categories = [
     { id: 'all', label: tNews.allNews },
@@ -372,31 +369,9 @@ export const NewsView: React.FC = () => {
           </p>
         </div>
 
-        {/* Action Bar (Editorial Desk Toggle + Search + Refresh) */}
-        <div className="flex flex-wrap items-center gap-2.5 w-full sm:w-auto">
-          <button
-            type="button"
-            onClick={() => setShowEditorialDesk((prev) => !prev)}
-            className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border text-xs font-bold transition cursor-pointer flex-shrink-0 ${
-              showEditorialDesk
-                ? 'bg-[#003399] text-white border-[#003399] dark:bg-emerald-600 dark:border-emerald-500'
-                : 'bg-[#FFFFFF] dark:bg-slate-900 border-[#CBD5E1] dark:border-slate-700/80 text-[#003399] dark:text-emerald-300 hover:border-[#003399]/60 dark:hover:border-emerald-500/60'
-            }`}
-          >
-            <SlidersHorizontal className="w-3.5 h-3.5" />
-            <span>
-              {lang === 'en'
-                ? 'Editorial Queue'
-                : lang === 'es'
-                ? 'Mesa Editorial'
-                : 'Mesa Editorial · Pauta'}
-            </span>
-            <span className="px-1.5 py-0.5 rounded bg-[#E3F7F2] dark:bg-emerald-500/20 text-[#006B52] dark:text-emerald-300 text-[10px] font-extrabold tabular-nums">
-              {editorialDrafts.length}
-            </span>
-          </button>
-
-          <div className="relative flex-1 sm:w-64">
+        {/* Action Bar (Search + Refresh) */}
+        <div className="flex items-center gap-2.5 w-full sm:w-auto">
+          <div className="relative flex-1 sm:w-72">
             <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-[#475569] dark:text-slate-400" />
             <input
               type="text"
@@ -417,10 +392,6 @@ export const NewsView: React.FC = () => {
           </button>
         </div>
       </div>
-
-      {showEditorialDesk && (
-        <EditorialDraftReviewPanel onClose={() => setShowEditorialDesk(false)} />
-      )}
 
       {/* Category Pills (responsive, touch-friendly) */}
       <div className="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">

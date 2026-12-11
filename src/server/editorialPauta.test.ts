@@ -175,4 +175,11 @@ test('frontend editorial views and seed content contain zero images and zero AI/
       `${relPath} must not expose AI/API/build/hosting terminology on frontend`
     );
   }
+
+  const newsViewContent = fs.readFileSync(
+    path.resolve(process.cwd(), 'src/views/NewsView.tsx'),
+    'utf8'
+  );
+  assert.ok(!newsViewContent.includes('EditorialDraftReviewPanel'));
+  assert.ok(!newsViewContent.includes('Mesa Editorial'));
 });
