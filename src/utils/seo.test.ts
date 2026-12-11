@@ -369,7 +369,17 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
     path.resolve(process.cwd(), 'src/components/EditorialInsightModal.tsx'),
     'utf8'
   );
-  assert.ok(/data-overlay-dark="true"\s+className="pointer-events-none absolute inset-0/.test(newsViewSource));
+  const sidebarSource = fs.readFileSync(
+    path.resolve(process.cwd(), 'src/components/DailyInsightsSidebar.tsx'),
+    'utf8'
+  );
+  const detailViewSource = fs.readFileSync(
+    path.resolve(process.cwd(), 'src/views/NewsArticleDetailView.tsx'),
+    'utf8'
+  );
+  assert.ok(!/<img\b/i.test(newsViewSource), 'NewsView must be strictly text-only without <img>');
+  assert.ok(!/<img\b/i.test(sidebarSource), 'DailyInsightsSidebar must be strictly text-only without <img>');
+  assert.ok(!/<img\b/i.test(detailViewSource), 'NewsArticleDetailView must be strictly text-only without <img>');
   assert.ok(modalSource.includes('data-overlay-dark="true"\n            className="pointer-events-none absolute inset-0'));
 });
 

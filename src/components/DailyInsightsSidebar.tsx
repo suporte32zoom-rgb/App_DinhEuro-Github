@@ -1,9 +1,10 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useEffect, useMemo } from 'react';
 import {
   Newspaper,
   ChevronRight,
-  Globe2,
+  Clock,
   BookOpen,
+  Globe2,
 } from 'lucide-react';
 import { useI18n } from '../i18n/I18nContext';
 import {
@@ -19,6 +20,7 @@ import {
   type EditorialArticleSchemaInput,
 } from '../utils/seo';
 import { useMarket } from '../context/MarketContext';
+import { deriveArticleRegion, getLocalizedRegionName } from '../types/editorialPauta';
 
 function extractIsoDate(dateAuthor: string, fallbackIso?: string): string {
   if (fallbackIso) return fallbackIso;
@@ -76,11 +78,21 @@ export const DailyInsightsSidebar: React.FC<DailyInsightsSidebarProps> = ({
   variant = 'desktop',
 }) => {
   const { lang } = useI18n();
-  const { openArticle } = useMarket();
+  const { openArticle, publishedDynamicInsights } = useMarket();
   const copy = DAILY_INSIGHTS_UI_COPY[lang];
-  const items = useMemo(() => DAILY_INSIGHTS_ITEMS.slice(0, MAX_DAILY_INSIGHTS), []);
 
-  const [failedThumbIds, setFailedThumbIds] = useState<Record<string, boolean>>({});
+  const items = useMemo(() => {
+    const merged: DailyInsightItem[] = [];
+    const seen = new Set<string>();
+    for (const item of [...publishedDynamicInsights, ...DAILY_INSIGHTS_ITEMS]) {
+      if (seen.has(item.id)) continue;
+      seen.add(item.id);
+      merged.push(item);
+      if (merged.length >= MAX_DAILY_INSIGHTS) break;
+    }
+    return merged;
+  }, [publishedDynamicInsights]);
+
   const isMobileVariant = variant === 'mobile';
   const headingId = isMobileVariant ? 'daily-insights-heading-mobile' : 'daily-insights-heading';
 
@@ -116,11 +128,14 @@ export const DailyInsightsSidebar: React.FC<DailyInsightsSidebarProps> = ({
         </span>
       </div>
 
-      {/* Lista de cards navegando para página completa dedicada */}
-      <div className="space-y-3">
+      {/* Lista editorial somente texto com badge de região/tema, data e tempo de leitura */}
+      <div className="space-y-2.5">
         {items.map((item) => {
-          const loc = item.translations[lang];
-          const thumbFailed = !!failedThumbIds[item.id];
+          const loc = item.translations[lang] || item.translations.pt;
+          const regionLabel = getLocalizedRegionName(
+            deriveArticleRegion({ id: item.id, tag: loc.tag, title: loc.title }),
+            lang
+          );
           return (
             <a
               key={item.id}
@@ -130,37 +145,31 @@ export const DailyInsightsSidebar: React.FC<DailyInsightsSidebarProps> = ({
                 e.preventDefault();
                 openArticle(item.id);
               }}
-              className="w-full text-left flex items-start gap-3 p-3 rounded-xl bg-[#F4F7F9] dark:bg-slate-900/60 hover:bg-[#E6EEFF]/60 dark:hover:bg-slate-800/90 border border-[#E2E8F0] dark:border-slate-800/70 hover:border-[#003399]/40 dark:hover:border-emerald-500/40 transition cursor-pointer group"
+              className="w-full text-left block p-3.5 rounded-xl bg-[#F4F7F9] dark:bg-slate-900/60 hover:bg-[#E6EEFF]/60 dark:hover:bg-slate-800/90 border border-[#E2E8F0] dark:border-slate-800/70 hover:border-[#003399]/40 dark:hover:border-emerald-500/40 transition cursor-pointer group space-y-2"
             >
-              {/* Miniatura discreta */}
-              <div className="w-20 h-16 rounded-lg overflow-hidden shrink-0 bg-[#E2E8F0] dark:bg-[#070d18] border border-[#E2E8F0] dark:border-slate-800 flex items-center justify-center">
-                {!thumbFailed ? (
-                  <img
-                    src={item.imageUrl}
-                    alt={loc.imageAlt}
-                    referrerPolicy="no-referrer"
-                    onError={() =>
-                      setFailedThumbIds((prev) => ({ ...prev, [item.id]: true }))
-                    }
-                    className="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition duration-300"
-                  />
-                ) : (
-                  <Globe2 className="w-6 h-6 text-[#003399] dark:text-emerald-400/80" />
-                )}
+              <div className="flex items-center justify-between gap-2">
+                <div className="flex items-center gap-1.5 min-w-0">
+                  <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-[#003399] dark:text-sky-300 bg-[#E6EEFF] dark:bg-[#003399]/35 px-1.5 py-0.5 rounded border border-[#003399]/20 dark:border-sky-400/25 shrink-0">
+                    <Globe2 className="w-2.5 h-2.5 shrink-0" />
+                    {regionLabel}
+                  </span>
+                  <span className="text-[10px] font-semibold uppercase tracking-wider text-[#006B52] dark:text-emerald-400 bg-[#E3F7F2] dark:bg-emerald-500/10 px-1.5 py-0.5 rounded border border-[#009B77]/25 dark:border-emerald-500/20 truncate">
+                    {loc.tag}
+                  </span>
+                </div>
+                <span className="inline-flex items-center gap-1 text-[10px] font-semibold text-[#475569] dark:text-slate-400 shrink-0 tabular-nums">
+                  <Clock className="w-3 h-3 text-[#D99B00] dark:text-amber-400" />
+                  {loc.readingTime || '5 min'}
+                </span>
               </div>
 
-              {/* Tag, Título conciso e Data */}
-              <div className="min-w-0 flex-1 space-y-1">
-                <span className="inline-block text-[10px] font-semibold uppercase tracking-wider text-[#006B52] dark:text-emerald-400 bg-[#E3F7F2] dark:bg-emerald-500/10 px-1.5 py-0.5 rounded border border-[#009B77]/25 dark:border-emerald-500/20">
-                  {loc.tag}
-                </span>
-                <h3 className="text-xs font-bold text-[#0F172A] dark:text-slate-100 group-hover:text-[#003399] dark:group-hover:text-white leading-snug line-clamp-2">
-                  {loc.title}
-                </h3>
-                <div className="flex items-center justify-between gap-2 pt-0.5 text-[10px] text-[#475569] dark:text-slate-400">
-                  <span className="truncate">{loc.dateAuthor}</span>
-                  <ChevronRight className="w-3.5 h-3.5 text-[#003399] dark:text-emerald-400 shrink-0 group-hover:translate-x-0.5 transition-transform" />
-                </div>
+              <h3 className="text-xs sm:text-[13px] font-bold text-[#0F172A] dark:text-slate-100 group-hover:text-[#003399] dark:group-hover:text-white leading-snug line-clamp-2">
+                {loc.title}
+              </h3>
+
+              <div className="flex items-center justify-between gap-2 pt-0.5 text-[10px] text-[#475569] dark:text-slate-400">
+                <span className="truncate">{loc.dateAuthor}</span>
+                <ChevronRight className="w-3.5 h-3.5 text-[#003399] dark:text-emerald-400 shrink-0 group-hover:translate-x-0.5 transition-transform" />
               </div>
             </a>
           );

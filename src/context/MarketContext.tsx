@@ -17,7 +17,29 @@ import {
   MarketSentimentResult,
 } from '../utils/finance';
 import { normalizePriceBounds } from '../utils/marketParsing';
-import { getPublishedArticleBySlug } from '../data/newsArticleDirectory';
+import {
+  getPublishedArticleBySlug,
+  type PublishedNewsArticle,
+} from '../data/newsArticleDirectory';
+import type { DailyInsightItem, DailyInsightLocalized } from '../data/dailyInsights';
+import type {
+  NewsEditorialArticle,
+  NewsEditorialCategory,
+} from '../data/newsEditorialArticles';
+import {
+  DAILY_EDITORIAL_SEED_BATCH,
+  INITIAL_PAUTA_DATE,
+} from '../data/dailyEditorialSeed';
+import type { EditorialPautaItem, EditorialRegion } from '../types/editorialPauta';
+import {
+  createManualPautaDraft,
+  deletePautaItem,
+  fetchEditorialPauta,
+  generateDailyPautaBatch,
+  publishPautaItem,
+  unpublishPautaItem,
+  updatePautaDraft,
+} from '../services/editorialPautaClient';
 
 export function extractNewsArticleSlug(pathname: string): string | null {
   const normalized = normalizeRoutePath(pathname);
@@ -207,6 +229,46 @@ interface MarketContextType {
   setTheme: (theme: ThemeMode) => void;
   apiSourceSummary: string;
   riskAppetite: MarketSentimentResult;
+  editorialPautaItems: EditorialPautaItem[];
+  editorialDrafts: EditorialPautaItem[];
+  publishedDynamicInsights: DailyInsightItem[];
+  publishedDynamicNews: NewsEditorialArticle[];
+  allPublishedDynamicArticles: PublishedNewsArticle[];
+  lastPautaDate: string | null;
+  isGeneratingPauta: boolean;
+  pautaStatusMessage: string | null;
+  findPublishedArticle: (slug: string | null | undefined) => PublishedNewsArticle | null;
+  generateDailyPauta: (force?: boolean) => Promise<void>;
+  createManualDraft: (input: {
+    region: EditorialRegion;
+    tag: string;
+    title: string;
+    summary: string;
+    source: string;
+    readingTime?: string;
+    fullContent: string[];
+    categories?: NewsEditorialCategory[];
+    publishToInsights?: boolean;
+    publishToNews?: boolean;
+  }) => Promise<void>;
+  saveEditorialDraft: (
+    id: string,
+    patch: {
+      region?: EditorialRegion;
+      categories?: NewsEditorialCategory[];
+      publishToInsights?: boolean;
+      publishToNews?: boolean;
+      pt?: Partial<DailyInsightLocalized>;
+      en?: Partial<DailyInsightLocalized>;
+      es?: Partial<DailyInsightLocalized>;
+    }
+  ) => Promise<void>;
+  publishEditorialDraft: (
+    id: string,
+    targets?: { publishToInsights?: boolean; publishToNews?: boolean }
+  ) => Promise<void>;
+  unpublishEditorialDraft: (id: string) => Promise<void>;
+  discardEditorialDraft: (id: string) => Promise<void>;
 }
 
 const MarketContext = createContext<MarketContextType | undefined>(undefined);
@@ -306,6 +368,14 @@ export const MarketProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   const [displayCurrency, setDisplayCurrency] = useState<'BRL' | 'EUR' | 'USD'>('BRL');
   const [apiSourceSummary, setApiSourceSummary] = useState<string>('Bolsas Mundiais • Câmbio Interbancário • Criptoativos Globais');
 
+  const [editorialPautaItems, setEditorialPautaItems] = useState<EditorialPautaItem[]>(
+    DAILY_EDITORIAL_SEED_BATCH
+  );
+  const [lastPautaDate, setLastPautaDate] = useState<string | null>(INITIAL_PAUTA_DATE);
+  const [pautaLoaded, setPautaLoaded] = useState<boolean>(false);
+  const [isGeneratingPauta, setIsGeneratingPauta] = useState<boolean>(false);
+  const [pautaStatusMessage, setPautaStatusMessage] = useState<string | null>(null);
+
   const assetsRef = useRef<MarketAsset[]>(assets);
   useEffect(() => {
     assetsRef.current = assets;
@@ -360,6 +430,98 @@ export const MarketProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     }
   }, [portfolio]);
 
+  // Load daily editorial pauta drafts and published items
+  useEffect(() => {
+    let active = true;
+    fetchEditorialPauta()
+      .then((state) => {
+        if (!active) return;
+        setEditorialPautaItems(state.items);
+        setLastPautaDate(state.lastGeneratedDate);
+        setPautaLoaded(true);
+      })
+      .catch(() => {
+        if (!active) return;
+        setPautaLoaded(true);
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const editorialDrafts = useMemo(
+    () => editorialPautaItems.filter((item) => item.status === 'draft'),
+    [editorialPautaItems]
+  );
+
+  const publishedDynamicInsights = useMemo<DailyInsightItem[]>(
+    () =>
+      editorialPautaItems
+        .filter((item) => item.status === 'published' && item.publishToInsights)
+        .map((item) => ({
+          id: item.id,
+          isoDate: item.isoDate,
+          translations: item.translations,
+        })),
+    [editorialPautaItems]
+  );
+
+  const publishedDynamicNews = useMemo<NewsEditorialArticle[]>(
+    () =>
+      editorialPautaItems
+        .filter((item) => item.status === 'published' && item.publishToNews)
+        .map((item) => ({
+          id: item.id,
+          isoDate: item.isoDate,
+          categories: item.categories,
+          translations: item.translations,
+        })),
+    [editorialPautaItems]
+  );
+
+  const allPublishedDynamicArticles = useMemo<PublishedNewsArticle[]>(
+    () =>
+      editorialPautaItems
+        .filter((item) => item.status === 'published')
+        .map((item) => ({
+          id: item.id,
+          isoDate: item.isoDate,
+          categories: item.categories,
+          translations: item.translations,
+        })),
+    [editorialPautaItems]
+  );
+
+  const findPublishedArticle = useCallback(
+    (slug: string | null | undefined): PublishedNewsArticle | null => {
+      if (!slug) return null;
+      const clean = slug.trim().toLowerCase();
+      if (!clean) return null;
+      const dynamicMatch = allPublishedDynamicArticles.find(
+        (item) => item.id.toLowerCase() === clean
+      );
+      if (dynamicMatch) return dynamicMatch;
+      return getPublishedArticleBySlug(clean);
+    },
+    [allPublishedDynamicArticles]
+  );
+
+  // If user opened /noticias/<dynamic-published-slug> directly, restore it once pauta finishes loading
+  useEffect(() => {
+    if (!pautaLoaded || typeof window === 'undefined') return;
+    const path = normalizeRoutePath(window.location.pathname);
+    if (!path.startsWith('/noticias/')) return;
+    const rawSlug = path.slice('/noticias/'.length).split('/')[0];
+    if (!rawSlug) return;
+    const matchedDynamic = allPublishedDynamicArticles.find(
+      (item) => item.id.toLowerCase() === decodeURIComponent(rawSlug).trim().toLowerCase()
+    );
+    if (matchedDynamic && activeArticleSlug !== matchedDynamic.id) {
+      setActiveTabState('noticias');
+      setActiveArticleSlug(matchedDynamic.id);
+    }
+  }, [pautaLoaded, allPublishedDynamicArticles, activeArticleSlug]);
+
   // Dynamically synchronize <link rel="canonical"> in <head> and redirect legacy/unknown paths to "/" immediately
   useEffect(() => {
     const routePath =
@@ -368,6 +530,16 @@ export const MarketProvider: React.FC<{ children: React.ReactNode }> = ({ childr
         : TAB_ROUTE_MAP[activeTab] || '/';
     syncCanonicalLink(routePath);
     if (typeof window !== 'undefined') {
+      const currentPath = normalizeRoutePath(window.location.pathname);
+      if (!pautaLoaded && currentPath.startsWith('/noticias/')) {
+        return;
+      }
+      if (
+        currentPath.startsWith('/noticias/') &&
+        findPublishedArticle(currentPath.slice('/noticias/'.length).split('/')[0])
+      ) {
+        return;
+      }
       const resolved = resolveInitialOrPopStateRoute(window.location.pathname, window.location.hash);
       if (resolved.replacePath && window.location.pathname !== resolved.replacePath) {
         try {
@@ -377,11 +549,21 @@ export const MarketProvider: React.FC<{ children: React.ReactNode }> = ({ childr
         }
       }
     }
-  }, [activeTab, activeArticleSlug]);
+  }, [activeTab, activeArticleSlug, pautaLoaded, findPublishedArticle]);
 
   // Listen to popstate for browser back/forward buttons
   useEffect(() => {
     const handlePopState = () => {
+      const path = normalizeRoutePath(window.location.pathname);
+      if (path.startsWith('/noticias/')) {
+        const rawSlug = path.slice('/noticias/'.length).split('/')[0];
+        const dynamicMatch = findPublishedArticle(rawSlug);
+        if (dynamicMatch) {
+          setActiveTabState('noticias');
+          setActiveArticleSlug(dynamicMatch.id);
+          return;
+        }
+      }
       const resolved = resolveInitialOrPopStateRoute(window.location.pathname, window.location.hash);
       if (resolved.replacePath && window.location.pathname !== resolved.replacePath) {
         try {
@@ -396,7 +578,7 @@ export const MarketProvider: React.FC<{ children: React.ReactNode }> = ({ childr
 
     window.addEventListener('popstate', handlePopState);
     return () => window.removeEventListener('popstate', handlePopState);
-  }, []);
+  }, [findPublishedArticle]);
 
   const setActiveTab = useCallback((tab: NavigationTab) => {
     setActiveArticleSlug(null);
@@ -416,23 +598,103 @@ export const MarketProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     }
   }, []);
 
-  const openArticle = useCallback((slug: string) => {
-    const matched = getPublishedArticleBySlug(slug);
-    const resolvedSlug = matched?.id ?? slug.trim();
-    if (!resolvedSlug) return;
-    setActiveTabState('noticias');
-    setActiveArticleSlug(resolvedSlug);
-    if (typeof window !== 'undefined') {
-      const targetRoute = `/noticias/${resolvedSlug}`;
-      if (normalizeRoutePath(window.location.pathname) !== targetRoute || window.location.pathname !== targetRoute) {
-        try {
-          window.history.pushState(null, '', targetRoute);
-        } catch {
-          // ignore in environments with restricted history
+  const openArticle = useCallback(
+    (slug: string) => {
+      const matched = findPublishedArticle(slug);
+      const resolvedSlug = matched?.id ?? slug.trim();
+      if (!resolvedSlug) return;
+      setActiveTabState('noticias');
+      setActiveArticleSlug(resolvedSlug);
+      if (typeof window !== 'undefined') {
+        const targetRoute = `/noticias/${resolvedSlug}`;
+        if (normalizeRoutePath(window.location.pathname) !== targetRoute || window.location.pathname !== targetRoute) {
+          try {
+            window.history.pushState(null, '', targetRoute);
+          } catch {
+            // ignore in environments with restricted history
+          }
         }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       }
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+    },
+    [findPublishedArticle]
+  );
+
+  const generateDailyPauta = useCallback(async (force: boolean = true) => {
+    setIsGeneratingPauta(true);
+    setPautaStatusMessage(null);
+    try {
+      const res = await generateDailyPautaBatch(force);
+      setEditorialPautaItems(res.state.items);
+      setLastPautaDate(res.state.lastGeneratedDate);
+      if (res.message) {
+        setPautaStatusMessage(res.message);
+      }
+    } finally {
+      setIsGeneratingPauta(false);
     }
+  }, []);
+
+  const createManualDraft = useCallback(
+    async (input: {
+      region: EditorialRegion;
+      tag: string;
+      title: string;
+      summary: string;
+      source: string;
+      readingTime?: string;
+      fullContent: string[];
+      categories?: NewsEditorialCategory[];
+      publishToInsights?: boolean;
+      publishToNews?: boolean;
+    }) => {
+      const next = await createManualPautaDraft(input);
+      setEditorialPautaItems(next.items);
+      setLastPautaDate(next.lastGeneratedDate);
+      setPautaStatusMessage('Novo rascunho criado e aguardando revisão.');
+    },
+    []
+  );
+
+  const saveEditorialDraft = useCallback(
+    async (
+      id: string,
+      patch: {
+        region?: EditorialRegion;
+        categories?: NewsEditorialCategory[];
+        publishToInsights?: boolean;
+        publishToNews?: boolean;
+        pt?: Partial<DailyInsightLocalized>;
+        en?: Partial<DailyInsightLocalized>;
+        es?: Partial<DailyInsightLocalized>;
+      }
+    ) => {
+      const next = await updatePautaDraft(id, patch);
+      setEditorialPautaItems(next.items);
+      setPautaStatusMessage('Alterações do rascunho salvas.');
+    },
+    []
+  );
+
+  const publishEditorialDraft = useCallback(
+    async (id: string, targets?: { publishToInsights?: boolean; publishToNews?: boolean }) => {
+      const next = await publishPautaItem(id, targets);
+      setEditorialPautaItems(next.items);
+      setPautaStatusMessage('Matéria publicada nos blocos selecionados.');
+    },
+    []
+  );
+
+  const unpublishEditorialDraft = useCallback(async (id: string) => {
+    const next = await unpublishPautaItem(id);
+    setEditorialPautaItems(next.items);
+    setPautaStatusMessage('Matéria movida novamente para rascunho.');
+  }, []);
+
+  const discardEditorialDraft = useCallback(async (id: string) => {
+    const next = await deletePautaItem(id);
+    setEditorialPautaItems(next.items);
+    setPautaStatusMessage('Item removido da pauta editorial.');
   }, []);
 
   const openAcademyCourse = useCallback(
@@ -573,6 +835,21 @@ export const MarketProvider: React.FC<{ children: React.ReactNode }> = ({ childr
         setTheme,
         apiSourceSummary,
         riskAppetite,
+        editorialPautaItems,
+        editorialDrafts,
+        publishedDynamicInsights,
+        publishedDynamicNews,
+        allPublishedDynamicArticles,
+        lastPautaDate,
+        isGeneratingPauta,
+        pautaStatusMessage,
+        findPublishedArticle,
+        generateDailyPauta,
+        createManualDraft,
+        saveEditorialDraft,
+        publishEditorialDraft,
+        unpublishEditorialDraft,
+        discardEditorialDraft,
       }}
     >
       {children}

@@ -1,0 +1,328 @@
+{
+  "lastGeneratedDate": "2026-12-11",
+  "items": [
+    {
+      "id": "eua-cpi-3-7-reforca-fed-derruba-bolsas-europa-euro-2026",
+      "isoDate": "2026-12-11",
+      "batchDate": "2026-12-11",
+      "region": "EUA",
+      "status": "draft",
+      "publishToInsights": true,
+      "publishToNews": true,
+      "categories": [
+        "Macro & Bancos Centrais",
+        "Macro & Câmbio",
+        "Mercados & B3"
+      ],
+      "createdAt": "2026-12-11T08:00:00.000Z",
+      "translations": {
+        "pt": {
+          "tag": "Fed, Inflação & Câmbio",
+          "title": "Inflação dos EUA a 3,7% reforça postura firme do Fed, derruba bolsas europeias e amplia pressão sobre o euro",
+          "summary": "Índice de Preços ao Consumidor norte-americano de novembro em 3,7% ao ano sustenta o aperto do Federal Reserve para a faixa de 4,00% a 4,25%; STOXX 600 recua cerca de 2% enquanto o dólar se mantém fortalecido e o par EUR/USD caminha para a sétima semana seguida de perda.",
+          "dateAuthor": "11/12/2026 • Redação DinhEuro",
+          "source": "Departamento do Trabalho dos Estados Unidos, Federal Reserve e fechamento das bolsas europeias",
+          "readingTime": "5 min",
+          "keywords": [
+            "inflacao eua cpi 3 7 novembro 2026",
+            "federal reserve juros 4 00 4 25 dot plot 2027",
+            "stoxx 600 recua 2 por cento bolsas europa",
+            "dolar dxy eur usd sete semanas queda",
+            "cambio eua europa dezembro 2026"
+          ],
+          "imageAlt": "",
+          "fullContent": [
+            "Os mercados financeiros internacionais atravessam esta sexta-feira (11) sob forte reprecificação de juros após a leitura de 3,7% na variação anual do Índice de Preços ao Consumidor (CPI) dos Estados Unidos referente a novembro confirmar que a inflação norte-americana segue quase duas vezes acima da meta oficial de 2%. O dado reforçou o recado duro dado nesta semana pelo Comitê Federal de Mercado Aberto (FOMC), que elevou a taxa básica em 0,25 ponto percentual para o intervalo de 4,00% a 4,25% ao ano e sinalizou ao menos mais dois apertos ao longo de 2027.",
+            "## Pressão inflacionária nos EUA sustenta dólar e Treasuries",
+            "Com o consumo interno resiliente e o mercado de trabalho ainda apertado nos Estados Unidos, os operadores de renda fixa passaram a consolidar a expectativa de juros restritivos por um período mais longo. O índice DXY, que mede o desempenho do dólar frente a uma cesta de divisas desenvolvidas, manteve-se próximo das máximas de vários meses, reduzindo o espaço para alívio cambial tanto na Europa quanto em economias emergentes.",
+            "• Diferencial de juros favorável ao dólar: A combinação entre a segunda alta do Fed em 2026 e projeções mais duras para 2027 amplia a atratividade dos títulos do Tesouro norte-americano, drenando liquidez de ativos considerados mais sensíveis ao custo do capital.",
+            "• Impacto sobre o par EUR/USD: Pressionado pela leitura mais firme da economia dos Estados Unidos, o euro caminha para completar a sétima semana consecutiva de desvalorização frente ao dólar, mesmo às vésperas de nova decisão de política monetária na Zona do Euro.",
+            "## Reflexo nas bolsas da Europa e seletividade nos setores cíclicos",
+            "Na Europa, a leitura simultânea de inflação persistente nos Estados Unidos e expectativa de novo aperto monetário provocou realização generalizada nos pregões. O índice pan-europeu STOXX 600 recuou cerca de 2%, atingindo o menor nível em duas semanas, com destaque negativo para ações de bancos e empresas ligadas ao setor de energia.",
+            "A perda de fôlego das bolsas europeias mostra que o mercado passou a cobrar prêmios maiores para manter exposição a empresas dependentes de financiamento ou expostas à desaceleração do crédito no bloco.",
+            "## Análise DinhEuro: O que o choque de inflação americana exige do câmbio global",
+            "O encadeamento entre a decisão unânime de 12 votos a zero no Federal Reserve e um CPI anual de 3,7% altera o equilíbrio de portfólios para o arranque de 2027. Na avaliação da Redação DinhEuro, três pontos merecem acompanhamento próximo:",
+            "• Custo global de financiamento mais alto: Empresas exportadoras e importadoras do eixo Brasil–União Europeia–EUA enfrentam taxas de desconto mais elevadas no dólar, exigindo maior disciplina na gestão de capital de giro em moeda estrangeira.",
+            "• Volatilidade nas paridades cruzadas: Enquanto o dólar sustenta força estrutural, movimentos no par EUR/USD tendem a amplificar oscilações no câmbio comercial do euro frente ao real, demandando atenção redobrada ao fechamento de remessas e contratos internacionais.",
+            "• Foco redobrado nos próximos bancos centrais: Com o Fed já posicionado para 2027, toda a atenção das mesas globais volta-se agora para a capacidade de resposta do Banco Central Europeu na próxima semana e para a leitura dos fluxos comerciais no encerramento do trimestre."
+          ]
+        },
+        "en": {
+          "tag": "Fed, Inflation & FX",
+          "title": "U.S. Inflation at 3.7% Reinforces Fed Tightening, Weighs on European Equities, and Pressures the Euro",
+          "summary": "November U.S. CPI holding at 3.7% year-over-year validates the Federal Reserve’s hike to the 4.00%–4.25% target range; Europe’s STOXX 600 slips roughly 2% as the U.S. dollar holds firm and EUR/USD tracks a seventh consecutive weekly decline.",
+          "dateAuthor": "Dec 11, 2026 • DinhEuro Editorial",
+          "source": "U.S. Bureau of Labor Statistics, Federal Reserve (FOMC), and European equity market close",
+          "readingTime": "5 min",
+          "keywords": [
+            "us cpi inflation 3 7 november 2026",
+            "federal reserve rates 4 00 4 25 dot plot 2027",
+            "stoxx 600 drops 2 percent european stocks",
+            "dollar dxy eur usd seventh weekly loss",
+            "us europe fx macro december 2026"
+          ],
+          "imageAlt": "",
+          "fullContent": [
+            "International financial markets entered Friday (December 11) repricing global interest-rate paths after November’s U.S. Consumer Price Index (CPI) came in at 3.7% year-over-year, nearly double the Federal Reserve’s 2% target. The reading reinforced the firm stance adopted earlier this week by the Federal Open Market Committee (FOMC), which raised its benchmark policy rate by 25 basis points to a 4.00%–4.25% range and projected two further increases across 2027.",
+            "## Sticky U.S. Inflation Supports the Dollar and Sovereign Yields",
+            "Supported by resilient household spending and tight U.S. labor conditions, fixed-income desks consolidated expectations for restrictive monetary policy well into next year. The U.S. Dollar Index (DXY) stayed near multi-month highs, leaving limited room for currency relief across both European and emerging-market trading floors.",
+            "• Rate differentials favoring the dollar: The Fed’s second hike of 2026 combined with firmer 2027 guidance increases the relative yield appeal of U.S. Treasury securities, tightening global financial conditions for capital-intensive sectors.",
+            "• Ongoing strain on EUR/USD: Driven by firmer U.S. macro momentum, the euro is tracking toward its seventh straight weekly decline against the dollar even ahead of next week’s European Central Bank policy meeting.",
+            "## Spillover to European Equities and Cyclical Sectors",
+            "Across Europe, the combination of stubborn U.S. inflation and tighter global liquidity triggered broad risk-off selling. The pan-European STOXX 600 index fell roughly 2% to a two-week low, paced by steep pullbacks across banking and energy stocks.",
+            "The retreat across major European exchanges underscores heightened investor sensitivity to credit conditions and margin durability as borrowing costs climb across developed economies.",
+            "## DinhEuro Analysis: What Sticky U.S. Inflation Means for Global Currencies",
+            "Pairing a unanimous 12–0 Federal Reserve rate hike with 3.7% headline U.S. inflation reshapes cross-border hedging priorities entering 2027. In DinhEuro Editorial’s view, three developments warrant close monitoring:",
+            "• Elevated dollar funding costs: Importers and exporters operating across the Brazil–European Union–U.S. corridor face higher dollar-denominated discount rates, raising the importance of disciplined working-capital management.",
+            "• Cross-rate sensitivity for EUR/BRL: While the greenback retains structural support, shifts in EUR/USD directly influence commercial euro quotes against the real, requiring careful timing for international transfers and trade contracts.",
+            "• Spotlight on European policymakers: With the Fed’s late-2026 move now absorbed, global desks turn immediately to how decisively the European Central Bank responds next week to persistent energy and core inflation risks."
+          ]
+        },
+        "es": {
+          "tag": "Fed, Inflación y Divisas",
+          "title": "Inflación en EE. UU. al 3,7% refuerza el tono firme de la Fed, golpea a las bolsas europeas y presiona al euro",
+          "summary": "El IPC estadounidense de noviembre en 3,7% interanual respalda la subida de tasas de la Reserva Federal al rango de 4,00%–4,25%; el índice europeo STOXX 600 cae cerca de un 2% mientras el dólar sigue sólido y el par EUR/USD suma siete semanas de retroceso.",
+          "dateAuthor": "11/12/2026 • Redacción DinhEuro",
+          "source": "Departamento de Trabajo de EE. UU., Reserva Federal (FOMC) y cierre bursátil europeo",
+          "readingTime": "5 min",
+          "keywords": [
+            "inflacion eeuu ipc 3 7 noviembre 2026",
+            "reserva federal tasas 4 00 4 25 proyecciones 2027",
+            "stoxx 600 cae 2 por ciento bolsas europa",
+            "dolar dxy eur usd siete semanas caida",
+            "cambio eeuu europa diciembre 2026"
+          ],
+          "imageAlt": "",
+          "fullContent": [
+            "Los mercados financieros internacionales transitan este viernes (11) una nueva recalibración de tasas tras confirmarse que el Índice de Precios al Consumidor (IPC) de noviembre en Estados Unidos alcanzó el 3,7% interanual, casi el doble de la meta del 2% fijada por la Reserva Federal. El dato reforzó el mensaje firme emitido esta semana por el FOMC, que elevó la tasa de referencia en 0,25 puntos porcentuales hasta el rango de 4,00%–4,25% anual y proyectó al menos dos subidas adicionales en 2027.",
+            "## Inflación persistente en EE. UU. fortalece al dólar",
+            "Apoyados en la solidez del consumo privado y de la demanda laboral estadounidense, los operadores de renta fija consolidaron apuestas por condiciones monetarias restrictivas durante más tiempo. El índice DXY permaneció cerca de máximos de varios meses, limitando el margen de recuperación tanto en monedas europeas como en divisas emergentes.",
+            "• Diferencial de tasas favorable al dólar: La segunda subida de la Fed en 2026 junto con una guía más dura para 2027 incrementa el atractivo de los bonos del Tesoro estadounidense frente a activos de mayor riesgo.",
+            "• Presión sostenida sobre el par EUR/USD: Condicionado por el impulso macroeconómico estadounidense, el euro se encamina a su séptima caída semanal consecutiva frente al dólar en la antesala de la reunión del Banco Central Europeo.",
+            "## Impacto en las bolsas europeas y sectores cíclicos",
+            "En Europa, la combinación de inflación resistente en Estados Unidos y expectativa de mayor restricción monetaria provocó ventas generalizadas. El índice paneuropeo STOXX 600 cedió alrededor de un 2% hasta mínimos de dos semanas, liderado por retrocesos en banca y energía.",
+            "Este ajuste refleja una mayor exigencia de primas de riesgo sobre compañías sensibles al costo del crédito y a eventuales desaceleraciones de la demanda regional.",
+            "## Análisis DinhEuro: qué exige la inflación estadounidense al comercio y las divisas",
+            "La convergencia entre una decisión unánime de 12–0 en la Reserva Federal y un IPC anual del 3,7% redefine la cobertura cambiaria de cara a 2027. Según la Redacción DinhEuro, tres factores resultan decisivos:",
+            "• Costo financiero global más elevado: Exportadores e importadores del eje Brasil–Unión Europea–EE. UU. enfrentan tasas de descuento más exigentes en dólares, requiriendo mayor rigor en la gestión de liquidez internacional.",
+            "• Mayor sensibilidad en cruces cambiarios: Mientras el dólar mantenga fortaleza estructural, los movimientos del par EUR/USD seguirán amplificando oscilaciones en el euro comercial frente al real y otras monedas de la región.",
+            "• Atención inmediata al BCE: Con la postura de la Reserva Federal ya descontada, las mesas globales observan si el Banco Central Europeo adoptará un mensaje igual de firme en su última cita monetaria del año."
+          ]
+        }
+      }
+    },
+    {
+      "id": "zona-euro-inflacao-3-7-pressao-bce-juros-2-75-2026",
+      "isoDate": "2026-12-11",
+      "batchDate": "2026-12-11",
+      "region": "União Europeia",
+      "status": "draft",
+      "publishToInsights": true,
+      "publishToNews": true,
+      "categories": [
+        "Macro & Bancos Centrais",
+        "Macro & Câmbio"
+      ],
+      "createdAt": "2026-12-11T08:02:00.000Z",
+      "translations": {
+        "pt": {
+          "tag": "União Europeia, BCE & Juros",
+          "title": "Zona do Euro mantém inflação em 3,7% e coloca BCE sob pressão para elevar juros a 2,75% na próxima semana",
+          "summary": "Pressões persistentes nos custos de energia e nos serviços mantêm os preços na Zona do Euro bem acima da meta de 2%; mercado aguarda a decisão do Banco Central Europeu em Frankfurt e sinais sobre possíveis novos ajustes no primeiro trimestre de 2027.",
+          "dateAuthor": "11/12/2026 • Redação DinhEuro",
+          "source": "Eurostat, Banco Central Europeu (BCE) e projeções institucionais da Zona do Euro",
+          "readingTime": "5 min",
+          "keywords": [
+            "inflacao zona do euro 3 7 novembro 2026",
+            "banco central europeu bce taxa deposito 2 75",
+            "energia geopolitica precos europa 2026",
+            "politica monetaria bce 2027 marco",
+            "euro comercial comercio exterior uniao europeia"
+          ],
+          "imageAlt": "",
+          "fullContent": [
+            "A seis dias da última reunião de política monetária de 2026 do Banco Central Europeu (BCE), os dados de inflação da Zona do Euro em 3,7% no acumulado de 12 meses até novembro consolidaram a expectativa de novo aperto monetário em Frankfurt. Embora abaixo dos picos observados em ciclos anteriores, a taxa permanece significativamente distante da meta de 2% no médio prazo, mantendo a autoridade monetária em estado de alerta.",
+            "## Custos de energia e rigidez nos serviços limitam alívio em Frankfurt",
+            "O comportamento dos preços ao consumidor no bloco europeu continua sendo influenciado pela volatilidade dos contratos de energia ligada às tensões geopolíticas internacionais e pela recomposição salarial no setor de serviços. Esse quadro dificulta a convergência rápida da inflação cheia e aumenta a importância do comunicado que acompanhará a decisão da próxima semana.",
+            "• Expectativa imediata sobre a taxa de depósito: O consenso das mesas financeiras europeias aponta para elevação da taxa de depósito para 2,75% ao ano na reunião de dezembro.",
+            "• Debate sobre o início de 2027: Parte dos economistas enxerga o movimento de dezembro como etapa avançada do ciclo restritivo, mas a persistência da inflação energética mantém aberto o debate sobre eventuais ajustes adicionais em março de 2027.",
+            "## Reflexos no crédito europeu e nas relações comerciais com o Mercosul",
+            "Taxas de juros mais elevadas na Zona do Euro encarecem o crédito corporativo na Alemanha, França, Espanha e Itália, ao mesmo tempo em que fortalecem a base de rendimento da dívida soberana europeia. Para empresas brasileiras e sul-americanas que mantêm comércio regular com o bloco europeu, o ambiente de juros em 2,75% combina demanda europeia mais seletiva com necessidade de planejamento cambial preciso.",
+            "## Análise DinhEuro: O equilíbrio delicado entre inflação e atividade na União Europeia",
+            "O Banco Central Europeu chega ao encerramento de 2026 diante de um dilema clássico: sustentar a credibilidade no combate à inflação de 3,7% sem aprofundar a desaceleração industrial nas maiores economias do bloco. Na leitura da Redação DinhEuro, três vetores definem o cenário europeu:",
+            "• Credibilidade na ancoragem de preços: Um ajuste para 2,75% com discurso cauteloso busca evitar que choques externos de energia contaminem as expectativas de inflação para 2027 e 2028.",
+            "• Efeito sobre o euro comercial: A sinalização de Frankfurt em relação ao ritmo de 2027 será decisiva para determinar se o euro encontra suporte frente ao dólar e mantém tração acima de R$ 6,20 no mercado brasileiro.",
+            "• Seletividade para exportadores do Mercosul: Com o custo financeiro mais alto na Europa, cadeias industriais e agroalimentares conectadas ao eixo União Europeia–Mercosul tendem a priorizar contratos de longo prazo e proteção cambial estruturada."
+          ]
+        },
+        "en": {
+          "tag": "European Union, ECB & Rates",
+          "title": "Eurozone Inflation Holds at 3.7%, Putting Pressure on the ECB to Raise Rates to 2.75% Next Week",
+          "summary": "Persistent energy costs and services inflation keep consumer prices well above the 2% target; markets look to Frankfurt for next week’s European Central Bank rate decision and signals on possible early-2027 tightening.",
+          "dateAuthor": "Dec 11, 2026 • DinhEuro Editorial",
+          "source": "Eurostat, European Central Bank (ECB), and Eurozone institutional forecasts",
+          "readingTime": "5 min",
+          "keywords": [
+            "eurozone inflation 3 7 november 2026",
+            "european central bank ecb deposit rate 2 75",
+            "europe energy inflation geopolitics 2026",
+            "ecb monetary policy outlook march 2027",
+            "eur brl trade european union mercosur"
+          ],
+          "imageAlt": "",
+          "fullContent": [
+            "Six days ahead of the European Central Bank’s (ECB) final policy meeting of 2026, Eurozone headline inflation holding at 3.7% year-over-year in November has cemented market expectations for another interest-rate increase in Frankfurt. While down from prior cycle peaks, price growth remains materially above the ECB’s 2% medium-term goal, keeping Governing Council officials firmly on guard.",
+            "## Energy Volatility and Services Stickiness Restrict Room for Relief",
+            "Consumer price dynamics across the currency bloc continue to reflect volatile energy costs linked to international geopolitical tensions alongside sticky services inflation. Together, those forces slow the return toward price stability and raise the stakes for next week’s policy statement and press conference.",
+            "• Consensus on the deposit facility: European money markets broadly price an increase in the ECB deposit rate to 2.75% per year at next week’s December decision.",
+            "• Early-2027 policy debate: While several economists expect December to mark a late stage of the tightening cycle, persistent energy pressures keep the possibility of an additional move—potentially as early as March 2027—firmly on the table.",
+            "## Implications for European Credit and Mercosur Trade Ties",
+            "Higher benchmark rates across the Eurozone raise corporate borrowing costs in Germany, France, Spain, and Italy while lifting European sovereign bond yields. For Brazilian and South American exporters trading with the European Union, a 2.75% policy backdrop pairs more selective European industrial demand with heightened attention to euro exchange-rate hedging.",
+            "## DinhEuro Analysis: Balancing Price Stability Against Industrial Momentum in the EU",
+            "The European Central Bank closes 2026 navigating a delicate trade-off: defending inflation credibility at 3.7% without deepening industrial softness across core member states. In DinhEuro Editorial’s view, three themes define the European outlook:",
+            "• Anchoring medium-term expectations: Raising the deposit rate to 2.75% while maintaining data-dependent guidance aims to stop external energy shocks from spilling into 2027 wage and price contracts.",
+            "• Direction for the commercial euro: Frankfurt’s guidance on 2027 will determine whether the euro stabilizes against the U.S. dollar and preserves structural support in EUR/BRL trading.",
+            "• Contract discipline along the EU–Mercosur corridor: With tighter credit conditions in Europe, agribusiness and manufacturing exporters along the EU–Mercosur axis face stronger incentives to lock in predictable FX pricing."
+          ]
+        },
+        "es": {
+          "tag": "Unión Europea, BCE y Tasas",
+          "title": "La Zona del Euro mantiene la inflación en 3,7% y presiona al BCE para subir las tasas al 2,75% la próxima semana",
+          "summary": "Los costos energéticos y la rigidez en servicios mantienen los precios muy por encima de la meta del 2%; el mercado aguarda la reunión del Banco Central Europeo en Fráncfort y señales sobre eventuales ajustes en el inicio de 2027.",
+          "dateAuthor": "11/12/2026 • Redacción DinhEuro",
+          "source": "Eurostat, Banco Central Europeo (BCE) y previsiones institucionales de la Zona del Euro",
+          "readingTime": "5 min",
+          "keywords": [
+            "inflacion zona euro 3 7 noviembre 2026",
+            "banco central europeo bce tasa deposito 2 75",
+            "energia tensiones geopoliticas europa 2026",
+            "politica monetaria bce marzo 2027",
+            "euro comercial comercio exterior union europea"
+          ],
+          "imageAlt": "",
+          "fullContent": [
+            "A seis días de la última reunión de política monetaria de 2026 del Banco Central Europeo (BCE), el dato de inflación interanual del 3,7% en la Zona del Euro durante noviembre consolidó las apuestas por un nuevo ajuste monetario en Fráncfort. Aunque inferior a máximos previos, el registro continúa muy por encima del objetivo de estabilidad del 2% a mediano plazo.",
+            "## Costos energéticos y servicios limitan el margen de alivio",
+            "La evolución de los precios en el bloque europeo sigue condicionada por la volatilidad energética asociada a tensiones geopolíticas internacionales y por la persistencia en el componente de servicios. Este escenario dificulta un descenso rápido hacia la meta oficial y concentra la atención en el mensaje que acompañará la decisión de la próxima semana.",
+            "• Expectativa sobre la tasa de depósito: El consenso del mercado europeo anticipa una subida de la tasa de depósito hasta el 2,75% anual en la cita de diciembre.",
+            "• Horizonte de 2027 abierto: Aunque parte de los analistas contempla diciembre como un tramo avanzado del ciclo restrictivo, las presiones energéticas mantienen abierta la opción de otro movimiento en marzo de 2027.",
+            "## Efectos sobre el crédito europeo y el comercio con el Mercosur",
+            "Un mayor costo del dinero en la Zona del Euro encarece la financiación empresarial en las principales economías del bloque y eleva los rendimientos de la deuda soberana europea. Para exportadores e importadores sudamericanos con vínculos comerciales en Europa, este entorno combina una demanda más selectiva con una mayor necesidad de cobertura cambiaria en euros.",
+            "## Análisis DinhEuro: el equilibrio entre inflación y actividad en la Unión Europea",
+            "El Banco Central Europeo cierra 2026 ante un desafío complejo: sostener la credibilidad antiinflacionaria con un IPC del 3,7% sin acentuar el enfriamiento industrial del bloque. Según la Redacción DinhEuro, tres ejes marcan la agenda europea:",
+            "• Anclaje de expectativas: Llevar la tasa al 2,75% con tono prudente busca evitar que los choques energéticos se trasladen a los contratos de precios y salarios de 2027.",
+            "• Soporte para el euro comercial: Las señales de Fráncfort sobre el ritmo de 2027 serán determinantes para el comportamiento del euro frente al dólar y frente a las divisas latinoamericanas.",
+            "• Previsibilidad en el eje Unión Europea–Mercosur: Ante condiciones crediticias más exigentes en Europa, las cadenas exportadoras priorizan plazos claros y protección frente a la volatilidad cambiaria."
+          ]
+        }
+      }
+    },
+    {
+      "id": "copom-projeta-ipca-5-5-selic-13-75-cambio-mercosul-2026",
+      "isoDate": "2026-12-11",
+      "batchDate": "2026-12-11",
+      "region": "Brasil",
+      "status": "draft",
+      "publishToInsights": true,
+      "publishToNews": true,
+      "categories": [
+        "Macro & Bancos Centrais",
+        "Política & Fiscal",
+        "Macro & Câmbio"
+      ],
+      "createdAt": "2026-12-11T08:04:00.000Z",
+      "translations": {
+        "pt": {
+          "tag": "Brasil, Copom & Mercosul",
+          "title": "Copom projeta IPCA a 5,5% com Selic em 13,75% e reforça vigilância sobre câmbio, contas públicas e comércio no Mercosul",
+          "summary": "Banco Central do Brasil aponta expectativa de inflação em 5,5% para 2026 e 5,1% para 2027 diante da desancoragem do Focus e do dólar acima de R$ 5,70; juros restritivos prolongados influenciam custo do crédito e competitividade no bloco regional.",
+          "dateAuthor": "11/12/2026 • Redação DinhEuro",
+          "source": "Banco Central do Brasil (Copom e Boletim Focus), IBGE e indicadores fiscais e comerciais do Mercosul",
+          "readingTime": "6 min",
+          "keywords": [
+            "copom selic 13 75 projecao ipca 5 5 2026",
+            "boletim focus 2027 5 3 desancoragem",
+            "dolar acima de 5 70 real brasileiro",
+            "ajuste fiscal contas publicas brasil 2026",
+            "comercio exterior mercosul uniao europeia brasil"
+          ],
+          "imageAlt": "",
+          "fullContent": [
+            "A leitura detalhada do cenário trazido pelo Comitê de Política Monetária (Copom) nesta semana mostra por que o Banco Central do Brasil optou de forma unânime por manter a taxa Selic em 13,75% ao ano com discurso de serenidade e cautela. Mesmo diante de sinais de desaceleração da atividade doméstica após a retração registrada no terceiro trimestre, a autoridade monetária elevou sua projeção de IPCA para 5,5% em 2026 e 5,1% em 2027, estimando convergência para 3,6% apenas no segundo trimestre de 2028.",
+            "## Desancoragem das expectativas e pressão cambial sustentam juros elevados",
+            "Um dos pontos centrais destacados pela diretoria do Banco Central é a persistência das expectativas de inflação no Boletim Focus em torno de 5,3% para 2027, acima da meta institucional. Somam-se a esse quadro a oscilação do real acima de R$ 5,70 por dólar após a nova alta de juros nos Estados Unidos e a volatilidade das cotações internacionais de energia.",
+            "• Transmissão do câmbio para os preços internos: Com o dólar sustentado em patamar elevado, bens importados e insumos dolarizados exercem pressão contínua sobre cadeias industriais e custos logísticos no país.",
+            "• Sensibilidade fiscal na curva de juros: O mercado doméstico segue avaliando com cautela o desenho do ajuste fiscal apresentado ao Congresso, cobrando medidas estruturais de contenção de despesas para reduzir os prêmios exigidos nos contratos de juros futuros.",
+            "## Efeitos sobre crédito, indústria e integração no Mercosul",
+            "A manutenção da Selic em 13,75% por um horizonte estendido mantém o custo do financiamento corporativo elevado no Brasil, contrastando com a busca por ganhos de eficiência tributária e cadeias de suprimentos mais resilientes no Mercosul. Para o setor exportador e para empresas que negociam sob o eixo Mercosul–União Europeia, a combinação de câmbio depreciado e juros altos favorece receitas em moeda forte, mas encarece investimentos e capital de giro em reais.",
+            "## Análise DinhEuro: O tripé câmbio, fiscal e inflação na entrada de 2027",
+            "Os números do Copom confirmam que não há espaço imediato para relaxamento monetário no Brasil enquanto as expectativas de 2027 não recuarem em direção à meta. Na avaliação da Redação DinhEuro, três fatores definem o acompanhamento econômico nas próximas semanas:",
+            "• Ancoragem fiscal como condição para queda dos juros: Sem avanços consistentes na trajetória da dívida pública, a autoridade monetária tende a preservar o patamar restritivo de 13,75% por mais tempo.",
+            "• Diferencial cambial frente ao dólar e ao euro: O comportamento do real acima de R$ 5,70 e do euro próximo de R$ 6,25 mantém elevada a importância de comparar spread e custo efetivo em remessas e pagamentos internacionais.",
+            "• Posicionamento competitivo no Mercosul: Setores brasileiros integrados ao comércio exterior regional e europeu precisarão equilibrar receitas cambiais favoráveis com gestão rigorosa de custos financeiros domésticos ao longo de 2027."
+          ]
+        },
+        "en": {
+          "tag": "Brazil, Copom & Mercosur",
+          "title": "Brazil’s Copom Projects 5.5% IPCA Inflation at 13.75% Selic, Highlighting FX, Fiscal Discipline, and Mercosur Trade",
+          "summary": "The Central Bank of Brazil sees IPCA inflation at 5.5% in 2026 and 5.1% in 2027 amid unanchored Focus forecasts and the U.S. dollar trading past R$ 5.70; prolonged tight rates shape domestic credit and regional trade competitiveness.",
+          "dateAuthor": "Dec 11, 2026 • DinhEuro Editorial",
+          "source": "Central Bank of Brazil (Copom & Focus Survey), IBGE, and Mercosur fiscal-trade indicators",
+          "readingTime": "6 min",
+          "keywords": [
+            "brazil copom selic 13 75 ipca 5 5 2026",
+            "focus survey 2027 inflation expectations 5 3",
+            "usd brl above 5 70 exchange rate",
+            "brazil fiscal adjustment public debt 2026",
+            "mercosur eu trade brazil competitiveness"
+          ],
+          "imageAlt": "",
+          "fullContent": [
+            "A closer look at the macro projections published this week by Brazil’s Monetary Policy Committee (Copom) clarifies why policymakers voted unanimously to hold the Selic benchmark rate at 13.75% per year while emphasizing serenity and caution. Even alongside signs of softer domestic activity following third-quarter GDP contraction, the central bank lifted its IPCA inflation forecasts to 5.5% for 2026 and 5.1% for 2027, projecting convergence toward 3.6% only by the second quarter of 2028.",
+            "## Unanchored Expectations and FX Pressure Keep Policy Restrictive",
+            "A central concern flagged by Brazil’s monetary authority is that private-sector expectations in the Focus survey continue hovering near 5.3% for 2027, well above the official target. Compounding that challenge, the Brazilian real has weakened past R$ 5.70 per U.S. dollar in the wake of fresh U.S. monetary tightening and international energy-price volatility.",
+            "• Exchange-rate pass-through: A persistently weaker real raises the domestic cost of imported inputs and dollar-linked industrial components, complicating disinflation across manufacturing and logistics chains.",
+            "• Fiscal credibility on the yield curve: Domestic bond markets remain cautious toward the government’s proposed fiscal amendment, looking for durable expenditure discipline before compressing risk premia across long-dated interest-rate contracts.",
+            "## Credit Costs, Domestic Industry, and Mercosur Trade Positioning",
+            "Keeping the Selic rate at 13.75% over an extended horizon keeps local corporate credit expensive across Brazil, even as regional exporters seek supply-chain resilience and tax simplification across Mercosur. For agribusiness and industrial firms operating along the Mercosur–European Union trade corridor, a weaker exchange rate lifts foreign-currency export receipts while raising domestic working-capital expenses.",
+            "## DinhEuro Analysis: Exchange Rates, Fiscal Policy, and Inflation Entering 2027",
+            "Copom’s updated projections signal virtually no room for near-term rate cuts until 2027 inflation expectations begin moving convincingly back toward target. In DinhEuro Editorial’s view, three drivers frame the weeks ahead:",
+            "• Fiscal anchoring as the prerequisite for lower rates: Without credible stabilization in public debt dynamics, Brazil’s central bank is positioned to sustain restrictive borrowing conditions deeper into 2027.",
+            "• Currency spreads in USD/BRL and EUR/BRL: With the dollar above R$ 5.70 and the commercial euro hovering near R$ 6.25, monitoring bank spreads and total effective transfer costs remains essential for cross-border payments.",
+            "• Regional competitiveness within Mercosur: Export-oriented Brazilian firms will need to balance favorable FX translation gains against disciplined domestic debt management throughout the upcoming year."
+          ]
+        },
+        "es": {
+          "tag": "Brasil, Copom y Mercosur",
+          "title": "El Copom proyecta IPCA del 5,5% con Selic en 13,75% y refuerza atención sobre tipo de cambio, cuentas fiscales y Mercosur",
+          "summary": "El Banco Central de Brasil estima una inflación de 5,5% en 2026 y 5,1% en 2027 ante expectativas desancladas y un dólar superior a R$ 5,70; tasas restrictivas prolongadas condicionan el crédito interno y el comercio regional.",
+          "dateAuthor": "11/12/2026 • Redacción DinhEuro",
+          "source": "Banco Central de Brasil (Copom y Boletín Focus), IBGE e indicadores fiscales y comerciales del Mercosur",
+          "readingTime": "6 min",
+          "keywords": [
+            "copom selic 13 75 proyeccion ipca 5 5 2026",
+            "boletin focus 2027 inflacion 5 3",
+            "dolar sobre 5 70 real brasileno",
+            "ajuste fiscal deuda publica brasil 2026",
+            "comercio exterior mercosur union europea brasil"
+          ],
+          "imageAlt": "",
+          "fullContent": [
+            "El análisis detallado de las proyecciones divulgadas esta semana por el Comité de Política Monetaria (Copom) explica por qué el Banco Central de Brasil decidió por unanimidad mantener la tasa Selic en 13,75% anual bajo un mensaje de serenidad y cautela. Incluso frente al enfriamiento de la actividad interna tras la contracción registrada en el tercer trimestre, la autoridad monetaria elevó su previsión del IPCA al 5,5% en 2026 y al 5,1% en 2027, proyectando el 3,6% recién para el segundo trimestre de 2028.",
+            "## Expectativas desancladas y presión cambiaria sostienen tasas elevadas",
+            "Uno de los ejes centrales señalados por la institución es la persistencia de las expectativas del Boletín Focus cerca del 5,3% para 2027, por encima de la meta oficial. A ello se suma la depreciación del real por encima de R$ 5,70 por dólar tras el nuevo ajuste monetario en Estados Unidos y la volatilidad internacional en energía.",
+            "• Traspaso cambiario a precios internos: Un tipo de cambio presionado encarece insumos importados y componentes dolarizados, dificultando una desinflación más rápida en las cadenas industriales.",
+            "• Prima de riesgo fiscal en la curva de tasas: El mercado local mantiene cautela ante la propuesta de ajuste fiscal en debate, exigiendo mayor contención estructural del gasto público para moderar las tasas futuras.",
+            "## Impacto en el crédito, la industria y el bloque del Mercosur",
+            "Sostener la Selic en 13,75% durante más tiempo encarece el crédito corporativo en Brasil mientras el bloque regional busca fortalecer cadenas productivas y avanzar en eficiencia tributaria. Para compañías vinculadas al eje Mercosur–Unión Europea, un tipo de cambio depreciado impulsa ingresos en divisas fuertes, aunque exige mayor control de costos financieros en moneda local.",
+            "## Análisis DinhEuro: el trípode cambiario, fiscal e inflacionario rumbo a 2027",
+            "Los datos del Copom confirman un margen muy acotado para recortes de tasas en el corto plazo mientras no cedan las expectativas de 2027. Según la Redacción DinhEuro, tres elementos concentran el seguimiento económico:",
+            "• Credibilidad fiscal como llave de alivio monetario: Sin señales sólidas sobre la trayectoria de la deuda pública, la tasa básica permanecerá en terreno restrictivo durante los próximos trimestres.",
+            "• Vigilancia sobre paridades frente al dólar y al euro: Con el dólar sobre R$ 5,70 y el euro cercano a R$ 6,25, comparar spread y costo efectivo sigue siendo clave en remesas y operaciones internacionales.",
+            "• Competitividad en el Mercosur: Las firmas exportadoras brasileñas deberán equilibrar los ingresos externos favorables con una gestión rigurosa de su endeudamiento doméstico durante 2027."
+          ]
+        }
+      }
+    }
+  ]
+}

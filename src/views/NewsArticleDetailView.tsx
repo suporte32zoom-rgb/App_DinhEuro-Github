@@ -19,10 +19,10 @@ import { VIEWS_TRANSLATIONS } from '../i18n/viewsTranslations';
 import { DAILY_INSIGHTS_UI_COPY } from '../data/dailyInsights';
 import {
   getArticleFaqs,
-  getPublishedArticleBySlug,
   getRelatedArticles,
 } from '../data/newsArticleDirectory';
 import { toInsightSchemaInput } from '../components/DailyInsightsSidebar';
+import { deriveArticleRegion, getLocalizedRegionName } from '../types/editorialPauta';
 import { syncEditorialArticlesSchema } from '../utils/seo';
 import { DashboardView } from './DashboardView';
 
@@ -98,24 +98,32 @@ const ARTICLE_PAGE_UI: Record<
 };
 
 export const NewsArticleDetailView: React.FC<NewsArticleDetailViewProps> = ({ slug }) => {
-  const { setActiveTab, openArticle } = useMarket();
+  const { setActiveTab, openArticle, findPublishedArticle, allPublishedDynamicArticles } =
+    useMarket();
   const { lang } = useI18n();
   const ui = ARTICLE_PAGE_UI[lang];
   const insightsCopy = DAILY_INSIGHTS_UI_COPY[lang];
   const tNews = VIEWS_TRANSLATIONS[lang].news;
 
-  const article = useMemo(() => getPublishedArticleBySlug(slug), [slug]);
-  const relatedArticles = useMemo(
-    () => (article ? getRelatedArticles(article.id, lang, 3) : []),
-    [article, lang]
-  );
+  const article = useMemo(() => findPublishedArticle(slug), [findPublishedArticle, slug]);
+  const relatedArticles = useMemo(() => {
+    if (!article) return [];
+    const baseRelated = getRelatedArticles(article.id, lang, 3);
+    const dynamicCandidates = allPublishedDynamicArticles.filter((d) => d.id !== article.id);
+    if (dynamicCandidates.length === 0) return baseRelated;
+    const merged = [...dynamicCandidates, ...baseRelated];
+    const seen = new Set<string>();
+    return merged.filter((item) => {
+      if (seen.has(item.id)) return false;
+      seen.add(item.id);
+      return true;
+    }).slice(0, 3);
+  }, [article, lang, allPublishedDynamicArticles]);
   const faqs = useMemo(
     () => (article ? getArticleFaqs(article, lang) : []),
     [article, lang]
   );
 
-  const [heroImgFailed, setHeroImgFailed] = useState(false);
-  const [failedRelatedImgs, setFailedRelatedImgs] = useState<Record<string, boolean>>({});
   const [openFaqIndices, setOpenFaqIndices] = useState<Record<number, boolean>>({
     0: true,
     1: true,
@@ -124,7 +132,6 @@ export const NewsArticleDetailView: React.FC<NewsArticleDetailViewProps> = ({ sl
   });
 
   useEffect(() => {
-    setHeroImgFailed(false);
     setOpenFaqIndices({ 0: true, 1: true, 2: true, 3: true });
   }, [slug]);
 
@@ -146,6 +153,10 @@ export const NewsArticleDetailView: React.FC<NewsArticleDetailViewProps> = ({ sl
   }
 
   const loc = article.translations[lang] || article.translations.pt;
+  const articleRegion = getLocalizedRegionName(
+    deriveArticleRegion({ id: article.id, tag: loc.tag, title: loc.title }),
+    lang
+  );
   const normalizedSource = (loc.source || '')
     .replace(
       /^\s*(?:fontes?\s+de\s+refer[êe]ncia|reference\s+sources?|fuentes?\s+de\s+referencia)\s*:\s*/i,
@@ -185,7 +196,7 @@ export const NewsArticleDetailView: React.FC<NewsArticleDetailViewProps> = ({ sl
           </a>
           <ChevronRight className="w-3.5 h-3.5 text-[#94A3B8] shrink-0" aria-hidden="true" />
           <span className="text-[#0F172A] dark:text-slate-200 font-semibold truncate max-w-[220px] sm:max-w-xs">
-            {loc.tag}
+            {articleRegion} · {loc.tag}
           </span>
         </nav>
 
@@ -199,16 +210,20 @@ export const NewsArticleDetailView: React.FC<NewsArticleDetailViewProps> = ({ sl
         </button>
       </div>
 
-      {/* Main Dedicated Full-Page Editorial Article */}
+      {/* Main Dedicated Full-Page Editorial Article (Text-Only Clean Typography) */}
       <article
         aria-labelledby="dedicated-article-title"
         className="rounded-2xl bg-[#FFFFFF] dark:bg-[#0d1627] border border-[#E2E8F0] dark:border-slate-800 shadow-sm overflow-hidden"
       >
         <div className="p-5 sm:p-8 lg:p-10 space-y-6">
-          {/* Editorial Category & Metadata Header */}
+          {/* Editorial Region, Category & Metadata Header */}
           <header className="space-y-4 border-b border-[#E2E8F0] dark:border-slate-800 pb-6">
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-semibold">
-              <span className="uppercase tracking-wider text-[#006B52] dark:text-emerald-400">
+            <div className="flex flex-wrap items-center gap-2 text-xs font-semibold">
+              <span className="inline-flex items-center gap-1 uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-[#E6EEFF] dark:bg-[#003399]/35 text-[#003399] dark:text-sky-300 border border-[#003399]/20 dark:border-sky-400/25">
+                <Globe2 className="w-3.5 h-3.5 shrink-0" />
+                {articleRegion}
+              </span>
+              <span className="uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-[#E3F7F2] dark:bg-emerald-500/10 text-[#006B52] dark:text-emerald-400 border border-[#009B77]/30 dark:border-emerald-500/25">
                 {loc.tag}
               </span>
               <span className="text-[#CBD5E1] dark:text-slate-700" aria-hidden="true">
@@ -247,35 +262,8 @@ export const NewsArticleDetailView: React.FC<NewsArticleDetailViewProps> = ({ sl
             </div>
           </header>
 
-          {/* Featured Editorial Image */}
-          <figure className="rounded-xl overflow-hidden border border-[#E2E8F0] dark:border-slate-800 bg-[#002266] dark:bg-[#070d18]">
-            {!heroImgFailed ? (
-              <div className="relative aspect-[16/9] max-h-[460px] w-full overflow-hidden">
-                <img
-                  src={article.imageUrl}
-                  alt={loc.imageAlt}
-                  referrerPolicy="no-referrer"
-                  onError={() => setHeroImgFailed(true)}
-                  className="w-full h-full object-cover object-[50%_20%]"
-                />
-              </div>
-            ) : (
-              <div className="aspect-[16/9] max-h-[360px] w-full bg-gradient-to-br from-[#003399] via-[#002266] to-[#006B52] dark:from-[#0c1a30] dark:via-[#0B1320] dark:to-[#07111a] flex flex-col items-center justify-center gap-3 p-6 text-center">
-                <Globe2 className="w-14 h-14 text-[#66C7AE]" />
-                <span className="text-xs font-semibold text-white/90 max-w-md">
-                  {loc.imageAlt}
-                </span>
-              </div>
-            )}
-            {loc.imageAlt && (
-              <figcaption className="px-4 py-2.5 text-xs text-[#475569] dark:text-slate-400 bg-[#F8FAFC] dark:bg-[#080f1e] border-t border-[#E2E8F0] dark:border-slate-800">
-                {loc.imageAlt}
-              </figcaption>
-            )}
-          </figure>
-
           {/* Reading Column */}
-          <div className="max-w-3xl mx-auto space-y-6 pt-2">
+          <div className="max-w-3xl mx-auto space-y-6 pt-1">
             {/* Highlighted Executive Lead / Summary */}
             <div className="rounded-xl bg-[#F4F7F9] dark:bg-slate-900/75 border border-[#E2E8F0] dark:border-slate-800 p-5 sm:p-6">
               <p className="text-sm sm:text-base font-semibold text-[#002266] dark:text-emerald-100/95 leading-relaxed">
@@ -297,27 +285,8 @@ export const NewsArticleDetailView: React.FC<NewsArticleDetailViewProps> = ({ sl
                   );
                 }
 
-                const imgMatch = block.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
-                if (imgMatch) {
-                  const [, altText, imgSrc] = imgMatch;
-                  return (
-                    <figure
-                      key={idx}
-                      className="my-4 rounded-xl overflow-hidden border border-[#E2E8F0] dark:border-slate-800 bg-white dark:bg-[#0d1627] shadow-sm"
-                    >
-                      <img
-                        src={imgSrc}
-                        alt={altText}
-                        referrerPolicy="no-referrer"
-                        className="w-full h-auto object-contain bg-white"
-                      />
-                      {altText && (
-                        <figcaption className="px-4 py-2.5 text-xs text-[#475569] dark:text-slate-400 border-t border-[#E2E8F0] dark:border-slate-800 bg-[#F8FAFC] dark:bg-[#080f1e]">
-                          {altText}
-                        </figcaption>
-                      )}
-                    </figure>
-                  );
+                if (/^!\[[^\]]*\]\([^)]+\)$/.test(block)) {
+                  return null;
                 }
 
                 if (block.startsWith('• ')) {
@@ -433,7 +402,10 @@ export const NewsArticleDetailView: React.FC<NewsArticleDetailViewProps> = ({ sl
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {relatedArticles.map((rel) => {
               const relLoc = rel.translations[lang] || rel.translations.pt;
-              const imgFailed = !!failedRelatedImgs[rel.id];
+              const relRegion = getLocalizedRegionName(
+                deriveArticleRegion({ id: rel.id, tag: relLoc.tag, title: relLoc.title }),
+                lang
+              );
               return (
                 <a
                   key={rel.id}
@@ -442,55 +414,41 @@ export const NewsArticleDetailView: React.FC<NewsArticleDetailViewProps> = ({ sl
                     e.preventDefault();
                     openArticle(rel.id);
                   }}
-                  className="rounded-2xl bg-[#FFFFFF] dark:bg-[#0d1627] border border-[#E2E8F0] dark:border-slate-800 hover:border-[#003399]/40 dark:hover:border-emerald-500/40 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col justify-between group"
+                  className="rounded-2xl bg-[#FFFFFF] dark:bg-[#0d1627] border border-[#E2E8F0] dark:border-slate-800 hover:border-[#003399]/40 dark:hover:border-emerald-500/40 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between space-y-4 group"
                 >
-                  <div className="relative h-40 w-full bg-[#002266] dark:bg-[#070d18] border-b border-[#E2E8F0] dark:border-slate-800 overflow-hidden shrink-0">
-                    {!imgFailed ? (
-                      <img
-                        src={rel.imageUrl}
-                        alt={relLoc.imageAlt}
-                        referrerPolicy="no-referrer"
-                        onError={() =>
-                          setFailedRelatedImgs((prev) => ({ ...prev, [rel.id]: true }))
-                        }
-                        className="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition duration-300"
-                      />
-                    ) : (
-                      <div className="w-full h-full bg-gradient-to-br from-[#003399] via-[#002266] to-[#006B52] flex items-center justify-center">
-                        <Globe2 className="w-8 h-8 text-[#66C7AE]" />
-                      </div>
-                    )}
-                  </div>
-
-                  <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-3">
-                    <div className="space-y-2">
-                      <div className="flex items-center justify-between gap-2 text-[11px]">
+                  <div className="space-y-2.5">
+                    <div className="flex items-center justify-between gap-2 text-[11px]">
+                      <div className="flex items-center gap-1.5 min-w-0">
+                        <span className="inline-flex items-center gap-1 font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-[#E6EEFF] dark:bg-[#003399]/35 text-[#003399] dark:text-sky-300 shrink-0">
+                          {relRegion}
+                        </span>
                         <span className="font-bold uppercase tracking-wider text-[#006B52] dark:text-emerald-400 truncate">
                           {relLoc.tag}
                         </span>
-                        <span className="text-[#475569] dark:text-slate-400 shrink-0 tabular-nums">
-                          {relLoc.readingTime || ui.defaultReadTime}
-                        </span>
                       </div>
-
-                      <h3 className="text-sm font-bold text-[#0F172A] dark:text-white group-hover:text-[#003399] dark:group-hover:text-emerald-300 transition leading-snug line-clamp-2">
-                        {relLoc.title}
-                      </h3>
-
-                      <p className="text-xs text-[#475569] dark:text-slate-400 leading-relaxed line-clamp-2">
-                        {relLoc.summary}
-                      </p>
-                    </div>
-
-                    <div className="pt-3 border-t border-[#E2E8F0] dark:border-slate-800/80 flex items-center justify-between gap-2 text-xs">
-                      <span className="text-[#475569] dark:text-slate-400 truncate">
-                        {relLoc.dateAuthor}
-                      </span>
-                      <span className="inline-flex items-center gap-1 font-bold text-[#003399] dark:text-emerald-400 shrink-0 whitespace-nowrap">
-                        <span>{ui.relatedReadMore}</span>
-                        <BookOpen className="w-3.5 h-3.5" />
+                      <span className="inline-flex items-center gap-1 text-[#475569] dark:text-slate-400 shrink-0 tabular-nums">
+                        <Clock className="w-3 h-3 text-[#D99B00] dark:text-amber-400" />
+                        {relLoc.readingTime || ui.defaultReadTime}
                       </span>
                     </div>
+
+                    <h3 className="text-sm font-bold text-[#0F172A] dark:text-white group-hover:text-[#003399] dark:group-hover:text-emerald-300 transition leading-snug line-clamp-2">
+                      {relLoc.title}
+                    </h3>
+
+                    <p className="text-xs text-[#475569] dark:text-slate-400 leading-relaxed line-clamp-3">
+                      {relLoc.summary}
+                    </p>
+                  </div>
+
+                  <div className="pt-3 border-t border-[#E2E8F0] dark:border-slate-800/80 flex items-center justify-between gap-2 text-xs">
+                    <span className="text-[#475569] dark:text-slate-400 truncate">
+                      {relLoc.dateAuthor}
+                    </span>
+                    <span className="inline-flex items-center gap-1 font-bold text-[#003399] dark:text-emerald-400 shrink-0 whitespace-nowrap">
+                      <span>{ui.relatedReadMore}</span>
+                      <BookOpen className="w-3.5 h-3.5" />
+                    </span>
                   </div>
                 </a>
               );

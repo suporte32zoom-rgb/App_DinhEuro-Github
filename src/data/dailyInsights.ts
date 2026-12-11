@@ -15,7 +15,7 @@ export interface DailyInsightLocalized {
 export interface DailyInsightItem {
   id: string;
   isoDate?: string;
-  imageUrl: string;
+  imageUrl?: string;
   translations: Record<SupportedLanguage, DailyInsightLocalized>;
 }
 

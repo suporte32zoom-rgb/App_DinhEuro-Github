@@ -9,6 +9,15 @@ import {
   getWebhookStatus,
 } from './src/server/webhookHandler';
 import { getAggregatedMarketData } from './src/server/marketProxy';
+import {
+  ensureDailyBatchForToday,
+  generateDailyEditorialBatch,
+  createManualEditorialDraft,
+  updateEditorialDraft,
+  publishEditorialItem,
+  unpublishEditorialItem,
+  deleteEditorialItem,
+} from './src/server/editorialPauta';
 
 dotenv.config();
 
@@ -96,6 +105,120 @@ async function startServer() {
       return res.status(response.status).json({ error: 'AwesomeAPI upstream rate limit' });
     } catch (err: any) {
       return res.status(500).json({ error: err.message });
+    }
+  });
+
+  // Pauta Diária Editorial (rascunhos e publicação manual)
+  app.get('/api/editorial/pauta', async (_req: Request, res: Response) => {
+    try {
+      const state = await ensureDailyBatchForToday();
+      res.json(state);
+    } catch {
+      res.status(500).json({ error: 'Não foi possível carregar a pauta editorial.' });
+    }
+  });
+
+  app.post('/api/editorial/pauta/generate', async (req: Request, res: Response) => {
+    try {
+      const force = req.body?.force !== false;
+      const result = await generateDailyEditorialBatch(undefined, { force });
+      if (result.skippedReason === 'research_unavailable') {
+        return res.json({
+          generatedCount: 0,
+          state: result.state,
+          message: 'Pesquisa automática indisponível no momento; rascunhos locais mantidos.',
+        });
+      }
+      return res.json({
+        generatedCount: result.generatedCount,
+        state: result.state,
+        message:
+          result.generatedCount > 0
+            ? `${result.generatedCount} novos rascunhos editoriais adicionados para revisão.`
+            : 'A pauta de hoje já está atualizada para revisão.',
+      });
+    } catch {
+      return res.status(500).json({
+        error: 'Não foi possível gerar novos rascunhos da pauta editorial neste momento.',
+      });
+    }
+  });
+
+  app.post('/api/editorial/pauta/manual', (req: Request, res: Response) => {
+    try {
+      const {
+        region,
+        tag,
+        title,
+        summary,
+        source,
+        readingTime,
+        fullContent,
+        categories,
+        publishToInsights,
+        publishToNews,
+      } = req.body || {};
+
+      if (!title || !summary || !Array.isArray(fullContent) || fullContent.length === 0) {
+        return res.status(400).json({
+          error: 'Preencha título, linha fina e ao menos um parágrafo para criar o rascunho.',
+        });
+      }
+
+      const state = createManualEditorialDraft({
+        region: region || 'Brasil',
+        tag: tag || 'Macro & Câmbio',
+        title,
+        summary,
+        source: source || 'Redação DinhEuro',
+        readingTime: readingTime || '5 min',
+        fullContent,
+        categories,
+        publishToInsights,
+        publishToNews,
+      });
+      return res.status(201).json(state);
+    } catch {
+      return res.status(500).json({ error: 'Não foi possível salvar o rascunho manual.' });
+    }
+  });
+
+  app.patch('/api/editorial/pauta/:id', (req: Request, res: Response) => {
+    try {
+      const state = updateEditorialDraft(req.params.id, req.body || {});
+      return res.json(state);
+    } catch {
+      return res.status(404).json({ error: 'Matéria não encontrada na pauta editorial.' });
+    }
+  });
+
+  app.post('/api/editorial/pauta/:id/publish', (req: Request, res: Response) => {
+    try {
+      const state = publishEditorialItem(req.params.id, {
+        publishToInsights: req.body?.publishToInsights,
+        publishToNews: req.body?.publishToNews,
+      });
+      return res.json(state);
+    } catch {
+      return res.status(404).json({ error: 'Matéria não encontrada para publicação.' });
+    }
+  });
+
+  app.post('/api/editorial/pauta/:id/unpublish', (req: Request, res: Response) => {
+    try {
+      const state = unpublishEditorialItem(req.params.id);
+      return res.json(state);
+    } catch {
+      return res.status(404).json({ error: 'Matéria não encontrada na pauta editorial.' });
+    }
+  });
+
+  app.delete('/api/editorial/pauta/:id', (req: Request, res: Response) => {
+    try {
+      const state = deleteEditorialItem(req.params.id);
+      return res.json(state);
+    } catch {
+      return res.status(500).json({ error: 'Não foi possível excluir o rascunho.' });
     }
   });
 

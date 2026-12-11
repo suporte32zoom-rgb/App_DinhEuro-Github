@@ -6,7 +6,6 @@
 import React, { useEffect, useRef } from 'react';
 import { MarketProvider, TAB_ROUTE_MAP, useMarket } from './context/MarketContext';
 import { I18nProvider, useI18n } from './i18n/I18nContext';
-import { getPublishedArticleBySlug } from './data/newsArticleDirectory';
 import {
   syncArticleHeadMetadata,
   syncRouteHeadMetadata,
@@ -71,7 +70,7 @@ const MainContent: React.FC = () => {
 };
 
 const AppShell: React.FC = () => {
-  const { theme, activeTab, activeArticleSlug } = useMarket();
+  const { theme, activeTab, activeArticleSlug, findPublishedArticle } = useMarket();
   const { lang } = useI18n();
 
   const lastTrackedRouteRef = useRef<string | null>(null);
@@ -79,7 +78,7 @@ const AppShell: React.FC = () => {
   useEffect(() => {
     const activeArticle =
       activeTab === 'noticias' && activeArticleSlug
-        ? getPublishedArticleBySlug(activeArticleSlug)
+        ? findPublishedArticle(activeArticleSlug)
         : null;
 
     const seoMeta = activeArticle
@@ -97,7 +96,7 @@ const AppShell: React.FC = () => {
       lastTrackedRouteRef.current = routePath;
       trackAnalyticsPageView(routePath, seoMeta.title, seoMeta.canonicalUrl);
     }
-  }, [activeTab, activeArticleSlug, lang]);
+  }, [activeTab, activeArticleSlug, lang, findPublishedArticle]);
 
   // Quando o React montar a interface no DOM com sucesso, dissolve o splash screen suavemente
   useEffect(() => {
