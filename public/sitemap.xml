@@ -97,6 +97,18 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://dinheuro.com/noticias/cpi-eua-novembro-dxy-stoxx-600-expectativa-bce-2026</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dinheuro.com/noticias/real-pressionado-selic-13-75-ipca-novembro-corredor-ue-mercosul-2026</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://dinheuro.com/noticias/mercados-america-latina-copom-selic-ibovespa-mexico-colombia-2026</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>

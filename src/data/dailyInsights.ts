@@ -60,6 +60,174 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'cpi-eua-novembro-dxy-stoxx-600-expectativa-bce-2026',
+    isoDate: '2026-12-11',
+    translations: {
+      pt: {
+        tag: 'EUA, União Europeia & Câmbio',
+        title:
+          'Núcleo da inflação nos EUA acelera a 2,9%, leva dólar acima de 105,7 pontos e derruba bolsas europeias antes do BCE',
+        summary:
+          'Embora o recuo nos preços de combustíveis tenha puxado variação mensal de -0,1% no CPI americano de novembro, a taxa cheia permaneceu em 3,7% ao ano e o núcleo subiu para 2,9%; diante das projeções mais duras do Fed para 2027, o índice DXY superou 105,7 pontos e o STOXX 600 caiu cerca de 2%, aos 634,46 pontos.',
+        dateAuthor: '11/12/2026 • Redação DinhEuro',
+        source:
+          'Departamento do Trabalho dos EUA (BLS), Federal Reserve (FOMC), Banco Central Europeu e fechamento europeu',
+        readingTime: '6 min',
+        keywords: [
+          'cpi eua novembro 2026 nucleo 2 9',
+          'indice dolar dxy acima de 105 7',
+          'stoxx 600 cai 2 por cento 634 46 pontos',
+          'federal reserve projecao 4 6 2027',
+          'banco central europeu juro 25 pontos base',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'A divulgação do Índice de Preços ao Consumidor (CPI) dos Estados Unidos referente a novembro recolocou o diferencial global de juros no centro da formação de preços desta sexta-feira (11). Apesar da queda mensal de 0,1% na leitura cheia — primeira retração mensal em cinco meses, impulsionada pelo alívio na gasolina e na energia —, o acumulado em 12 meses seguiu estacionado em 3,7% e o núcleo da inflação avançou para 2,9%, refletindo persistência em habitação e serviços.',
+          '## Projeções do Fed sustentam dólar forte e pressionam ativos europeus',
+          'O dado ganha peso adicional por suceder a elevação unânime de 0,25 ponto percentual promovida pelo Comitê Federal de Mercado Aberto (FOMC) em 9 de dezembro, que levou a taxa básica americana para 4,00%–4,25% e elevou a mediana projetada para 4,6% no fim de 2027. Com essa combinação, o índice DXY superou os 105,7 pontos enquanto o rendimento dos Treasuries de 10 anos recuou para perto de 4,93%.',
+          '## Europa em modo defensivo antes da última reunião do BCE em 2026',
+          'Na Zona do Euro, o índice STOXX Europe 600 recuou aproximadamente 2%, para 634,46 pontos, mínima de duas semanas com forte realização nos setores de energia e bancos. Às vésperas da decisão final do Banco Central Europeu em 2026, o mercado precifica novo aumento de 25 pontos-base e projeta início de cortes somente mais adiante, em 2028.',
+        ],
+      },
+      en: {
+        tag: 'USA, European Union & FX',
+        title:
+          'U.S. Core Inflation Ticks Up to 2.9%, Lifting Dollar Past 105.7 and Dragging European Stocks Ahead of the ECB',
+        summary:
+          'While lower gasoline prices pulled November headline U.S. CPI down 0.1% on the month, annual inflation held at 3.7% and core prices climbed to 2.9%; paired with firmer 2027 Federal Reserve rate projections, the DXY topped 105.7 as Europe’s STOXX 600 fell roughly 2% to 634.46 points.',
+        dateAuthor: 'Dec 11, 2026 • DinhEuro Editorial',
+        source:
+          'U.S. Bureau of Labor Statistics (BLS), Federal Reserve (FOMC), European Central Bank, and European market close',
+        readingTime: '6 min',
+        keywords: [
+          'us cpi november 2026 core 2 9 percent',
+          'dollar index dxy above 105 7',
+          'stoxx 600 drops 2 percent 634 46 points',
+          'federal reserve 2027 dot plot 4 6',
+          'ecb december rate decision europe',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'November’s U.S. Consumer Price Index (CPI) release placed global interest-rate differentials squarely back at the center of currency and equity pricing on Friday (December 11). Even though cheaper gasoline drove a 0.1% monthly headline dip—the first monthly decline in five months—annual CPI stayed flat at 3.7% while annual core inflation edged up to 2.9% on sticky shelter and services costs.',
+          '## Fed Guidance Anchors Dollar Strength and Reprices Risk',
+          'The inflation report landed immediately after the Federal Open Market Committee’s December 9 unanimous 25 bps hike to 4.00%–4.25% and updated projections lifting the end-2027 median policy rate to 4.6%. Together, those signals pushed the U.S. Dollar Index (DXY) past 105.7 while 10-year Treasury yields eased toward 4.93%.',
+          '## European Markets Pull Back Ahead of Year-End ECB Decision',
+          'Across Europe, the STOXX Europe 600 tumbled roughly 2% to a two-week low of 634.46 points, paced by energy and banking losses. Ahead of the European Central Bank’s final 2026 meeting, traders largely price a 25 bps increase alongside cautious guidance that pushes potential rate cuts out toward 2028.',
+        ],
+      },
+      es: {
+        tag: 'EE. UU., Unión Europea y Divisas',
+        title:
+          'La inflación subyacente en EE. UU. sube al 2,9%, impulsa al dólar sobre 105,7 puntos y golpea a las bolsas europeas antes del BCE',
+        summary:
+          'Aunque la caída energética generó una variación mensual de -0,1% en el IPC estadounidense de noviembre, la tasa anual siguió en 3,7% y el núcleo escaló a 2,9%; junto con la guía más restrictiva de la Fed para 2027, el DXY superó los 105,7 puntos y el STOXX 600 cedió un 2% hasta 634,46 puntos.',
+        dateAuthor: '11/12/2026 • Redacción DinhEuro',
+        source:
+          'Oficina de Estadísticas Laborales de EE. UU. (BLS), Reserva Federal (FOMC), Banco Central Europeo y cierre europeo',
+        readingTime: '6 min',
+        keywords: [
+          'ipc eeuu noviembre 2026 subyacente 2 9',
+          'indice dolar dxy sobre 105 7',
+          'stoxx 600 cae 2 por ciento 634 46 puntos',
+          'reserva federal proyeccion 4 6 2027',
+          'banco central europeo tasas diciembre 2026',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'La publicación del Índice de Precios al Consumidor (IPC) de noviembre en Estados Unidos volvió a situar los diferenciales globales de tasas en el centro del mercado este viernes (11). Pese a que los menores precios de combustibles provocaron una baja mensual de 0,1% —primer retroceso en cinco meses—, la tasa interanual siguió en 3,7% y el componente subyacente avanzó al 2,9% por presiones en vivienda y servicios.',
+          '## Guía de la Fed fortalece al dólar y reordena la liquidez',
+          'El dato llegó tras la subida unánime de 25 puntos básicos decidida por el FOMC el 9 de diciembre hasta el rango de 4,00%–4,25%, acompañada de proyecciones que sitúan la mediana de fines de 2027 en 4,6%. Ese conjunto llevó al índice DXY por encima de 105,7 puntos mientras el rendimiento del Treasury a 10 años cedía hacia el 4,93%.',
+          '## Europa retrocede en la antesala de la última cita del BCE',
+          'En Europa, el índice STOXX Europe 600 retrocedió alrededor de un 2%, hasta 634,46 puntos, mínimos de dos semanas liderados por pérdidas en energía y banca. Antes de la última reunión de 2026 del Banco Central Europeo, el mercado descuenta un alza de 25 puntos básicos y un ciclo prolongado sin recortes hasta 2028.',
+        ],
+      },
+    },
+  },
+  {
+    id: 'real-pressionado-selic-13-75-ipca-novembro-corredor-ue-mercosul-2026',
+    isoDate: '2026-12-11',
+    translations: {
+      pt: {
+        tag: 'Brasil, Mercosul & Política Econômica',
+        title:
+          'Câmbio no Brasil oscila entre R$ 5,72 e R$ 5,78 com IPCA de novembro a 0,36%, Selic a 13,75% e avanço de 18% no comércio UE–Mercosul',
+        summary:
+          'Aceleração da inflação mensal para 0,36% e expectativas próximas de 5,1%–5,2% sustentam a Selic em 13,75% enquanto o dólar opera entre R$ 5,72 e R$ 5,78; no comércio exterior, os primeiros cinco meses do acordo provisório União Europeia–Mercosul registram expansão bilateral de cerca de 18%.',
+        dateAuthor: '11/12/2026 • Redação DinhEuro',
+        source:
+          'Banco Central do Brasil (Copom e Focus), IBGE, B3 e Conselho Comercial União Europeia–Mercosul',
+        readingTime: '6 min',
+        keywords: [
+          'dolar real 5 72 5 78 dezembro 2026',
+          'ipca novembro 0 36 selic 13 75',
+          'ibovespa 166 5 mil pontos ajuste fiscal',
+          'acordo ue mercosul comercio cresce 18 por cento',
+          'forum empresarial ue mercosul uruguai 2026',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'O mercado financeiro brasileiro encerra a semana sob duplo escrutínio: de um lado, a combinação entre IPCA de novembro em 0,36% — acelerando frente aos 0,14% de outubro — e a manutenção da taxa Selic em 13,75% ao ano pelo Copom; de outro, a tramitação das medidas fiscais no Congresso e o dólar comercial pressionado na faixa de R$ 5,72 a R$ 5,78.',
+          '## Política monetária neutra diante de atividade mais fraca e inflação resistente',
+          'Embora indicadores recentes como o IBC-Br apontem moderação na atividade doméstica, as expectativas anuais em torno de 5,1% a 5,2% mantêm a autoridade monetária vigilante. Na B3, o Ibovespa operou na região de 166,5 mil pontos acompanhando esse equilíbrio entre juros restritivos e agenda orçamentária.',
+          '## Corredor União Europeia–Mercosul ganha tração comercial no fim de 2026',
+          'Como contraponto positivo às tensões financeiras, o balanço inicial do Acordo Comercial Interino entre União Europeia e Mercosul — em aplicação provisória desde maio — apontou crescimento próximo de 18% no comércio bilateral nos primeiros cinco meses, tema central do Fórum Empresarial realizado no Uruguai no início de dezembro.',
+        ],
+      },
+      en: {
+        tag: 'Brazil, Mercosur & Economic Policy',
+        title:
+          'Brazilian Real Trades in R$ 5.72–5.78 Band Amid 0.36% November IPCA, 13.75% Selic, and 18% EU–Mercosur Trade Growth',
+        summary:
+          'Monthly inflation accelerating to 0.36% and 2026 forecasts near 5.1%–5.2% keep Brazil’s Selic benchmark at 13.75% while USD/BRL hovers between R$ 5.72 and R$ 5.78; externally, the first five months of provisional EU–Mercosur implementation deliver roughly 18% bilateral trade expansion.',
+        dateAuthor: 'Dec 11, 2026 • DinhEuro Editorial',
+        source:
+          'Central Bank of Brazil (Copom & Focus), IBGE, B3, and EU–Mercosur Trade Council',
+        readingTime: '6 min',
+        keywords: [
+          'usd brl 5 72 5 78 december 2026',
+          'brazil ipca november 0 36 selic 13 75',
+          'ibovespa 166500 points fiscal framework',
+          'eu mercosur trade growth 18 percent',
+          'eu mercosur business forum uruguay 2026',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'Brazilian financial markets closed the week balancing twin domestic and external pressures: November’s IPCA consumer inflation accelerating to 0.36% from October’s 0.14% alongside Copom holding the Selic policy rate at 13.75%, while Congress weighs fiscal framework adjustments and USD/BRL trades in the R$ 5.72–5.78 range.',
+          '## Vigilant Monetary Policy Meets Fiscal Sensitivity',
+          'Even as activity gauges such as the IBC-Br reflect softer domestic momentum, annual 2026 inflation projections running near 5.1%–5.2% leave little room for near-term rate relief. On the B3, the Ibovespa traded near 166,500 points as investors tracked fiscal negotiations alongside global dollar strength.',
+          '## EU–Mercosur Trade Corridor Provides External Momentum',
+          'Offsetting short-term currency headwinds, initial data presented after the early-December EU–Mercosur Business Forum in Uruguay showed bilateral trade expanding roughly 18% during the first five months of the interim agreement’s provisional application, reinforcing long-term transatlantic trade flows.',
+        ],
+      },
+      es: {
+        tag: 'Brasil, Mercosur y Política Económica',
+        title:
+          'El real brasileño oscila entre R$ 5,72 y R$ 5,78 con IPCA de noviembre del 0,36%, Selic en 13,75% y alza del 18% en el comercio UE–Mercosur',
+        summary:
+          'La aceleración inflacionaria mensual al 0,36% y expectativas en torno al 5,1%–5,2% sostienen la tasa Selic en 13,75% mientras el dólar cotiza entre R$ 5,72 y R$ 5,78; en el frente externo, los primeros cinco meses del acuerdo provisional UE–Mercosur arrojan un avance comercial cercano al 18%.',
+        dateAuthor: '11/12/2026 • Redacción DinhEuro',
+        source:
+          'Banco Central de Brasil (Copom y Focus), IBGE, B3 y Consejo Comercial UE–Mercosur',
+        readingTime: '6 min',
+        keywords: [
+          'dolar real 5 72 5 78 diciembre 2026',
+          'ipca noviembre 0 36 selic 13 75 brasil',
+          'ibovespa 166500 puntos ajuste fiscal',
+          'acuerdo ue mercosur comercio crece 18 por ciento',
+          'foro empresarial ue mercosur uruguay 2026',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'El mercado financiero brasileño cierra la semana equilibrando la aceleración del IPCA de noviembre al 0,36% —frente al 0,14% de octubre— con la decisión del Copom de mantener la tasa Selic en 13,75% anual, mientras el Congreso debate ajustes fiscales y el dólar comercial se negocia entre R$ 5,72 y R$ 5,78.',
+          '## Cautela monetaria ante menor actividad e inflación persistente',
+          'Pese a señales de moderación en el indicador de actividad IBC-Br, las previsiones anuales cercanas al 5,1%–5,2% mantienen a la autoridad monetaria en posición vigilante. En la B3, el Ibovespa operó en torno a los 166.500 puntos atento a la evolución fiscal y a la fortaleza externa del dólar.',
+          '## Impulso comercial en el eje Unión Europea–Mercosur',
+          'Como contrapeso estructural, el balance inicial tras el Foro Empresarial UE–Mercosur celebrado a comienzos de diciembre en Uruguay destacó un crecimiento bilateral cercano al 18% en los primeros cinco meses de aplicación provisional del acuerdo comercial, fortaleciendo las perspectivas exportadoras de la región.',
+        ],
+      },
+    },
+  },
+  {
     id: 'mercados-america-latina-copom-selic-ibovespa-mexico-colombia-2026',
     isoDate: '2026-12-09',
     imageUrl: '/assets/aistudio/image_54e38a1a.png',
