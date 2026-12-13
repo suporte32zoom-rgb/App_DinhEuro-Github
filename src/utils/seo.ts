@@ -3,7 +3,8 @@ import type { SupportedLanguage } from '../i18n/translations';
 import type { DailyInsightItem } from '../data/dailyInsights';
 
 export const CANONICAL_ORIGIN = 'https://dinheuro.com';
-export const GA_MEASUREMENT_ID = 'GTM-W6V4BNXR';
+export const GOOGLE_TAG_ID = 'GTM-W6V4BNXR';
+export const GA_MEASUREMENT_ID = 'G-XZLWZRTQTC';
 export const GLOBAL_HREFLANG_TARGETS = ['pt-BR', 'en', 'es', 'x-default'] as const;
 
 export interface RouteSeoEntry {
