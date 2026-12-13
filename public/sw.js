@@ -1,5 +1,5 @@
 /**
- * DinhEuro Service Worker - Versão 'dinheuro-v3-cache'
+ * DinhEuro Service Worker - Versão 'dinheuro-v4-cache'
  * Arquitetura PWA resiliente e defensiva:
  * - Zero chamadas a window.location.reload()
  * - Zero loops de recarregamento
@@ -7,7 +7,7 @@
  * - Suporte offline completo para assets estáticos
  */
 
-const CACHE_NAME = 'dinheuro-v3-cache';
+const CACHE_NAME = 'dinheuro-v4-cache';
 
 const STATIC_PRECACHE_URLS = [
   '/',

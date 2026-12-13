@@ -3,8 +3,8 @@ import type { SupportedLanguage } from '../i18n/translations';
 import type { DailyInsightItem } from '../data/dailyInsights';
 
 export const CANONICAL_ORIGIN = 'https://dinheuro.com';
-export const GOOGLE_TAG_ID = 'GTM-W6V4BNXR';
-export const GA_MEASUREMENT_ID = 'G-XZLWZRTQTC';
+export const GOOGLE_TAG_ID = 'GTM-TFNX8GBH';
+export const GA_MEASUREMENT_ID = 'G-3VX1ZYD9TG';
 export const GLOBAL_HREFLANG_TARGETS = ['pt-BR', 'en', 'es', 'x-default'] as const;
 
 export interface RouteSeoEntry {
@@ -483,7 +483,7 @@ export type AnalyticsWindow = Window & {
 };
 
 /**
- * Dispara o evento page_view do Google Analytics / Google Tag Manager (GTM-W6V4BNXR)
+ * Dispara o evento page_view do Google Analytics / Google Tag Manager (GTM-TFNX8GBH)
  * de forma não bloqueante nas transições de rota do PWA para capturar origem geográfica e navegação global.
  */
 export function trackAnalyticsPageView(
@@ -510,7 +510,7 @@ export function trackAnalyticsPageView(
 
 /**
  * Dispara eventos analíticos customizados de ações do usuário no DinhEuro
- * compatíveis com Google Tag Manager (GTM-W6V4BNXR) e Google Analytics 4.
+ * compatíveis com Google Tag Manager (GTM-TFNX8GBH) e Google Analytics 4.
  */
 export function trackAnalyticsEvent(
   eventName: string,

@@ -448,8 +448,8 @@ test('syncHreflangLinks maintains global pt-BR, en, es, and x-default alternate 
   assert.equal(createdLinks.filter((n) => !n.removed).length, 4);
   assert.ok(marketsTargets.every((t) => t.href === 'https://dinheuro.com/mercados'));
 
-  assert.equal(GOOGLE_TAG_ID, 'GTM-W6V4BNXR');
-  assert.equal(GA_MEASUREMENT_ID, 'G-XZLWZRTQTC');
+  assert.equal(GOOGLE_TAG_ID, 'GTM-TFNX8GBH');
+  assert.equal(GA_MEASUREMENT_ID, 'G-3VX1ZYD9TG');
   const events: unknown[][] = [];
   const fakeWin = {
     location: { pathname: '/mercados', origin: 'https://dinheuro.com' },
@@ -479,7 +479,7 @@ test('syncHreflangLinks maintains global pt-BR, en, es, and x-default alternate 
   assert.equal(events[1][0], 'event');
   assert.equal(events[1][1], 'view_asset');
   assert.deepEqual(events[1][2], {
-    send_to: 'G-XZLWZRTQTC',
+    send_to: 'G-3VX1ZYD9TG',
     asset_symbol: 'EUR/BRL',
     asset_category: 'forex',
   });
@@ -508,7 +508,7 @@ test('syncHreflangLinks maintains global pt-BR, en, es, and x-default alternate 
   });
   assert.equal(events[2][1], 'ui_interaction');
   assert.deepEqual(events[2][2], {
-    send_to: 'G-XZLWZRTQTC',
+    send_to: 'G-3VX1ZYD9TG',
     element_type: 'button',
     element_label: 'Converter Euro',
     page_path: '/mercados',
@@ -526,7 +526,7 @@ test('syncHreflangLinks maintains global pt-BR, en, es, and x-default alternate 
   });
   assert.equal(events[3][1], 'outbound_click');
   assert.deepEqual(events[3][2], {
-    send_to: 'G-XZLWZRTQTC',
+    send_to: 'G-3VX1ZYD9TG',
     link_url: 'https://www.ecb.europa.eu/stats',
     link_domain: 'www.ecb.europa.eu',
     link_text: 'Banco Central Europeu',
@@ -543,7 +543,7 @@ test('syncHreflangLinks maintains global pt-BR, en, es, and x-default alternate 
   });
   assert.equal(events[4][1], 'select_option');
   assert.deepEqual(events[4][2], {
-    send_to: 'G-XZLWZRTQTC',
+    send_to: 'G-3VX1ZYD9TG',
     control_name: 'Moeda de exibição',
     selected_value: 'EUR',
     page_path: '/mercados',
@@ -554,14 +554,15 @@ test('syncHreflangLinks maintains global pt-BR, en, es, and x-default alternate 
   assert.ok(indexHtml.includes('<link rel="alternate" hreflang="en" href="https://dinheuro.com/" />'));
   assert.ok(indexHtml.includes('<link rel="alternate" hreflang="es" href="https://dinheuro.com/" />'));
   assert.ok(indexHtml.includes('<link rel="alternate" hreflang="x-default" href="https://dinheuro.com/" />'));
-  assert.ok(indexHtml.includes('https://www.googletagmanager.com/gtm.js?id=GTM-W6V4BNXR'));
+  assert.ok(indexHtml.includes('https://www.googletagmanager.com/gtm.js?id=GTM-TFNX8GBH'));
   assert.ok(indexHtml.includes("gtag('js', new Date());"));
-  assert.ok(indexHtml.includes("gtag('config', 'G-XZLWZRTQTC');"));
+  assert.ok(!indexHtml.includes('GTM-W6V4BNXR'));
+  assert.ok(!indexHtml.includes('G-XZLWZRTQTC'));
   assert.ok(!indexHtml.includes('G-XS3S97LWQC'));
   assert.equal((indexHtml.match(/googletagmanager\.com/g) || []).length, 1);
   assert.match(
     indexHtml,
-    /<head>\s*<script async src="https:\/\/www\.googletagmanager\.com\/gtm\.js\?id=GTM-W6V4BNXR"><\/script>/
+    /<head>\s*<script async src="https:\/\/www\.googletagmanager\.com\/gtm\.js\?id=GTM-TFNX8GBH"><\/script>/
   );
   assert.ok(indexHtml.includes('"areaServed":"Worldwide"'));
 
@@ -805,8 +806,9 @@ test('/guia-cambio-remessas and /politica-monetaria-juros editorial pages, 301 r
 
   // 2. Preserve AdSense, GTM/Analytics, and PWA manifest in index.html
   assert.ok(indexHtml.includes('ca-pub-3011578265816871'), 'Google AdSense client ID must remain in index.html');
-  assert.ok(indexHtml.includes('GTM-W6V4BNXR'), 'Google Tag ID must remain in index.html');
-  assert.ok(indexHtml.includes('G-XZLWZRTQTC'), 'Google Analytics Measurement ID must remain in index.html');
+  assert.ok(indexHtml.includes('GTM-TFNX8GBH'), 'Google Tag ID must remain in index.html');
+  assert.ok(!indexHtml.includes('GTM-W6V4BNXR'), 'Old Google Tag ID must be removed from index.html');
+  assert.ok(!indexHtml.includes('G-XZLWZRTQTC'), 'Old Google Analytics ID must be removed from index.html');
   assert.ok(!indexHtml.includes('G-XS3S97LWQC'), 'Old Google Analytics ID must be removed from index.html');
   assert.ok(indexHtml.includes('./manifest.webmanifest'), 'PWA manifest link must remain in index.html');
   assert.ok(indexHtml.includes('serviceWorker'), 'PWA service worker registration must remain in index.html');
