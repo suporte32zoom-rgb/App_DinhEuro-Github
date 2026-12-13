@@ -555,6 +555,11 @@ test('syncHreflangLinks maintains global pt-BR, en, es, and x-default alternate 
   assert.ok(indexHtml.includes('https://www.googletagmanager.com/gtm.js?id=GTM-W6V4BNXR'));
   assert.ok(indexHtml.includes("gtag('js', new Date());"));
   assert.ok(!indexHtml.includes('G-XS3S97LWQC'));
+  assert.equal((indexHtml.match(/googletagmanager\.com/g) || []).length, 1);
+  assert.match(
+    indexHtml,
+    /<head>\s*<script async src="https:\/\/www\.googletagmanager\.com\/gtm\.js\?id=GTM-W6V4BNXR"><\/script>/
+  );
   assert.ok(indexHtml.includes('"areaServed":"Worldwide"'));
 
   const dashboardSource = fs.readFileSync(
