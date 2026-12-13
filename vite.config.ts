@@ -18,7 +18,7 @@ export default defineConfig(() => {
               {
                 tag: 'script',
                 attrs: { type: 'text/javascript' },
-                injectTo: 'head',
+                injectTo: 'head-prepend',
                 children: `
 (function() {
   var NativeWS = window.WebSocket;

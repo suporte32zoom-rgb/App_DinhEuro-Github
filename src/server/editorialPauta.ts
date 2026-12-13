@@ -445,39 +445,31 @@ export async function generateDailyEditorialBatch(
 
   const runGeneration = async () => {
     const freshStore = readEditorialStore(storePath);
-    try {
-      const generator = options?.generatorFn || fetchRealDailyArticlesWithSearch;
-      const rawArticles = await generator(targetDate);
-      const existingSlugs = getAllExistingSlugs(freshStore.items);
-      const generatedItems = rawArticles
-        .slice(0, 3)
-        .map((entry) => buildItemFromRawGenerated(entry, targetDate, existingSlugs));
+    const generator = options?.generatorFn || fetchRealDailyArticlesWithSearch;
+    const rawArticles = await generator(targetDate);
+    const existingSlugs = getAllExistingSlugs(freshStore.items);
+    const generatedItems = rawArticles
+      .slice(0, 3)
+      .map((entry) => buildItemFromRawGenerated(entry, targetDate, existingSlugs));
 
-      if (generatedItems.length === 0) {
-        return {
-          generatedCount: 0,
-          state: freshStore,
-          skippedReason: 'empty_batch',
-        };
-      }
-
-      const nextState: EditorialPautaStoreState = {
-        lastGeneratedDate: targetDate,
-        items: [...generatedItems, ...freshStore.items],
-      };
-      writeEditorialStore(nextState, storePath);
-
-      return {
-        generatedCount: generatedItems.length,
-        state: nextState,
-      };
-    } catch {
+    if (generatedItems.length === 0) {
       return {
         generatedCount: 0,
         state: freshStore,
-        skippedReason: 'research_unavailable',
+        skippedReason: 'empty_batch',
       };
     }
+
+    const nextState: EditorialPautaStoreState = {
+      lastGeneratedDate: targetDate,
+      items: [...generatedItems, ...freshStore.items],
+    };
+    writeEditorialStore(nextState, storePath);
+
+    return {
+      generatedCount: generatedItems.length,
+      state: nextState,
+    };
   };
 
   if (dailyGenerationLock) {
@@ -494,7 +486,24 @@ export async function generateDailyEditorialBatch(
 export async function ensureDailyBatchForToday(
   storePath: string = DEFAULT_STORE_PATH
 ): Promise<EditorialPautaStoreState> {
-  return readEditorialStore(storePath);
+  const current = readEditorialStore(storePath);
+  const today = getSaoPauloIsoDate();
+
+  if (
+    process.env.NODE_ENV === 'test' ||
+    current.lastGeneratedDate === today ||
+    current.items.some((item) => item.batchDate === today)
+  ) {
+    return current;
+  }
+
+  try {
+    const result = await generateDailyEditorialBatch(today, { storePath });
+    return result.state;
+  } catch (err) {
+    console.warn('[DinhEuro Redação] Pauta diária mantida com o lote local:', err);
+    return current;
+  }
 }
 
 export function listEditorialPauta(storePath: string = DEFAULT_STORE_PATH): EditorialPautaStoreState {

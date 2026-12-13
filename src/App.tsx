@@ -7,7 +7,6 @@ import React, { useEffect, useRef } from 'react';
 import { MarketProvider, TAB_ROUTE_MAP, useMarket } from './context/MarketContext';
 import { I18nProvider, useI18n } from './i18n/I18nContext';
 import {
-  installGlobalSiteActionTracker,
   syncArticleHeadMetadata,
   syncRouteHeadMetadata,
   trackAnalyticsPageView,
@@ -98,10 +97,6 @@ const AppShell: React.FC = () => {
       trackAnalyticsPageView(routePath, seoMeta.title, seoMeta.canonicalUrl);
     }
   }, [activeTab, activeArticleSlug, lang, findPublishedArticle]);
-
-  useEffect(() => {
-    installGlobalSiteActionTracker();
-  }, []);
 
   // Quando o React montar a interface no DOM com sucesso, dissolve o splash screen suavemente
   useEffect(() => {
