@@ -9,7 +9,7 @@ import {
   getStoredFinnhubKey,
   setStoredFinnhubKey,
 } from '../services/marketData';
-import { normalizeRoutePath, syncCanonicalLink, trackAnalyticsEvent } from '../utils/seo';
+import { normalizeRoutePath, syncCanonicalLink } from '../utils/seo';
 import {
   getAssetPriceDecimals,
   roundToDecimals,
@@ -337,24 +337,9 @@ export const MarketProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   const [activeArticleSlug, setActiveArticleSlug] = useState<string | null>(initialRoute.articleSlug);
   const [activeTab, setActiveTabState] = useState<NavigationTab>(initialRoute.tab);
 
-  const [selectedMarketCategory, setSelectedMarketCategoryState] = useState<MarketCategoryFilter>('all');
+  const [selectedMarketCategory, setSelectedMarketCategory] = useState<MarketCategoryFilter>('all');
   const [selectedAcademyTarget, setSelectedAcademyTarget] = useState<{ courseId: string; moduleIndex?: number } | null>(null);
-  const [selectedAsset, setSelectedAssetState] = useState<MarketAsset | null>(null);
-
-  const setSelectedMarketCategory = useCallback((category: MarketCategoryFilter) => {
-    setSelectedMarketCategoryState(category);
-    trackAnalyticsEvent('filter_market_category', { category });
-  }, []);
-
-  const setSelectedAsset = useCallback((asset: MarketAsset | null) => {
-    setSelectedAssetState(asset);
-    if (asset) {
-      trackAnalyticsEvent('view_asset', {
-        asset_symbol: asset.symbol,
-        asset_category: asset.category,
-      });
-    }
-  }, []);
+  const [selectedAsset, setSelectedAsset] = useState<MarketAsset | null>(null);
   const [finnhubKey, setFinnhubKey] = useState<string>(getStoredFinnhubKey());
   const [isLiveUpdating, setIsLiveUpdating] = useState<boolean>(true);
   const [isSyncing, setIsSyncing] = useState<boolean>(true);
@@ -380,11 +365,7 @@ export const MarketProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     }
     return null;
   });
-  const [displayCurrency, setDisplayCurrencyState] = useState<'BRL' | 'EUR' | 'USD'>('BRL');
-  const setDisplayCurrency = useCallback((currency: 'BRL' | 'EUR' | 'USD') => {
-    setDisplayCurrencyState(currency);
-    trackAnalyticsEvent('change_display_currency', { currency });
-  }, []);
+  const [displayCurrency, setDisplayCurrency] = useState<'BRL' | 'EUR' | 'USD'>('BRL');
   const [apiSourceSummary, setApiSourceSummary] = useState<string>('Bolsas Mundiais • Câmbio Interbancário • Criptoativos Globais');
 
   const [editorialPautaItems, setEditorialPautaItems] = useState<EditorialPautaItem[]>(
@@ -405,15 +386,10 @@ export const MarketProvider: React.FC<{ children: React.ReactNode }> = ({ childr
 
   const setTheme = useCallback((newTheme: ThemeMode) => {
     setThemeState(newTheme);
-    trackAnalyticsEvent('change_theme', { theme: newTheme });
   }, []);
 
   const toggleTheme = useCallback(() => {
-    setThemeState((prev) => {
-      const next = prev === 'dark' ? 'light' : 'dark';
-      trackAnalyticsEvent('change_theme', { theme: next });
-      return next;
-    });
+    setThemeState((prev) => (prev === 'dark' ? 'light' : 'dark'));
   }, []);
 
   // Sync theme with HTML document element and meta theme-color
@@ -629,10 +605,6 @@ export const MarketProvider: React.FC<{ children: React.ReactNode }> = ({ childr
       if (!resolvedSlug) return;
       setActiveTabState('noticias');
       setActiveArticleSlug(resolvedSlug);
-      trackAnalyticsEvent('select_content', {
-        content_type: 'article',
-        item_id: resolvedSlug,
-      });
       if (typeof window !== 'undefined') {
         const targetRoute = `/noticias/${resolvedSlug}`;
         if (normalizeRoutePath(window.location.pathname) !== targetRoute || window.location.pathname !== targetRoute) {
@@ -729,25 +701,18 @@ export const MarketProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     (courseId: string, moduleIndex: number = 0) => {
       setSelectedAcademyTarget({ courseId, moduleIndex });
       setActiveTab('academy');
-      trackAnalyticsEvent('open_academy_course', {
-        course_id: courseId,
-        module_index: moduleIndex,
-      });
     },
     [setActiveTab]
   );
 
-  const openAssetDetail = useCallback(
-    (symbolOrId: string) => {
-      const match = assets.find(
-        (a) => a.id.toLowerCase() === symbolOrId.toLowerCase() || a.symbol.toLowerCase() === symbolOrId.toLowerCase()
-      );
-      if (match) {
-        setSelectedAsset(match);
-      }
-    },
-    [assets, setSelectedAsset]
-  );
+  const openAssetDetail = useCallback((symbolOrId: string) => {
+    const match = assets.find(
+      (a) => a.id.toLowerCase() === symbolOrId.toLowerCase() || a.symbol.toLowerCase() === symbolOrId.toLowerCase()
+    );
+    if (match) {
+      setSelectedAsset(match);
+    }
+  }, [assets]);
 
   const addPortfolioPosition = useCallback((position: Omit<PortfolioPosition, 'id'>) => {
     const newPos: PortfolioPosition = {
@@ -755,15 +720,10 @@ export const MarketProvider: React.FC<{ children: React.ReactNode }> = ({ childr
       id: `pos_${Date.now()}_${Math.random().toString(36).substr(2, 4)}`,
     };
     setPortfolio((prev) => [newPos, ...prev]);
-    trackAnalyticsEvent('add_portfolio_position', {
-      asset_symbol: position.symbol,
-      asset_type: position.assetType,
-    });
   }, []);
 
   const removePortfolioPosition = useCallback((id: string) => {
     setPortfolio((prev) => prev.filter((p) => p.id !== id));
-    trackAnalyticsEvent('remove_portfolio_position', { position_id: id });
   }, []);
 
   const updateFinnhubKey = useCallback((key: string) => {
