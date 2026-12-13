@@ -1,5 +1,5 @@
 /**
- * DinhEuro Service Worker - Versão 'dinheuro-v2-cache'
+ * DinhEuro Service Worker - Versão 'dinheuro-v3-cache'
  * Arquitetura PWA resiliente e defensiva:
  * - Zero chamadas a window.location.reload()
  * - Zero loops de recarregamento
@@ -7,7 +7,7 @@
  * - Suporte offline completo para assets estáticos
  */
 
-const CACHE_NAME = 'dinheuro-v2-cache';
+const CACHE_NAME = 'dinheuro-v3-cache';
 
 const STATIC_PRECACHE_URLS = [
   '/',
@@ -135,11 +135,11 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 2. Navegação SPA (rotas como /mercados, /day-trade, /carteiras):
-  // Tenta rede primeiro, com fallback para o index.html em cache
+  // 2. Navegação SPA (rotas como /mercados, /carteiras, /noticias):
+  // Sempre busca HTML fresco na rede para garantir tags e scripts atualizados, com fallback offline
   if (req.mode === 'navigate') {
     event.respondWith(
-      fetch(req).catch(async () => {
+      fetch(req.url, { cache: 'no-cache' }).catch(async () => {
         const cachedIndex = await caches.match('/index.html');
         if (cachedIndex) {
           return cachedIndex;
