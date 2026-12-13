@@ -7,6 +7,7 @@ import {
   AppTranslations,
   detectInitialLanguage,
 } from './translations';
+import { trackAnalyticsEvent } from '../utils/seo';
 
 interface I18nContextValue {
   lang: SupportedLanguage;
@@ -39,6 +40,7 @@ export const I18nProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   const setLang = useCallback((nextLang: SupportedLanguage) => {
     setLangState(nextLang);
+    trackAnalyticsEvent('change_language', { language: nextLang });
     try {
       window.localStorage.setItem(LANG_STORAGE_KEY, nextLang);
     } catch {

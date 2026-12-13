@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Cookie, ShieldCheck, Check, ArrowRight, X } from 'lucide-react';
 import { useMarket } from '../context/MarketContext';
 import { useI18n } from '../i18n/I18nContext';
+import { trackAnalyticsEvent } from '../utils/seo';
 
 const LGPD_STORAGE_KEY = 'dinheuro_lgpd_accepted';
 
@@ -47,6 +48,7 @@ export const LgpdConsentBanner: React.FC = () => {
     } catch {
       // ignore
     }
+    trackAnalyticsEvent('accept_cookie_consent', { consent_version: '2026.1' });
     setIsVisible(false);
   };
 

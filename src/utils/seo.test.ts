@@ -8,7 +8,9 @@ import {
   ROUTE_SEO_METADATA,
   syncCanonicalLink,
   syncHreflangLinks,
+  trackAnalyticsEvent,
   trackAnalyticsPageView,
+  installGlobalSiteActionTracker,
 } from './seo.ts';
 import { TAB_ROUTE_MAP, type NavigationTab } from '../context/MarketContext.tsx';
 
@@ -445,8 +447,10 @@ test('syncHreflangLinks maintains global pt-BR, en, es, and x-default alternate 
   assert.equal(createdLinks.filter((n) => !n.removed).length, 4);
   assert.ok(marketsTargets.every((t) => t.href === 'https://dinheuro.com/mercados'));
 
+  assert.equal(GA_MEASUREMENT_ID, 'GTM-W6V4BNXR');
   const events: unknown[][] = [];
   const fakeWin = {
+    location: { pathname: '/mercados', origin: 'https://dinheuro.com' },
     gtag: (...args: unknown[]) => {
       events.push(args);
     },
@@ -464,12 +468,93 @@ test('syncHreflangLinks maintains global pt-BR, en, es, and x-default alternate 
     page_path: '/mercados',
   });
 
+  const actionSent = trackAnalyticsEvent(
+    'view_asset',
+    { asset_symbol: 'EUR/BRL', asset_category: 'forex' },
+    fakeWin
+  );
+  assert.equal(actionSent, true);
+  assert.equal(events[1][0], 'event');
+  assert.equal(events[1][1], 'view_asset');
+  assert.deepEqual(events[1][2], {
+    send_to: 'GTM-W6V4BNXR',
+    asset_symbol: 'EUR/BRL',
+    asset_category: 'forex',
+  });
+
+  // Verify idempotent global site action tracker captures button/link/select actions
+  const listeners: Record<string, ((ev: unknown) => void)[]> = {};
+  const fakeTrackerDoc = {
+    addEventListener: (type: string, cb: (ev: unknown) => void) => {
+      listeners[type] = listeners[type] || [];
+      listeners[type].push(cb);
+    },
+  } as unknown as Document;
+
+  assert.equal(installGlobalSiteActionTracker(fakeTrackerDoc, fakeWin), true);
+  assert.equal(installGlobalSiteActionTracker(fakeTrackerDoc, fakeWin), false);
+
+  const fakeButton = {
+    tagName: 'BUTTON',
+    getAttribute: (name: string) => (name === 'aria-label' ? 'Converter Euro' : null),
+    textContent: 'Converter',
+  };
+  listeners.click[0]({
+    target: {
+      closest: () => fakeButton,
+    },
+  });
+  assert.equal(events[2][1], 'ui_interaction');
+  assert.deepEqual(events[2][2], {
+    send_to: 'GTM-W6V4BNXR',
+    element_type: 'button',
+    element_label: 'Converter Euro',
+    page_path: '/mercados',
+  });
+
+  const fakeOutboundLink = {
+    tagName: 'A',
+    getAttribute: (name: string) => (name === 'href' ? 'https://www.ecb.europa.eu/stats' : null),
+    textContent: 'Banco Central Europeu',
+  };
+  listeners.click[0]({
+    target: {
+      closest: () => fakeOutboundLink,
+    },
+  });
+  assert.equal(events[3][1], 'outbound_click');
+  assert.deepEqual(events[3][2], {
+    send_to: 'GTM-W6V4BNXR',
+    link_url: 'https://www.ecb.europa.eu/stats',
+    link_domain: 'www.ecb.europa.eu',
+    link_text: 'Banco Central Europeu',
+    page_path: '/mercados',
+  });
+
+  listeners.change[0]({
+    target: {
+      tagName: 'SELECT',
+      value: 'EUR',
+      id: 'currency-select',
+      getAttribute: () => 'Moeda de exibição',
+    },
+  });
+  assert.equal(events[4][1], 'select_option');
+  assert.deepEqual(events[4][2], {
+    send_to: 'GTM-W6V4BNXR',
+    control_name: 'Moeda de exibição',
+    selected_value: 'EUR',
+    page_path: '/mercados',
+  });
+
   const indexHtml = fs.readFileSync(path.resolve(process.cwd(), 'index.html'), 'utf8');
   assert.ok(indexHtml.includes('<link rel="alternate" hreflang="pt-BR" href="https://dinheuro.com/" />'));
   assert.ok(indexHtml.includes('<link rel="alternate" hreflang="en" href="https://dinheuro.com/" />'));
   assert.ok(indexHtml.includes('<link rel="alternate" hreflang="es" href="https://dinheuro.com/" />'));
   assert.ok(indexHtml.includes('<link rel="alternate" hreflang="x-default" href="https://dinheuro.com/" />'));
-  assert.ok(indexHtml.includes('G-XS3S97LWQC'));
+  assert.ok(indexHtml.includes('https://www.googletagmanager.com/gtm.js?id=GTM-W6V4BNXR'));
+  assert.ok(indexHtml.includes("gtag('js', new Date());"));
+  assert.ok(!indexHtml.includes('G-XS3S97LWQC'));
   assert.ok(indexHtml.includes('"areaServed":"Worldwide"'));
 
   const dashboardSource = fs.readFileSync(
@@ -710,9 +795,10 @@ test('/guia-cambio-remessas and /politica-monetaria-juros editorial pages, 301 r
   assert.ok(seoSource.includes("email: 'admin@dinheuro.com'"), 'seo.ts organization schema must use admin@dinheuro.com');
   assert.ok(!seoSource.includes('admin@dinheiro.com'), 'seo.ts must not contain admin@dinheiro.com');
 
-  // 2. Preserve AdSense, GA4, and PWA manifest in index.html
+  // 2. Preserve AdSense, GTM/Analytics, and PWA manifest in index.html
   assert.ok(indexHtml.includes('ca-pub-3011578265816871'), 'Google AdSense client ID must remain in index.html');
-  assert.ok(indexHtml.includes('G-XS3S97LWQC'), 'Google Analytics ID must remain in index.html');
+  assert.ok(indexHtml.includes('GTM-W6V4BNXR'), 'Google Tag / Analytics ID must remain in index.html');
+  assert.ok(!indexHtml.includes('G-XS3S97LWQC'), 'Old Google Analytics ID must be removed from index.html');
   assert.ok(indexHtml.includes('./manifest.webmanifest'), 'PWA manifest link must remain in index.html');
   assert.ok(indexHtml.includes('serviceWorker'), 'PWA service worker registration must remain in index.html');
 
