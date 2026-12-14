@@ -4,10 +4,13 @@ import {
   buildCanonicalUrl,
   buildStructuredDataSchemas,
   GA_MEASUREMENT_ID,
+  GOOGLE_TAG_ID,
+  installGlobalSiteActionTracker,
   normalizeRoutePath,
   ROUTE_SEO_METADATA,
   syncCanonicalLink,
   syncHreflangLinks,
+  trackAnalyticsEvent,
   trackAnalyticsPageView,
 } from './seo.ts';
 import { TAB_ROUTE_MAP, type NavigationTab } from '../context/MarketContext.tsx';
@@ -159,11 +162,16 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   assert.ok(source.includes('export const MAX_DAILY_INSIGHTS = 12;'));
   const idMatches = source.match(/^\s+id:\s*'[^']+',/gm) || [];
   assert.equal(idMatches.length, 45);
-  assert.ok(source.includes("id: 'ibovespa-queda-165-mil-pontos-vale-minerio-ferro'"));
+  assert.ok(
+    source.includes("id: 'volatilidade-ia-semicondutores-wall-street-nasdaq-broadcom-micron-nvidia-2026'")
+  );
   assert.ok(source.includes("id: 'cpi-eua-novembro-dxy-stoxx-600-expectativa-bce-2026'"));
   assert.ok(source.includes("id: 'real-pressionado-selic-13-75-ipca-novembro-corredor-ue-mercosul-2026'"));
   const { DAILY_INSIGHTS_ITEMS } = await import('../data/dailyInsights.ts');
-  assert.equal(DAILY_INSIGHTS_ITEMS[0]?.id, 'ibovespa-queda-165-mil-pontos-vale-minerio-ferro');
+  assert.equal(
+    DAILY_INSIGHTS_ITEMS[0]?.id,
+    'volatilidade-ia-semicondutores-wall-street-nasdaq-broadcom-micron-nvidia-2026'
+  );
   assert.equal(DAILY_INSIGHTS_ITEMS[1]?.id, 'cpi-eua-novembro-dxy-stoxx-600-expectativa-bce-2026');
   assert.equal(
     DAILY_INSIGHTS_ITEMS[2]?.id,
@@ -281,8 +289,12 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
 
   const { NEWS_EDITORIAL_ARTICLES } = await import('../data/newsEditorialArticles.ts');
   assert.equal(NEWS_EDITORIAL_ARTICLES.length, 42);
+  assert.equal(
+    NEWS_EDITORIAL_ARTICLES[0]?.id,
+    'volatilidade-ia-semicondutores-wall-street-nasdaq-broadcom-micron-nvidia-2026'
+  );
   const expectedNewsIds = [
-    'ibovespa-queda-165-mil-pontos-vale-minerio-ferro',
+    'volatilidade-ia-semicondutores-wall-street-nasdaq-broadcom-micron-nvidia-2026',
     'cpi-eua-novembro-dxy-stoxx-600-expectativa-bce-2026',
     'real-pressionado-selic-13-75-ipca-novembro-corredor-ue-mercosul-2026',
     'mercados-america-latina-copom-selic-ibovespa-mexico-colombia-2026',
@@ -449,6 +461,9 @@ test('syncHreflangLinks maintains global pt-BR, en, es, and x-default alternate 
   assert.equal(createdLinks.filter((n) => !n.removed).length, 4);
   assert.ok(marketsTargets.every((t) => t.href === 'https://dinheuro.com/mercados'));
 
+  assert.equal(GOOGLE_TAG_ID, 'GTM-TFNX8GBH');
+  assert.equal(GA_MEASUREMENT_ID, 'G-3VX1ZYD9TG');
+
   const events: unknown[][] = [];
   const fakeWin = {
     gtag: (...args: unknown[]) => {
@@ -468,12 +483,75 @@ test('syncHreflangLinks maintains global pt-BR, en, es, and x-default alternate 
     page_path: '/mercados',
   });
 
+  const actionSent = trackAnalyticsEvent(
+    'select_market_category',
+    { category_id: 'currencies' },
+    fakeWin
+  );
+  assert.equal(actionSent, true);
+  assert.equal(events.length, 2);
+  assert.equal(events[1][0], 'event');
+  assert.equal(events[1][1], 'select_market_category');
+  assert.deepEqual(events[1][2], {
+    send_to: GA_MEASUREMENT_ID,
+    category_id: 'currencies',
+  });
+
+  let clickHandler: ((evt: { target: unknown }) => void) | undefined;
+  let changeHandler: ((evt: { target: unknown }) => void) | undefined;
+  const fakeDocForTracker = {
+    addEventListener: (name: string, fn: (evt: { target: unknown }) => void) => {
+      if (name === 'click') clickHandler = fn;
+      if (name === 'change') changeHandler = fn;
+    },
+  } as unknown as Document;
+  const fakeWinForTracker = {
+    location: { pathname: '/mercados', origin: 'https://dinheuro.com' },
+    gtag: fakeWin.gtag,
+  } as unknown as Window & { gtag?: (...args: unknown[]) => void };
+
+  const installedFirst = installGlobalSiteActionTracker(fakeDocForTracker, fakeWinForTracker);
+  const installedSecond = installGlobalSiteActionTracker(fakeDocForTracker, fakeWinForTracker);
+  assert.equal(installedFirst, true);
+  assert.equal(installedSecond, false);
+  assert.ok(clickHandler);
+  assert.ok(changeHandler);
+
+  clickHandler({
+    target: {
+      closest: () => ({
+        tagName: 'A',
+        getAttribute: (attr: string) =>
+          attr === 'href' ? 'https://dinheuro.com/noticias' : null,
+        textContent: 'Notícias & Macro',
+      }),
+    },
+  });
+  changeHandler({
+    target: {
+      tagName: 'SELECT',
+      id: 'currency-pair',
+      value: 'EUR',
+      getAttribute: (attr: string) => (attr === 'aria-label' ? 'Moeda base' : null),
+    },
+  });
+  assert.equal(events.length, 4);
+  assert.equal(events[2][1], 'ui_interaction');
+  assert.equal(events[3][1], 'select_option');
+
   const indexHtml = fs.readFileSync(path.resolve(process.cwd(), 'index.html'), 'utf8');
   assert.ok(indexHtml.includes('<link rel="alternate" hreflang="pt-BR" href="https://dinheuro.com/" />'));
   assert.ok(indexHtml.includes('<link rel="alternate" hreflang="en" href="https://dinheuro.com/" />'));
   assert.ok(indexHtml.includes('<link rel="alternate" hreflang="es" href="https://dinheuro.com/" />'));
   assert.ok(indexHtml.includes('<link rel="alternate" hreflang="x-default" href="https://dinheuro.com/" />'));
-  assert.ok(indexHtml.includes('G-XS3S97LWQC'));
+  assert.match(
+    indexHtml,
+    /<head>\s*<script async src="https:\/\/www\.googletagmanager\.com\/gtm\.js\?id=GTM-TFNX8GBH"><\/script>/
+  );
+  assert.equal((indexHtml.match(/googletagmanager\.com\/(gtm\.js|gtag\/js)/g) || []).length, 1);
+  assert.ok(!indexHtml.includes('GTM-W6V4BNXR'));
+  assert.ok(!indexHtml.includes('G-XZLWZRTQTC'));
+  assert.ok(!indexHtml.includes('G-XS3S97LWQC'));
   assert.ok(indexHtml.includes('"areaServed":"Worldwide"'));
 
   const dashboardSource = fs.readFileSync(
@@ -714,9 +792,9 @@ test('/guia-cambio-remessas and /politica-monetaria-juros editorial pages, 301 r
   assert.ok(seoSource.includes("email: 'admin@dinheuro.com'"), 'seo.ts organization schema must use admin@dinheuro.com');
   assert.ok(!seoSource.includes('admin@dinheiro.com'), 'seo.ts must not contain admin@dinheiro.com');
 
-  // 2. Preserve AdSense, GA4, and PWA manifest in index.html
+  // 2. Preserve AdSense, Google Tag, and PWA manifest in index.html
   assert.ok(indexHtml.includes('ca-pub-3011578265816871'), 'Google AdSense client ID must remain in index.html');
-  assert.ok(indexHtml.includes('G-XS3S97LWQC'), 'Google Analytics ID must remain in index.html');
+  assert.ok(indexHtml.includes('GTM-TFNX8GBH'), 'Google Tag ID must remain in index.html');
   assert.ok(indexHtml.includes('./manifest.webmanifest'), 'PWA manifest link must remain in index.html');
   assert.ok(indexHtml.includes('serviceWorker'), 'PWA service worker registration must remain in index.html');
 
@@ -1126,8 +1204,8 @@ test('dedicated /noticias/:slug article pages replace modal triggers with full-p
 
   assert.equal(PUBLISHED_ARTICLES.length, 49);
   assert.equal(
-    extractNewsArticleSlug('/noticias/ibovespa-queda-165-mil-pontos-vale-minerio-ferro/'),
-    'ibovespa-queda-165-mil-pontos-vale-minerio-ferro'
+    extractNewsArticleSlug('/noticias/volatilidade-ia-semicondutores-wall-street-nasdaq-broadcom-micron-nvidia-2026/'),
+    'volatilidade-ia-semicondutores-wall-street-nasdaq-broadcom-micron-nvidia-2026'
   );
   assert.equal(
     extractNewsArticleSlug('/noticias/cpi-eua-novembro-dxy-stoxx-600-expectativa-bce-2026/'),

@@ -3,9 +3,7 @@ import type { SupportedLanguage } from '../i18n/translations';
 export interface DailyInsightLocalized {
   tag: string;
   title: string;
-  seoTitle?: string;
   summary: string;
-  seoDescription?: string;
   dateAuthor: string;
   source: string;
   imageAlt: string;
@@ -62,94 +60,85 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
-    id: 'ibovespa-queda-165-mil-pontos-vale-minerio-ferro',
-    isoDate: '2026-12-14',
+    id: 'volatilidade-ia-semicondutores-wall-street-nasdaq-broadcom-micron-nvidia-2026',
+    isoDate: '2026-12-13',
     translations: {
       pt: {
-        tag: 'Mercados & Bolsa Brasileira',
+        tag: 'Mercados Globais & Tecnologia',
         title:
-          'Ibovespa opera em queda abaixo dos 165 mil pontos pressionado por Vale e minério de ferro',
-        seoTitle: 'Ibovespa cai abaixo dos 165 mil pontos com Vale e minério de ferro',
+          'Volatilidade no setor de inteligência artificial e semicondutores domina Wall Street; Nasdaq sobe 1,1%',
         summary:
-          'O Ibovespa opera em queda nesta segunda-feira (14), trabalhando abaixo do patamar psicológico dos 165 mil pontos. O desempenho negativo da bolsa brasileira reflete a forte desvalorização das ações da Vale (VALE3) e das siderúrgicas, que acompanham o terceiro recuo seguido dos contratos futuros do minério de ferro na China, além da cautela persistente com o setor petrolífero e o cenário fiscal doméstico.',
-        seoDescription:
-          'Ibovespa opera em queda abaixo dos 165 mil pontos nesta segunda-feira (14), pressionado pelo recuo da Vale, baixa do minério de ferro na China e setor petrolífero.',
-        dateAuthor: '14/12/2026 • Redação DinhEuro',
+          'Após forte pressão provocada pelo atraso no relatório trimestral da Nvidia, alertas de multas por controles de exportação e pausas em entregas para data centers, o setor reagiu na sexta-feira (11) com altas de 8,72% na Broadcom e 6,62% na Micron, impulsionando o Nasdaq em 1,09% aos 23.587,96 pontos.',
+        dateAuthor: '13/12/2026 • Redação DinhEuro',
         source:
-          'B3 (Brasil, Bolsa, Balcão), Bolsa de Commodities de Dalian (DCE), Bolsa de Cingapura (SGX), Congresso Nacional e Federal Reserve',
-        readingTime: '5 min',
+          'Securities and Exchange Commission (SEC), resultados corporativos (Broadcom e Nvidia), Federal Reserve e fechamento do Nasdaq',
+        readingTime: '6 min',
         keywords: [
-          'ibovespa queda 165 mil pontos',
-          'vale vale3 minerio de ferro dalian cingapura',
-          'csna3 usim5 siderurgicas b3',
-          'petrobras petr4 prio3 petroleo',
-          'ajuste fiscal pec dolar 5 75',
+          'volatilidade ia semicondutores wall street 2026',
+          'nasdaq sobe 1 1 por cento broadcom micron',
+          'nvidia relatorio 10 q sec controles exportacao',
+          'pausas data centers sudeste asiatico chips',
+          'balanco micron 17 dezembro ppi eua 2026',
         ],
         imageAlt: '',
         fullContent: [
-          'O principal índice da bolsa de valores brasileira (B3) iniciou a semana sob pressão vendedora. Nos primeiros negócios desta segunda-feira (14), o Ibovespa recuava cerca de 0,18%, operando aos 164.877 pontos e perdendo o suporte dos 165 mil pontos registrado no fechamento anterior.',
-          '## Queda do minério de ferro na China derruba Vale e siderúrgicas',
-          'Os contratos futuros do minério de ferro recuaram pelo terceiro pregão consecutivo em Dalian (-3,05%, a 619 iuanes ou US$ 92,65/t) e Cingapura (-2,24%, a US$ 85,55/t, menor patamar desde novembro de 2022), puxando para baixo Vale (VALE3, -1,72% a R$ 56,99), CSN (CSNA3, -3,53% a R$ 2,73) e Usiminas (USIM5, -1,33% a R$ 4,46).',
-          '## Petróleo e agenda fiscal mantêm cautela na B3',
-          'Além do recuo das mineradoras, incertezas no petróleo sobre oferta global em 2027 limitam Petrobras (PETR4) e Prio (PRIO3), enquanto o mercado acompanha a tramitação do ajuste fiscal no Congresso e o dólar na faixa de R$ 5,75.',
+          'A semana em Wall Street foi marcada por intensa oscilação entre realização de lucros, riscos regulatórios e resiliência da demanda por infraestrutura de dados. O atraso no protocolo do Formulário 10-Q da Nvidia junto à SEC, somado ao alerta sobre controles internos de divulgação ineficazes e investigação envolvendo exportações para Taiwan, pressionou o segmento entre segunda e quinta-feira.',
+          '## Pausas em data centers e juros do Fed ampliam cautela',
+          'Remessas de servidores com aceleradores de inteligência artificial para mercados do Sudeste Asiático — como Singapura, Malásia, Tailândia e Indonésia — passaram por suspensões preventivas e revisões alfandegárias de até oito semanas. Em paralelo, a taxa básica do Federal Reserve em 4,25% ao ano reforçou o debate sobre o retorno financeiro dos investimentos bilionários em IA.',
+          '## Rali de recuperação em Broadcom, Micron e ASML sustenta o Nasdaq',
+          'Na sexta-feira (11), o Nasdaq Composite avançou 1,09% aos 23.587,96 pontos (fechando a semana ainda em -2,48%), liderado por Broadcom (+8,72%, após faturar US$ 22,3 bilhões em ASICs de IA no 4º trimestre e elevar projeções para 2027), Micron (+6,62%), ASML (+5,30%) e Nvidia (~+1,6%). Na agenda à frente, investidores monitoram o balanço da Micron em 17 de dezembro e novos dados do PPI.',
         ],
       },
       en: {
-        tag: 'Markets & Brazilian Equities',
+        tag: 'Global Markets & Technology',
         title:
-          'Ibovespa Trades Lower Below 165,000 Points Pressured by Vale and Iron Ore',
-        seoTitle: 'Ibovespa Drops Below 165,000 Points on Vale and Iron Ore Decline',
+          'AI and Semiconductor Volatility Dominates Wall Street; Nasdaq Gains 1.1%',
         summary:
-          'Brazil’s benchmark Ibovespa trades lower this Monday (December 14), slipping below the psychological 165,000-point mark. Weakness across São Paulo equities reflects sharp declines in Vale (VALE3) and steelmakers following a third straight drop in Chinese iron ore futures, alongside caution over oil producers and domestic fiscal policy.',
-        seoDescription:
-          'Ibovespa trades lower below 165,000 points on Monday (Dec 14), pressured by Vale losses, falling iron ore futures in China, and oil-sector caution.',
-        dateAuthor: 'Dec 14, 2026 • DinhEuro Editorial',
+          'Following steep pressure from Nvidia’s delayed Form 10-Q filing, export-control penalty warnings, and data-center shipment pauses, chipmakers rebounded on Friday (December 11) with Broadcom surging 8.72% and Micron rising 6.62%, lifting the Nasdaq Composite 1.09% to 23,587.96.',
+        dateAuthor: 'Dec 13, 2026 • DinhEuro Editorial',
         source:
-          'B3 Exchange, Dalian Commodity Exchange (DCE), Singapore Exchange (SGX), National Congress of Brazil, and Federal Reserve',
-        readingTime: '5 min',
+          'U.S. Securities and Exchange Commission (SEC), Broadcom and Nvidia corporate filings, Federal Reserve, and Nasdaq market close',
+        readingTime: '6 min',
         keywords: [
-          'ibovespa below 165000 points',
-          'vale vale3 iron ore dalian singapore',
-          'csna3 usim5 brazilian steelmakers b3',
-          'petrobras petr4 prio3 oil sector',
-          'brazil fiscal adjustment usd brl 5 75',
+          'ai semiconductor volatility wall street 2026',
+          'nasdaq rises 1 1 broadcom micron rally',
+          'nvidia 10 q delay sec export control taiwan',
+          'southeast asia data center server pauses',
+          'micron earnings december 17 us ppi 2026',
         ],
         imageAlt: '',
         fullContent: [
-          'Brazil’s main equity benchmark (B3) opened the week under selling pressure. In early Monday trading (December 14), the Ibovespa fell roughly 0.18% to 164,877 points, slipping below the 165,000-point support level held at the prior close.',
-          '## Iron Ore Slide in China Pulls Down Vale and Steelmakers',
-          'Iron ore futures declined for a third straight session in Dalian (-3.05% to 619 yuan, roughly US$ 92.65/t) and Singapore (-2.24% to US$ 85.55/t, the lowest level since November 2022), dragging Vale (VALE3, -1.72% to R$ 56.99), CSN (CSNA3, -3.53% to R$ 2.73), and Usiminas (USIM5, -1.33% to R$ 4.46).',
-          '## Oil Sector and Fiscal Agenda Keep B3 Cautious',
-          'Alongside mining losses, mixed crude signals around 2027 global supply weigh on Petrobras (PETR4) and Prio (PRIO3), while investors track fiscal adjustment votes in Congress and USD/BRL near R$ 5.75.',
+          'Wall Street experienced sharp swings between profit-taking, regulatory risks, and resilient compute-infrastructure demand. Pressure built earlier in the week after Nvidia delayed its quarterly Form 10-Q filing with the SEC, disclosed ineffective internal disclosure controls, and flagged potential U.S. penalties linked to an export-control inquiry involving a customer in Taiwan.',
+          '## Data-Center Delays Meet Restrictive Fed Rates',
+          'To comply with U.S. licensing oversight, AI-server shipments bound for Southeast Asian hubs—including Singapore, Malaysia, Thailand, and Indonesia—faced preventive pauses and customs reviews lasting up to eight weeks. Combined with the Federal Reserve’s 4.25% policy rate, markets closely scrutinized payback timelines on massive AI capital expenditure.',
+          '## Broadcom and Micron Lead Friday’s 1.1% Nasdaq Rebound',
+          'Despite a 2.48% weekly decline, the Nasdaq Composite rose 1.09% on Friday (December 11) to 23,587.96 points as Broadcom jumped 8.72% on US$ 22.3 billion in Q4 AI custom-chip revenue and stronger FY2027 guidance, alongside Micron (+6.62%), ASML (+5.30%), and Nvidia (~+1.6%). Attention now turns to Micron’s December 17 earnings report and upcoming U.S. PPI data.',
         ],
       },
       es: {
-        tag: 'Mercados y Bolsa Brasileña',
+        tag: 'Mercados Globales y Tecnología',
         title:
-          'El Ibovespa opera a la baja bajo los 165 mil puntos presionado por Vale y el mineral de hierro',
-        seoTitle: 'El Ibovespa cae bajo los 165 mil puntos por Vale y mineral de hierro',
+          'La volatilidad en inteligencia artificial y semiconductores domina Wall Street; el Nasdaq sube un 1,1%',
         summary:
-          'El Ibovespa opera con pérdidas este lunes (14), por debajo del umbral psicológico de los 165 mil puntos. El desempeño negativo refleja la caída de Vale (VALE3) y las siderúrgicas tras el tercer retroceso seguido del mineral de hierro en China, junto con la cautela sobre el sector petrolero y el escenario fiscal interno.',
-        seoDescription:
-          'El Ibovespa opera a la baja bajo los 165 mil puntos este lunes (14), presionado por el retroceso de Vale, la caída del mineral de hierro en China y el sector petrolero.',
-        dateAuthor: '14/12/2026 • Redacción DinhEuro',
+          'Tras la presión causada por el retraso del informe trimestral de Nvidia, alertas de sanciones por controles de exportación y pausas en envíos a centros de datos, el sector rebotó el viernes (11) con alzas del 8,72% en Broadcom y 6,62% en Micron, impulsando al Nasdaq un 1,09% hasta 23.587,96 puntos.',
+        dateAuthor: '13/12/2026 • Redacción DinhEuro',
         source:
-          'B3 (Bolsa de Brasil), Bolsa de Materias Primas de Dalian (DCE), Bolsa de Singapur (SGX), Congreso Nacional y Reserva Federal',
-        readingTime: '5 min',
+          'Comisión de Bolsa y Valores de EE. UU. (SEC), reportes de Broadcom y Nvidia, Reserva Federal y cierre del Nasdaq',
+        readingTime: '6 min',
         keywords: [
-          'ibovespa cae bajo 165 mil puntos',
-          'vale vale3 mineral de hierro dalian singapur',
-          'csna3 usim5 siderurgicas b3',
-          'petrobras petr4 prio3 petroleo',
-          'ajuste fiscal brasil dolar 5 75',
+          'volatilidad ia semiconductores wall street 2026',
+          'nasdaq sube 1 1 broadcom micron asml',
+          'nvidia informe 10 q sec controles exportacion',
+          'pausas centros de datos sudeste asiatico',
+          'resultados micron 17 diciembre ppi eeuu',
         ],
         imageAlt: '',
         fullContent: [
-          'El principal índice bursátil de Brasil (B3) inició la semana bajo presión vendedora. En las primeras operaciones de este lunes (14), el Ibovespa cedía cerca de 0,18% hasta los 164.877 puntos, perdiendo el soporte de los 165 mil puntos del cierre previo.',
-          '## La caída del mineral de hierro en China arrastra a Vale y siderúrgicas',
-          'Los futuros del mineral de hierro retrocedieron por tercera sesión seguida en Dalian (-3,05% a 619 yuanes, unos US$ 92,65/t) y Singapur (-2,24% a US$ 85,55/t, mínimo desde noviembre de 2022), golpeando a Vale (VALE3, -1,72% a R$ 56,99), CSN (CSNA3, -3,53% a R$ 2,73) y Usiminas (USIM5, -1,33% a R$ 4,46).',
-          '## Presión petrolera y cautela fiscal en la B3',
-          'Además del retroceso minero, las proyecciones de oferta global de crudo para 2027 limitan a Petrobras (PETR4) y Prio (PRIO3), mientras el mercado sigue el ajuste fiscal en el Congreso y el dólar en torno a R$ 5,75.',
+          'La semana bursátil en Nueva York estuvo marcada por fuertes vaivenes entre toma de ganancias, riesgos regulatorios y sólida demanda de infraestructura digital. Las caídas iniciales respondieron al retraso de Nvidia en la presentación de su Formulario 10-Q ante la SEC, advertencias sobre controles internos ineficaces y pesquisas sobre envíos restringidos vinculados a Taiwán.',
+          '## Pausas logísticas y tasa de la Fed en 4,25%',
+          'Con el fin de verificar licencias de exportación, despachos de servidores con aceleradores de IA hacia Singapur, Malasia, Tailandia e Indonesia enfrentaron pausas preventivas y revisiones aduaneras de hasta ocho semanas. Junto con la tasa de referencia de la Reserva Federal en 4,25%, el escenario reabrió el debate sobre el retorno financiero de las inversiones en IA.',
+          '## Broadcom y Micron lideran el rebote del Nasdaq',
+          'Aunque cerró la semana con retroceso del 2,48%, el Nasdaq Composite avanzó un 1,09% el viernes (11) hasta 23.587,96 puntos gracias a Broadcom (+8,72%, tras facturar US$ 22,3 mil millones en chips de IA en el cuarto trimestre y elevar su guía 2027), Micron (+6,62%), ASML (+5,30%) y Nvidia (~+1,6%). El mercado aguarda ahora los resultados de Micron el 17 de diciembre y el índice PPI.',
         ],
       },
     },

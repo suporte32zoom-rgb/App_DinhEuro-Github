@@ -3,7 +3,8 @@ import type { SupportedLanguage } from '../i18n/translations';
 import type { DailyInsightItem } from '../data/dailyInsights';
 
 export const CANONICAL_ORIGIN = 'https://dinheuro.com';
-export const GA_MEASUREMENT_ID = 'G-XS3S97LWQC';
+export const GOOGLE_TAG_ID = 'GTM-TFNX8GBH';
+export const GA_MEASUREMENT_ID = 'G-3VX1ZYD9TG';
 export const GLOBAL_HREFLANG_TARGETS = ['pt-BR', 'en', 'es', 'x-default'] as const;
 
 export interface RouteSeoEntry {
@@ -475,16 +476,22 @@ export function syncHreflangLinks(
   return targets;
 }
 
+export type AnalyticsWindow = Window & {
+  gtag?: (...args: unknown[]) => void;
+  dataLayer?: unknown[];
+  __dinheuroActionTrackerInstalled?: boolean;
+};
+
 /**
- * Dispara o evento page_view do Google Analytics (gtag.js) de forma não bloqueante
- * nas transições de rota do PWA para capturar origem geográfica e navegação global.
+ * Dispara o evento page_view do Google Analytics / Google Tag Manager (GTM-TFNX8GBH)
+ * de forma não bloqueante nas transições de rota do PWA para capturar origem geográfica e navegação global.
  */
 export function trackAnalyticsPageView(
   routePath: string,
   pageTitle: string,
   canonicalUrl?: string,
-  win: (Window & { gtag?: (...args: unknown[]) => void }) | undefined =
-    typeof window !== 'undefined' ? (window as Window & { gtag?: (...args: unknown[]) => void }) : undefined
+  win: AnalyticsWindow | undefined =
+    typeof window !== 'undefined' ? (window as AnalyticsWindow) : undefined
 ): boolean {
   if (!win || typeof win.gtag !== 'function') return false;
   const pageLocation = canonicalUrl || buildCanonicalUrl(routePath);
@@ -499,6 +506,150 @@ export function trackAnalyticsPageView(
   } catch {
     return false;
   }
+}
+
+/**
+ * Dispara eventos analíticos customizados de ações do usuário no DinhEuro
+ * compatíveis com Google Tag Manager (GTM-TFNX8GBH) e Google Analytics 4.
+ */
+export function trackAnalyticsEvent(
+  eventName: string,
+  params: Record<string, string | number | boolean | undefined> = {},
+  win: AnalyticsWindow | undefined =
+    typeof window !== 'undefined' ? (window as AnalyticsWindow) : undefined
+): boolean {
+  if (!win || !eventName) return false;
+  const cleanParams: Record<string, string | number | boolean> = {
+    send_to: GA_MEASUREMENT_ID,
+  };
+  for (const [key, value] of Object.entries(params)) {
+    if (value !== undefined && value !== '') {
+      cleanParams[key] = value;
+    }
+  }
+  try {
+    if (typeof win.gtag === 'function') {
+      win.gtag('event', eventName, cleanParams);
+      return true;
+    }
+    if (Array.isArray(win.dataLayer)) {
+      win.dataLayer.push({
+        event: eventName,
+        ...cleanParams,
+      });
+      return true;
+    }
+    return false;
+  } catch {
+    return false;
+  }
+}
+
+function sanitizeTrackingLabel(raw: string | null | undefined, maxLen: number = 80): string {
+  if (!raw) return '';
+  return raw.replace(/\s+/g, ' ').trim().slice(0, maxLen);
+}
+
+/**
+ * Instala rastreador global idempotente para capturar cliques em botões, links internos/externos
+ * e seleções de filtros/calculadoras em todas as páginas do DinhEuro sem coletar dados sensíveis.
+ */
+export function installGlobalSiteActionTracker(
+  doc: Document | undefined = typeof document !== 'undefined' ? document : undefined,
+  win: AnalyticsWindow | undefined =
+    typeof window !== 'undefined' ? (window as AnalyticsWindow) : undefined
+): boolean {
+  if (!doc || !win || win.__dinheuroActionTrackerInstalled) return false;
+  win.__dinheuroActionTrackerInstalled = true;
+
+  const getPagePath = () => {
+    try {
+      return normalizeRoutePath(win.location?.pathname || '/');
+    } catch {
+      return '/';
+    }
+  };
+
+  doc.addEventListener(
+    'click',
+    (event: Event) => {
+      const target = event.target as Element | null;
+      if (!target || typeof target.closest !== 'function') return;
+      const interactiveEl = target.closest('button, a, [role="button"]') as HTMLElement | null;
+      if (!interactiveEl) return;
+
+      const tagName = interactiveEl.tagName.toLowerCase();
+      const label = sanitizeTrackingLabel(
+        interactiveEl.getAttribute('data-analytics-label') ||
+          interactiveEl.getAttribute('aria-label') ||
+          interactiveEl.getAttribute('title') ||
+          interactiveEl.textContent
+      );
+      const pagePath = getPagePath();
+
+      if (tagName === 'a') {
+        const href = (interactiveEl as HTMLAnchorElement).getAttribute('href') || '';
+        if (href.startsWith('http://') || href.startsWith('https://')) {
+          try {
+            const targetUrl = new URL(href);
+            const currentOrigin = win.location?.origin || CANONICAL_ORIGIN;
+            if (targetUrl.origin !== currentOrigin) {
+              trackAnalyticsEvent(
+                'outbound_click',
+                {
+                  link_url: href.slice(0, 200),
+                  link_domain: targetUrl.hostname,
+                  link_text: label || targetUrl.hostname,
+                  page_path: pagePath,
+                },
+                win
+              );
+              return;
+            }
+          } catch {
+            // ignore malformed href
+          }
+        }
+      }
+
+      trackAnalyticsEvent(
+        'ui_interaction',
+        {
+          element_type: tagName,
+          element_label: label || tagName,
+          page_path: pagePath,
+        },
+        win
+      );
+    },
+    { passive: true }
+  );
+
+  doc.addEventListener(
+    'change',
+    (event: Event) => {
+      const target = event.target as HTMLElement | null;
+      if (!target || target.tagName.toLowerCase() !== 'select') return;
+      const selectEl = target as HTMLSelectElement;
+      const controlName = sanitizeTrackingLabel(
+        selectEl.getAttribute('aria-label') || selectEl.getAttribute('name') || selectEl.id || 'select',
+        60
+      );
+      const selectedValue = sanitizeTrackingLabel(selectEl.value, 60);
+      trackAnalyticsEvent(
+        'select_option',
+        {
+          control_name: controlName,
+          selected_value: selectedValue,
+          page_path: getPagePath(),
+        },
+        win
+      );
+    },
+    { passive: true }
+  );
+
+  return true;
 }
 
 function upsertMetaTag(
@@ -934,8 +1085,8 @@ export function syncArticleHeadMetadata(
 
   const loc = article.translations[lang] || article.translations.pt;
   const entry: RouteSeoEntry = {
-    title: `${loc.seoTitle || loc.title} | DinhEuro`,
-    description: loc.seoDescription || loc.summary,
+    title: `${loc.title} | DinhEuro`,
+    description: loc.summary,
     keywords: (loc.keywords && loc.keywords.length > 0 ? loc.keywords : [loc.tag, 'DinhEuro']).join(', '),
   };
 
