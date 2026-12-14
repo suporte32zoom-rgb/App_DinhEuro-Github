@@ -7,6 +7,7 @@ import { DAILY_EDITORIAL_SEED_BATCH, INITIAL_PAUTA_DATE } from '../data/dailyEdi
 import {
   createManualEditorialDraft,
   deleteEditorialItem,
+  ensureDailyBatchForToday,
   generateDailyEditorialBatch,
   publishEditorialItem,
   readEditorialStore,
@@ -182,4 +183,20 @@ test('frontend editorial views and seed content contain zero images and zero AI/
   );
   assert.ok(!newsViewContent.includes('EditorialDraftReviewPanel'));
   assert.ok(!newsViewContent.includes('Mesa Editorial'));
+});
+
+test('ensureDailyBatchForToday and generateDailyEditorialBatch fall back cleanly without errors when upstream research fails', async () => {
+  const storePath = makeTempStorePath('fallback');
+  const readState = await ensureDailyBatchForToday(storePath);
+  assert.equal(readState.items.length, 3);
+
+  const failedGen = await generateDailyEditorialBatch('2026-12-13', {
+    storePath,
+    generatorFn: async () => {
+      throw new Error('401 ACCOUNT_STATE_INVALID');
+    },
+  });
+  assert.equal(failedGen.generatedCount, 0);
+  assert.equal(failedGen.skippedReason, 'research_unavailable');
+  assert.equal(failedGen.state.items.length, 3);
 });

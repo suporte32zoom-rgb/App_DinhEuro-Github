@@ -97,6 +97,12 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://dinheuro.com/noticias/ibovespa-queda-165-mil-pontos-vale-minerio-ferro</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://dinheuro.com/noticias/cpi-eua-novembro-dxy-stoxx-600-expectativa-bce-2026</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>

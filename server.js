@@ -48466,6 +48466,237 @@ var DAILY_EDITORIAL_SEED_BATCH = [
 // src/data/dailyInsights.ts
 var DAILY_INSIGHTS_ITEMS = [
   {
+    id: "ibovespa-queda-165-mil-pontos-vale-minerio-ferro",
+    isoDate: "2026-12-14",
+    translations: {
+      pt: {
+        tag: "Mercados & Bolsa Brasileira",
+        title: "Ibovespa opera em queda abaixo dos 165 mil pontos pressionado por Vale e min\xE9rio de ferro",
+        seoTitle: "Ibovespa cai abaixo dos 165 mil pontos com Vale e min\xE9rio de ferro",
+        summary: "O Ibovespa opera em queda nesta segunda-feira (14), trabalhando abaixo do patamar psicol\xF3gico dos 165 mil pontos. O desempenho negativo da bolsa brasileira reflete a forte desvaloriza\xE7\xE3o das a\xE7\xF5es da Vale (VALE3) e das sider\xFArgicas, que acompanham o terceiro recuo seguido dos contratos futuros do min\xE9rio de ferro na China, al\xE9m da cautela persistente com o setor petrol\xEDfero e o cen\xE1rio fiscal dom\xE9stico.",
+        seoDescription: "Ibovespa opera em queda abaixo dos 165 mil pontos nesta segunda-feira (14), pressionado pelo recuo da Vale, baixa do min\xE9rio de ferro na China e setor petrol\xEDfero.",
+        dateAuthor: "14/12/2026 \u2022 Reda\xE7\xE3o DinhEuro",
+        source: "B3 (Brasil, Bolsa, Balc\xE3o), Bolsa de Commodities de Dalian (DCE), Bolsa de Cingapura (SGX), Congresso Nacional e Federal Reserve",
+        readingTime: "5 min",
+        keywords: [
+          "ibovespa queda 165 mil pontos",
+          "vale vale3 minerio de ferro dalian cingapura",
+          "csna3 usim5 siderurgicas b3",
+          "petrobras petr4 prio3 petroleo",
+          "ajuste fiscal pec dolar 5 75"
+        ],
+        imageAlt: "",
+        fullContent: [
+          "O principal \xEDndice da bolsa de valores brasileira (B3) iniciou a semana sob press\xE3o vendedora. Nos primeiros neg\xF3cios desta segunda-feira (14), o Ibovespa recuava cerca de 0,18%, operando aos 164.877 pontos e perdendo o suporte dos 165 mil pontos registrado no fechamento anterior.",
+          "## Queda do min\xE9rio de ferro na China derruba Vale e sider\xFArgicas",
+          "Os contratos futuros do min\xE9rio de ferro recuaram pelo terceiro preg\xE3o consecutivo em Dalian (-3,05%, a 619 iuanes ou US$ 92,65/t) e Cingapura (-2,24%, a US$ 85,55/t, menor patamar desde novembro de 2022), puxando para baixo Vale (VALE3, -1,72% a R$ 56,99), CSN (CSNA3, -3,53% a R$ 2,73) e Usiminas (USIM5, -1,33% a R$ 4,46).",
+          "## Petr\xF3leo e agenda fiscal mant\xEAm cautela na B3",
+          "Al\xE9m do recuo das mineradoras, incertezas no petr\xF3leo sobre oferta global em 2027 limitam Petrobras (PETR4) e Prio (PRIO3), enquanto o mercado acompanha a tramita\xE7\xE3o do ajuste fiscal no Congresso e o d\xF3lar na faixa de R$ 5,75."
+        ]
+      },
+      en: {
+        tag: "Markets & Brazilian Equities",
+        title: "Ibovespa Trades Lower Below 165,000 Points Pressured by Vale and Iron Ore",
+        seoTitle: "Ibovespa Drops Below 165,000 Points on Vale and Iron Ore Decline",
+        summary: "Brazil\u2019s benchmark Ibovespa trades lower this Monday (December 14), slipping below the psychological 165,000-point mark. Weakness across S\xE3o Paulo equities reflects sharp declines in Vale (VALE3) and steelmakers following a third straight drop in Chinese iron ore futures, alongside caution over oil producers and domestic fiscal policy.",
+        seoDescription: "Ibovespa trades lower below 165,000 points on Monday (Dec 14), pressured by Vale losses, falling iron ore futures in China, and oil-sector caution.",
+        dateAuthor: "Dec 14, 2026 \u2022 DinhEuro Editorial",
+        source: "B3 Exchange, Dalian Commodity Exchange (DCE), Singapore Exchange (SGX), National Congress of Brazil, and Federal Reserve",
+        readingTime: "5 min",
+        keywords: [
+          "ibovespa below 165000 points",
+          "vale vale3 iron ore dalian singapore",
+          "csna3 usim5 brazilian steelmakers b3",
+          "petrobras petr4 prio3 oil sector",
+          "brazil fiscal adjustment usd brl 5 75"
+        ],
+        imageAlt: "",
+        fullContent: [
+          "Brazil\u2019s main equity benchmark (B3) opened the week under selling pressure. In early Monday trading (December 14), the Ibovespa fell roughly 0.18% to 164,877 points, slipping below the 165,000-point support level held at the prior close.",
+          "## Iron Ore Slide in China Pulls Down Vale and Steelmakers",
+          "Iron ore futures declined for a third straight session in Dalian (-3.05% to 619 yuan, roughly US$ 92.65/t) and Singapore (-2.24% to US$ 85.55/t, the lowest level since November 2022), dragging Vale (VALE3, -1.72% to R$ 56.99), CSN (CSNA3, -3.53% to R$ 2.73), and Usiminas (USIM5, -1.33% to R$ 4.46).",
+          "## Oil Sector and Fiscal Agenda Keep B3 Cautious",
+          "Alongside mining losses, mixed crude signals around 2027 global supply weigh on Petrobras (PETR4) and Prio (PRIO3), while investors track fiscal adjustment votes in Congress and USD/BRL near R$ 5.75."
+        ]
+      },
+      es: {
+        tag: "Mercados y Bolsa Brasile\xF1a",
+        title: "El Ibovespa opera a la baja bajo los 165 mil puntos presionado por Vale y el mineral de hierro",
+        seoTitle: "El Ibovespa cae bajo los 165 mil puntos por Vale y mineral de hierro",
+        summary: "El Ibovespa opera con p\xE9rdidas este lunes (14), por debajo del umbral psicol\xF3gico de los 165 mil puntos. El desempe\xF1o negativo refleja la ca\xEDda de Vale (VALE3) y las sider\xFArgicas tras el tercer retroceso seguido del mineral de hierro en China, junto con la cautela sobre el sector petrolero y el escenario fiscal interno.",
+        seoDescription: "El Ibovespa opera a la baja bajo los 165 mil puntos este lunes (14), presionado por el retroceso de Vale, la ca\xEDda del mineral de hierro en China y el sector petrolero.",
+        dateAuthor: "14/12/2026 \u2022 Redacci\xF3n DinhEuro",
+        source: "B3 (Bolsa de Brasil), Bolsa de Materias Primas de Dalian (DCE), Bolsa de Singapur (SGX), Congreso Nacional y Reserva Federal",
+        readingTime: "5 min",
+        keywords: [
+          "ibovespa cae bajo 165 mil puntos",
+          "vale vale3 mineral de hierro dalian singapur",
+          "csna3 usim5 siderurgicas b3",
+          "petrobras petr4 prio3 petroleo",
+          "ajuste fiscal brasil dolar 5 75"
+        ],
+        imageAlt: "",
+        fullContent: [
+          "El principal \xEDndice burs\xE1til de Brasil (B3) inici\xF3 la semana bajo presi\xF3n vendedora. En las primeras operaciones de este lunes (14), el Ibovespa ced\xEDa cerca de 0,18% hasta los 164.877 puntos, perdiendo el soporte de los 165 mil puntos del cierre previo.",
+          "## La ca\xEDda del mineral de hierro en China arrastra a Vale y sider\xFArgicas",
+          "Los futuros del mineral de hierro retrocedieron por tercera sesi\xF3n seguida en Dalian (-3,05% a 619 yuanes, unos US$ 92,65/t) y Singapur (-2,24% a US$ 85,55/t, m\xEDnimo desde noviembre de 2022), golpeando a Vale (VALE3, -1,72% a R$ 56,99), CSN (CSNA3, -3,53% a R$ 2,73) y Usiminas (USIM5, -1,33% a R$ 4,46).",
+          "## Presi\xF3n petrolera y cautela fiscal en la B3",
+          "Adem\xE1s del retroceso minero, las proyecciones de oferta global de crudo para 2027 limitan a Petrobras (PETR4) y Prio (PRIO3), mientras el mercado sigue el ajuste fiscal en el Congreso y el d\xF3lar en torno a R$ 5,75."
+        ]
+      }
+    }
+  },
+  {
+    id: "cpi-eua-novembro-dxy-stoxx-600-expectativa-bce-2026",
+    isoDate: "2026-12-11",
+    translations: {
+      pt: {
+        tag: "EUA, Uni\xE3o Europeia & C\xE2mbio",
+        title: "N\xFAcleo da infla\xE7\xE3o nos EUA acelera a 2,9%, leva d\xF3lar acima de 105,7 pontos e derruba bolsas europeias antes do BCE",
+        summary: "Embora o recuo nos pre\xE7os de combust\xEDveis tenha puxado varia\xE7\xE3o mensal de -0,1% no CPI americano de novembro, a taxa cheia permaneceu em 3,7% ao ano e o n\xFAcleo subiu para 2,9%; diante das proje\xE7\xF5es mais duras do Fed para 2027, o \xEDndice DXY superou 105,7 pontos e o STOXX 600 caiu cerca de 2%, aos 634,46 pontos.",
+        dateAuthor: "11/12/2026 \u2022 Reda\xE7\xE3o DinhEuro",
+        source: "Departamento do Trabalho dos EUA (BLS), Federal Reserve (FOMC), Banco Central Europeu e fechamento europeu",
+        readingTime: "6 min",
+        keywords: [
+          "cpi eua novembro 2026 nucleo 2 9",
+          "indice dolar dxy acima de 105 7",
+          "stoxx 600 cai 2 por cento 634 46 pontos",
+          "federal reserve projecao 4 6 2027",
+          "banco central europeu juro 25 pontos base"
+        ],
+        imageAlt: "",
+        fullContent: [
+          "A divulga\xE7\xE3o do \xCDndice de Pre\xE7os ao Consumidor (CPI) dos Estados Unidos referente a novembro recolocou o diferencial global de juros no centro da forma\xE7\xE3o de pre\xE7os desta sexta-feira (11). Apesar da queda mensal de 0,1% na leitura cheia \u2014 primeira retra\xE7\xE3o mensal em cinco meses, impulsionada pelo al\xEDvio na gasolina e na energia \u2014, o acumulado em 12 meses seguiu estacionado em 3,7% e o n\xFAcleo da infla\xE7\xE3o avan\xE7ou para 2,9%, refletindo persist\xEAncia em habita\xE7\xE3o e servi\xE7os.",
+          "## Proje\xE7\xF5es do Fed sustentam d\xF3lar forte e pressionam ativos europeus",
+          "O dado ganha peso adicional por suceder a eleva\xE7\xE3o un\xE2nime de 0,25 ponto percentual promovida pelo Comit\xEA Federal de Mercado Aberto (FOMC) em 9 de dezembro, que levou a taxa b\xE1sica americana para 4,00%\u20134,25% e elevou a mediana projetada para 4,6% no fim de 2027. Com essa combina\xE7\xE3o, o \xEDndice DXY superou os 105,7 pontos enquanto o rendimento dos Treasuries de 10 anos recuou para perto de 4,93%.",
+          "## Europa em modo defensivo antes da \xFAltima reuni\xE3o do BCE em 2026",
+          "Na Zona do Euro, o \xEDndice STOXX Europe 600 recuou aproximadamente 2%, para 634,46 pontos, m\xEDnima de duas semanas com forte realiza\xE7\xE3o nos setores de energia e bancos. \xC0s v\xE9speras da decis\xE3o final do Banco Central Europeu em 2026, o mercado precifica novo aumento de 25 pontos-base e projeta in\xEDcio de cortes somente mais adiante, em 2028."
+        ]
+      },
+      en: {
+        tag: "USA, European Union & FX",
+        title: "U.S. Core Inflation Ticks Up to 2.9%, Lifting Dollar Past 105.7 and Dragging European Stocks Ahead of the ECB",
+        summary: "While lower gasoline prices pulled November headline U.S. CPI down 0.1% on the month, annual inflation held at 3.7% and core prices climbed to 2.9%; paired with firmer 2027 Federal Reserve rate projections, the DXY topped 105.7 as Europe\u2019s STOXX 600 fell roughly 2% to 634.46 points.",
+        dateAuthor: "Dec 11, 2026 \u2022 DinhEuro Editorial",
+        source: "U.S. Bureau of Labor Statistics (BLS), Federal Reserve (FOMC), European Central Bank, and European market close",
+        readingTime: "6 min",
+        keywords: [
+          "us cpi november 2026 core 2 9 percent",
+          "dollar index dxy above 105 7",
+          "stoxx 600 drops 2 percent 634 46 points",
+          "federal reserve 2027 dot plot 4 6",
+          "ecb december rate decision europe"
+        ],
+        imageAlt: "",
+        fullContent: [
+          "November\u2019s U.S. Consumer Price Index (CPI) release placed global interest-rate differentials squarely back at the center of currency and equity pricing on Friday (December 11). Even though cheaper gasoline drove a 0.1% monthly headline dip\u2014the first monthly decline in five months\u2014annual CPI stayed flat at 3.7% while annual core inflation edged up to 2.9% on sticky shelter and services costs.",
+          "## Fed Guidance Anchors Dollar Strength and Reprices Risk",
+          "The inflation report landed immediately after the Federal Open Market Committee\u2019s December 9 unanimous 25 bps hike to 4.00%\u20134.25% and updated projections lifting the end-2027 median policy rate to 4.6%. Together, those signals pushed the U.S. Dollar Index (DXY) past 105.7 while 10-year Treasury yields eased toward 4.93%.",
+          "## European Markets Pull Back Ahead of Year-End ECB Decision",
+          "Across Europe, the STOXX Europe 600 tumbled roughly 2% to a two-week low of 634.46 points, paced by energy and banking losses. Ahead of the European Central Bank\u2019s final 2026 meeting, traders largely price a 25 bps increase alongside cautious guidance that pushes potential rate cuts out toward 2028."
+        ]
+      },
+      es: {
+        tag: "EE. UU., Uni\xF3n Europea y Divisas",
+        title: "La inflaci\xF3n subyacente en EE. UU. sube al 2,9%, impulsa al d\xF3lar sobre 105,7 puntos y golpea a las bolsas europeas antes del BCE",
+        summary: "Aunque la ca\xEDda energ\xE9tica gener\xF3 una variaci\xF3n mensual de -0,1% en el IPC estadounidense de noviembre, la tasa anual sigui\xF3 en 3,7% y el n\xFAcleo escal\xF3 a 2,9%; junto con la gu\xEDa m\xE1s restrictiva de la Fed para 2027, el DXY super\xF3 los 105,7 puntos y el STOXX 600 cedi\xF3 un 2% hasta 634,46 puntos.",
+        dateAuthor: "11/12/2026 \u2022 Redacci\xF3n DinhEuro",
+        source: "Oficina de Estad\xEDsticas Laborales de EE. UU. (BLS), Reserva Federal (FOMC), Banco Central Europeo y cierre europeo",
+        readingTime: "6 min",
+        keywords: [
+          "ipc eeuu noviembre 2026 subyacente 2 9",
+          "indice dolar dxy sobre 105 7",
+          "stoxx 600 cae 2 por ciento 634 46 puntos",
+          "reserva federal proyeccion 4 6 2027",
+          "banco central europeo tasas diciembre 2026"
+        ],
+        imageAlt: "",
+        fullContent: [
+          "La publicaci\xF3n del \xCDndice de Precios al Consumidor (IPC) de noviembre en Estados Unidos volvi\xF3 a situar los diferenciales globales de tasas en el centro del mercado este viernes (11). Pese a que los menores precios de combustibles provocaron una baja mensual de 0,1% \u2014primer retroceso en cinco meses\u2014, la tasa interanual sigui\xF3 en 3,7% y el componente subyacente avanz\xF3 al 2,9% por presiones en vivienda y servicios.",
+          "## Gu\xEDa de la Fed fortalece al d\xF3lar y reordena la liquidez",
+          "El dato lleg\xF3 tras la subida un\xE1nime de 25 puntos b\xE1sicos decidida por el FOMC el 9 de diciembre hasta el rango de 4,00%\u20134,25%, acompa\xF1ada de proyecciones que sit\xFAan la mediana de fines de 2027 en 4,6%. Ese conjunto llev\xF3 al \xEDndice DXY por encima de 105,7 puntos mientras el rendimiento del Treasury a 10 a\xF1os ced\xEDa hacia el 4,93%.",
+          "## Europa retrocede en la antesala de la \xFAltima cita del BCE",
+          "En Europa, el \xEDndice STOXX Europe 600 retrocedi\xF3 alrededor de un 2%, hasta 634,46 puntos, m\xEDnimos de dos semanas liderados por p\xE9rdidas en energ\xEDa y banca. Antes de la \xFAltima reuni\xF3n de 2026 del Banco Central Europeo, el mercado descuenta un alza de 25 puntos b\xE1sicos y un ciclo prolongado sin recortes hasta 2028."
+        ]
+      }
+    }
+  },
+  {
+    id: "real-pressionado-selic-13-75-ipca-novembro-corredor-ue-mercosul-2026",
+    isoDate: "2026-12-11",
+    translations: {
+      pt: {
+        tag: "Brasil, Mercosul & Pol\xEDtica Econ\xF4mica",
+        title: "C\xE2mbio no Brasil oscila entre R$ 5,72 e R$ 5,78 com IPCA de novembro a 0,36%, Selic a 13,75% e avan\xE7o de 18% no com\xE9rcio UE\u2013Mercosul",
+        summary: "Acelera\xE7\xE3o da infla\xE7\xE3o mensal para 0,36% e expectativas pr\xF3ximas de 5,1%\u20135,2% sustentam a Selic em 13,75% enquanto o d\xF3lar opera entre R$ 5,72 e R$ 5,78; no com\xE9rcio exterior, os primeiros cinco meses do acordo provis\xF3rio Uni\xE3o Europeia\u2013Mercosul registram expans\xE3o bilateral de cerca de 18%.",
+        dateAuthor: "11/12/2026 \u2022 Reda\xE7\xE3o DinhEuro",
+        source: "Banco Central do Brasil (Copom e Focus), IBGE, B3 e Conselho Comercial Uni\xE3o Europeia\u2013Mercosul",
+        readingTime: "6 min",
+        keywords: [
+          "dolar real 5 72 5 78 dezembro 2026",
+          "ipca novembro 0 36 selic 13 75",
+          "ibovespa 166 5 mil pontos ajuste fiscal",
+          "acordo ue mercosul comercio cresce 18 por cento",
+          "forum empresarial ue mercosul uruguai 2026"
+        ],
+        imageAlt: "",
+        fullContent: [
+          "O mercado financeiro brasileiro encerra a semana sob duplo escrut\xEDnio: de um lado, a combina\xE7\xE3o entre IPCA de novembro em 0,36% \u2014 acelerando frente aos 0,14% de outubro \u2014 e a manuten\xE7\xE3o da taxa Selic em 13,75% ao ano pelo Copom; de outro, a tramita\xE7\xE3o das medidas fiscais no Congresso e o d\xF3lar comercial pressionado na faixa de R$ 5,72 a R$ 5,78.",
+          "## Pol\xEDtica monet\xE1ria neutra diante de atividade mais fraca e infla\xE7\xE3o resistente",
+          "Embora indicadores recentes como o IBC-Br apontem modera\xE7\xE3o na atividade dom\xE9stica, as expectativas anuais em torno de 5,1% a 5,2% mant\xEAm a autoridade monet\xE1ria vigilante. Na B3, o Ibovespa operou na regi\xE3o de 166,5 mil pontos acompanhando esse equil\xEDbrio entre juros restritivos e agenda or\xE7ament\xE1ria.",
+          "## Corredor Uni\xE3o Europeia\u2013Mercosul ganha tra\xE7\xE3o comercial no fim de 2026",
+          "Como contraponto positivo \xE0s tens\xF5es financeiras, o balan\xE7o inicial do Acordo Comercial Interino entre Uni\xE3o Europeia e Mercosul \u2014 em aplica\xE7\xE3o provis\xF3ria desde maio \u2014 apontou crescimento pr\xF3ximo de 18% no com\xE9rcio bilateral nos primeiros cinco meses, tema central do F\xF3rum Empresarial realizado no Uruguai no in\xEDcio de dezembro."
+        ]
+      },
+      en: {
+        tag: "Brazil, Mercosur & Economic Policy",
+        title: "Brazilian Real Trades in R$ 5.72\u20135.78 Band Amid 0.36% November IPCA, 13.75% Selic, and 18% EU\u2013Mercosur Trade Growth",
+        summary: "Monthly inflation accelerating to 0.36% and 2026 forecasts near 5.1%\u20135.2% keep Brazil\u2019s Selic benchmark at 13.75% while USD/BRL hovers between R$ 5.72 and R$ 5.78; externally, the first five months of provisional EU\u2013Mercosur implementation deliver roughly 18% bilateral trade expansion.",
+        dateAuthor: "Dec 11, 2026 \u2022 DinhEuro Editorial",
+        source: "Central Bank of Brazil (Copom & Focus), IBGE, B3, and EU\u2013Mercosur Trade Council",
+        readingTime: "6 min",
+        keywords: [
+          "usd brl 5 72 5 78 december 2026",
+          "brazil ipca november 0 36 selic 13 75",
+          "ibovespa 166500 points fiscal framework",
+          "eu mercosur trade growth 18 percent",
+          "eu mercosur business forum uruguay 2026"
+        ],
+        imageAlt: "",
+        fullContent: [
+          "Brazilian financial markets closed the week balancing twin domestic and external pressures: November\u2019s IPCA consumer inflation accelerating to 0.36% from October\u2019s 0.14% alongside Copom holding the Selic policy rate at 13.75%, while Congress weighs fiscal framework adjustments and USD/BRL trades in the R$ 5.72\u20135.78 range.",
+          "## Vigilant Monetary Policy Meets Fiscal Sensitivity",
+          "Even as activity gauges such as the IBC-Br reflect softer domestic momentum, annual 2026 inflation projections running near 5.1%\u20135.2% leave little room for near-term rate relief. On the B3, the Ibovespa traded near 166,500 points as investors tracked fiscal negotiations alongside global dollar strength.",
+          "## EU\u2013Mercosur Trade Corridor Provides External Momentum",
+          "Offsetting short-term currency headwinds, initial data presented after the early-December EU\u2013Mercosur Business Forum in Uruguay showed bilateral trade expanding roughly 18% during the first five months of the interim agreement\u2019s provisional application, reinforcing long-term transatlantic trade flows."
+        ]
+      },
+      es: {
+        tag: "Brasil, Mercosur y Pol\xEDtica Econ\xF3mica",
+        title: "El real brasile\xF1o oscila entre R$ 5,72 y R$ 5,78 con IPCA de noviembre del 0,36%, Selic en 13,75% y alza del 18% en el comercio UE\u2013Mercosur",
+        summary: "La aceleraci\xF3n inflacionaria mensual al 0,36% y expectativas en torno al 5,1%\u20135,2% sostienen la tasa Selic en 13,75% mientras el d\xF3lar cotiza entre R$ 5,72 y R$ 5,78; en el frente externo, los primeros cinco meses del acuerdo provisional UE\u2013Mercosur arrojan un avance comercial cercano al 18%.",
+        dateAuthor: "11/12/2026 \u2022 Redacci\xF3n DinhEuro",
+        source: "Banco Central de Brasil (Copom y Focus), IBGE, B3 y Consejo Comercial UE\u2013Mercosur",
+        readingTime: "6 min",
+        keywords: [
+          "dolar real 5 72 5 78 diciembre 2026",
+          "ipca noviembre 0 36 selic 13 75 brasil",
+          "ibovespa 166500 puntos ajuste fiscal",
+          "acuerdo ue mercosur comercio crece 18 por ciento",
+          "foro empresarial ue mercosur uruguay 2026"
+        ],
+        imageAlt: "",
+        fullContent: [
+          "El mercado financiero brasile\xF1o cierra la semana equilibrando la aceleraci\xF3n del IPCA de noviembre al 0,36% \u2014frente al 0,14% de octubre\u2014 con la decisi\xF3n del Copom de mantener la tasa Selic en 13,75% anual, mientras el Congreso debate ajustes fiscales y el d\xF3lar comercial se negocia entre R$ 5,72 y R$ 5,78.",
+          "## Cautela monetaria ante menor actividad e inflaci\xF3n persistente",
+          "Pese a se\xF1ales de moderaci\xF3n en el indicador de actividad IBC-Br, las previsiones anuales cercanas al 5,1%\u20135,2% mantienen a la autoridad monetaria en posici\xF3n vigilante. En la B3, el Ibovespa oper\xF3 en torno a los 166.500 puntos atento a la evoluci\xF3n fiscal y a la fortaleza externa del d\xF3lar.",
+          "## Impulso comercial en el eje Uni\xF3n Europea\u2013Mercosur",
+          "Como contrapeso estructural, el balance inicial tras el Foro Empresarial UE\u2013Mercosur celebrado a comienzos de diciembre en Uruguay destac\xF3 un crecimiento bilateral cercano al 18% en los primeros cinco meses de aplicaci\xF3n provisional del acuerdo comercial, fortaleciendo las perspectivas exportadoras de la regi\xF3n."
+        ]
+      }
+    }
+  },
+  {
     id: "mercados-america-latina-copom-selic-ibovespa-mexico-colombia-2026",
     isoDate: "2026-12-09",
     imageUrl: "/assets/aistudio/image_54e38a1a.png",
@@ -51692,6 +51923,333 @@ var DAILY_INSIGHTS_ITEMS = [
 
 // src/data/newsEditorialArticles.ts
 var NEWS_EDITORIAL_ARTICLES = [
+  {
+    id: "ibovespa-queda-165-mil-pontos-vale-minerio-ferro",
+    isoDate: "2026-12-14",
+    categories: ["Mercados & B3", "Macro & C\xE2mbio", "Pol\xEDtica & Fiscal"],
+    translations: {
+      pt: {
+        tag: "Mercados & Bolsa Brasileira",
+        title: "Ibovespa opera em queda abaixo dos 165 mil pontos pressionado por Vale e min\xE9rio de ferro",
+        seoTitle: "Ibovespa cai abaixo dos 165 mil pontos com Vale e min\xE9rio de ferro",
+        summary: "O Ibovespa opera em queda nesta segunda-feira (14), trabalhando abaixo do patamar psicol\xF3gico dos 165 mil pontos. O desempenho negativo da bolsa brasileira reflete a forte desvaloriza\xE7\xE3o das a\xE7\xF5es da Vale (VALE3) e das sider\xFArgicas, que acompanham o terceiro recuo seguido dos contratos futuros do min\xE9rio de ferro na China, al\xE9m da cautela persistente com o setor petrol\xEDfero e o cen\xE1rio fiscal dom\xE9stico.",
+        seoDescription: "Ibovespa opera em queda abaixo dos 165 mil pontos nesta segunda-feira (14), pressionado pelo recuo da Vale, baixa do min\xE9rio de ferro na China e setor petrol\xEDfero.",
+        dateAuthor: "14/12/2026 \u2022 Reda\xE7\xE3o DinhEuro",
+        source: "B3 (Brasil, Bolsa, Balc\xE3o), Bolsa de Commodities de Dalian (DCE), Bolsa de Cingapura (SGX), Congresso Nacional e Federal Reserve",
+        readingTime: "5 min",
+        keywords: [
+          "ibovespa queda 165 mil pontos",
+          "vale vale3 minerio de ferro dalian cingapura",
+          "csna3 usim5 siderurgicas b3",
+          "petrobras petr4 prio3 petroleo",
+          "ajuste fiscal pec dolar 5 75"
+        ],
+        imageAlt: "",
+        fullContent: [
+          "O principal \xEDndice da bolsa de valores brasileira (B3) iniciou a semana sob press\xE3o vendedora. Nos primeiros neg\xF3cios desta segunda-feira (14), o Ibovespa recuava cerca de 0,18%, operando aos 164.877 pontos e perdendo o suporte dos 165 mil pontos registrado no fechamento anterior.",
+          "O movimento reflete a elevada depend\xEAncia da carteira te\xF3rica do \xEDndice em rela\xE7\xE3o \xE0s empresas exportadoras de commodities met\xE1licas e energ\xE9ticas, que concentram o maior peso nas negocia\xE7\xF5es da B3.",
+          "## Queda do min\xE9rio de ferro na China derruba Vale e sider\xFArgicas",
+          "O principal vetor de baixa do preg\xE3o vem da \xC1sia. Os contratos futuros do min\xE9rio de ferro recuaram pelo terceiro preg\xE3o consecutivo nesta segunda-feira, pressionados pela fraca demanda por a\xE7o no setor de constru\xE7\xE3o civil chin\xEAs e pelo in\xEDcio do per\xEDodo sazonal de manuten\xE7\xE3o anual dos altos-fornos nas usinas sider\xFArgicas do pa\xEDs.",
+          "Na Bolsa de Commodities de Dalian (DCE), na China, o contrato mais negociado de min\xE9rio de ferro fechou em queda de 3,05%, cotado a 619 iuanes (cerca de US$ 92,65 por tonelada). J\xE1 na Bolsa de Cingapura, a refer\xEAncia da commodity recuou 2,24%, atingindo US$ 85,55 por tonelada \u2014 o menor patamar desde novembro de 2022.",
+          "## Impacto direto nas a\xE7\xF5es da B3 nesta segunda-feira (14/12)",
+          "Com a commodity em baixa no exterior, os pap\xE9is das mineradoras e sider\xFArgicas lideraram a ponta negativa do Ibovespa logo na abertura:",
+          "| Empresa | Ticker | Cota\xE7\xE3o (Manh\xE3) | Varia\xE7\xE3o no Preg\xE3o | Motivo da Oscila\xE7\xE3o |\n| --- | --- | --- | --- | --- |\n| Vale | VALE3 | R$ 56,99 | -1,72% | Recuo de mais de 3% do min\xE9rio de ferro em Dalian |\n| CSN | CSNA3 | R$ 2,73 | -3,53% | Desacelera\xE7\xE3o da demanda sider\xFArgica na China |\n| Usiminas | USIM5 | R$ 4,46 | -1,33% | Press\xE3o sobre pre\xE7os do a\xE7o e insumos met\xE1licos |\n| Ibovespa | IBOV | 164.877 pts | -0,18% | Peso negativo das blue chips de minera\xE7\xE3o |",
+          "## Press\xE3o do setor petrol\xEDfero e cautela macroecon\xF4mica",
+          "Al\xE9m do recuo do min\xE9rio de ferro, o Ibovespa ainda absorve os reflexos das perdas recentes registradas no setor petrol\xEDfero. As cota\xE7\xF5es internacionais do petr\xF3leo seguem sem dire\xE7\xE3o \xFAnica nas \xFAltimas sess\xF5es, divididas entre as tens\xF5es geopol\xEDticas no Oriente M\xE9dio e as proje\xE7\xF5es de aumento na oferta global da commodity para 2027, o que limita o apetite por a\xE7\xF5es como Petrobras (PETR4) e Prio (PRIO3).",
+          "No ambiente dom\xE9stico, os investidores mant\xEAm no radar a tramita\xE7\xE3o das medidas de ajuste fiscal no Congresso Nacional \u2014 incluindo o segundo turno da PEC que limita o crescimento real das despesas p\xFAblicas \u2014 e o acompanhamento dos indicadores de atividade econ\xF4mica e infla\xE7\xE3o antes do recesso de fim de ano.",
+          "## O que o investidor deve acompanhar na semana",
+          "Para as pr\xF3ximas sess\xF5es, a dire\xE7\xE3o do Ibovespa depender\xE1 de tr\xEAs fatores centrais:",
+          "\u2022 Estabiliza\xE7\xE3o das commodities na China: eventuais sinaliza\xE7\xF5es de novos est\xEDmulos econ\xF4micos por Pequim que possam frear a queda do min\xE9rio de ferro abaixo de US$ 90 por tonelada.",
+          "\u2022 Fluxo de capital estrangeiro: com o d\xF3lar negociado na faixa de R$ 5,75 e os juros nos Estados Unidos mantidos em patamar restritivo pelo Federal Reserve, a entrada de recursos externos na B3 segue seletiva.",
+          "\u2022 Andamento da agenda fiscal em Bras\xEDlia: a vota\xE7\xE3o final das propostas de conten\xE7\xE3o de gastos antes do encerramento do ano legislativo.",
+          "## Nota editorial",
+          "Este artigo tem car\xE1ter estritamente jornal\xEDstico e informativo, elaborado pela equipe do DinhEuro com base em dados p\xFAblicos da B3 e das bolsas internacionais de commodities. N\xE3o constitui recomenda\xE7\xE3o de investimento."
+        ]
+      },
+      en: {
+        tag: "Markets & Brazilian Equities",
+        title: "Ibovespa Trades Lower Below 165,000 Points Pressured by Vale and Iron Ore",
+        seoTitle: "Ibovespa Drops Below 165,000 Points on Vale and Iron Ore Decline",
+        summary: "Brazil\u2019s benchmark Ibovespa trades lower this Monday (December 14), slipping below the psychological 165,000-point mark. Weakness across S\xE3o Paulo equities reflects sharp declines in Vale (VALE3) and steelmakers following a third straight drop in Chinese iron ore futures, alongside caution over oil producers and domestic fiscal policy.",
+        seoDescription: "Ibovespa trades lower below 165,000 points on Monday (Dec 14), pressured by Vale losses, falling iron ore futures in China, and oil-sector caution.",
+        dateAuthor: "Dec 14, 2026 \u2022 DinhEuro Editorial",
+        source: "B3 Exchange, Dalian Commodity Exchange (DCE), Singapore Exchange (SGX), National Congress of Brazil, and Federal Reserve",
+        readingTime: "5 min",
+        keywords: [
+          "ibovespa below 165000 points",
+          "vale vale3 iron ore dalian singapore",
+          "csna3 usim5 brazilian steelmakers b3",
+          "petrobras petr4 prio3 oil sector",
+          "brazil fiscal adjustment usd brl 5 75"
+        ],
+        imageAlt: "",
+        fullContent: [
+          "Brazil\u2019s main equity benchmark (B3) opened the week under selling pressure. In early Monday trading (December 14), the Ibovespa fell roughly 0.18%, trading at 164,877 points and losing the 165,000-point support level recorded at the previous session\u2019s close.",
+          "The move reflects the heavy concentration of the index\u2019s theoretical portfolio in metallic and energy commodity exporters, which account for the largest share of daily trading volume on the B3.",
+          "## Iron Ore Slide in China Drags Down Vale and Steelmakers",
+          "The main downward catalyst comes from Asia. Iron ore futures fell for a third consecutive session on Monday, weighed down by subdued steel demand across China\u2019s construction sector and the start of the seasonal annual maintenance period for blast furnaces at Chinese steel mills.",
+          "On China\u2019s Dalian Commodity Exchange (DCE), the most-traded iron ore contract closed down 3.05% at 619 yuan (roughly US$ 92.65 per metric ton). Meanwhile, on the Singapore Exchange, the benchmark contract declined 2.24% to US$ 85.55 per metric ton\u2014its lowest level since November 2022.",
+          "## Direct Impact on B3 Equities This Monday (Dec 14)",
+          "With the raw material trading lower overseas, mining and steelmaking shares led losses on the Ibovespa right from the opening bell:",
+          "| Company | Ticker | Morning Quote | Session Change | Primary Driver |\n| --- | --- | --- | --- | --- |\n| Vale | VALE3 | R$ 56.99 | -1.72% | Drop of over 3% in Dalian iron ore futures |\n| CSN | CSNA3 | R$ 2.73 | -3.53% | Slowing steel demand across China |\n| Usiminas | USIM5 | R$ 4.46 | -1.33% | Pressure on steel prices and metallic inputs |\n| Ibovespa | IBOV | 164,877 pts | -0.18% | Negative index weight from mining blue chips |",
+          "## Oil-Sector Pressure and Macroeconomic Caution",
+          "Beyond lower iron ore prices, the Ibovespa continues to absorb recent losses across oil producers. International crude oil benchmarks remain directionless in recent sessions, caught between geopolitical tensions in the Middle East and projections of rising global supply in 2027, curbing investor appetite for shares such as Petrobras (PETR4) and Prio (PRIO3).",
+          "On the domestic front, market participants keep close watch on legislative progress for fiscal adjustment measures in the National Congress\u2014including the second-round vote on the constitutional amendment (PEC) capping real public spending growth\u2014alongside economic activity and inflation releases ahead of the year-end parliamentary recess.",
+          "## What Investors Should Watch This Week",
+          "Over the coming sessions, the Ibovespa\u2019s trajectory will hinge on three central factors:",
+          "\u2022 Stabilization of commodities in China: any signals of fresh economic stimulus from Beijing capable of halting iron ore\u2019s slide below US$ 90 per metric ton.",
+          "\u2022 Foreign capital inflows: with the U.S. dollar trading around R$ 5.75 and U.S. interest rates held in restrictive territory by the Federal Reserve, international inflows into the B3 remain highly selective.",
+          "\u2022 Progress on Bras\xEDlia\u2019s fiscal agenda: the final floor votes on expenditure-containment proposals before the legislative calendar closes for the year.",
+          "## Editorial Note",
+          "This article is strictly journalistic and informational in scope, prepared by the DinhEuro team using public B3 and international commodity exchange records. It does not constitute investment advice or a recommendation."
+        ]
+      },
+      es: {
+        tag: "Mercados y Bolsa Brasile\xF1a",
+        title: "El Ibovespa opera a la baja bajo los 165 mil puntos presionado por Vale y el mineral de hierro",
+        seoTitle: "El Ibovespa cae bajo los 165 mil puntos por Vale y mineral de hierro",
+        summary: "El Ibovespa opera con p\xE9rdidas este lunes (14), por debajo del umbral psicol\xF3gico de los 165 mil puntos. El desempe\xF1o negativo refleja la ca\xEDda de Vale (VALE3) y las sider\xFArgicas tras el tercer retroceso seguido del mineral de hierro en China, junto con la cautela sobre el sector petrolero y el escenario fiscal interno.",
+        seoDescription: "El Ibovespa opera a la baja bajo los 165 mil puntos este lunes (14), presionado por el retroceso de Vale, la ca\xEDda del mineral de hierro en China y el sector petrolero.",
+        dateAuthor: "14/12/2026 \u2022 Redacci\xF3n DinhEuro",
+        source: "B3 (Bolsa de Brasil), Bolsa de Materias Primas de Dalian (DCE), Bolsa de Singapur (SGX), Congreso Nacional y Reserva Federal",
+        readingTime: "5 min",
+        keywords: [
+          "ibovespa cae bajo 165 mil puntos",
+          "vale vale3 mineral de hierro dalian singapur",
+          "csna3 usim5 siderurgicas b3",
+          "petrobras petr4 prio3 petroleo",
+          "ajuste fiscal brasil dolar 5 75"
+        ],
+        imageAlt: "",
+        fullContent: [
+          "El principal \xEDndice de la bolsa de valores brasile\xF1a (B3) inici\xF3 la semana bajo presi\xF3n vendedora. En las primeras operaciones de este lunes (14), el Ibovespa retroced\xEDa cerca de 0,18%, ubic\xE1ndose en los 164.877 puntos y perdiendo el soporte de los 165 mil puntos registrado en el cierre anterior.",
+          "El movimiento refleja la elevada dependencia de la cartera te\xF3rica del \xEDndice respecto de las empresas exportadoras de materias primas met\xE1licas y energ\xE9ticas, que concentran el mayor peso en las negociaciones de la B3.",
+          "## La ca\xEDda del mineral de hierro en China derrumba a Vale y sider\xFArgicas",
+          "El principal vector bajista de la jornada proviene de Asia. Los contratos futuros del mineral de hierro retrocedieron por tercera sesi\xF3n consecutiva este lunes, presionados por la d\xE9bil demanda de acero en la construcci\xF3n civil china y por el inicio del per\xEDodo estacional de mantenimiento anual de altos hornos en las sider\xFArgicas del pa\xEDs.",
+          "En la Bolsa de Materias Primas de Dalian (DCE), en China, el contrato m\xE1s negociado de mineral de hierro cerr\xF3 con una baja del 3,05%, cotizado en 619 yuanes (unos US$ 92,65 por tonelada). En tanto, en la Bolsa de Singapur, la referencia cay\xF3 un 2,24%, alcanzando US$ 85,55 por tonelada \u2014su menor nivel desde noviembre de 2022\u2014.",
+          "## Impacto directo en las acciones de la B3 este lunes (14/12)",
+          "Con la materia prima a la baja en el exterior, los papeles de las mineras y sider\xFArgicas lideraron las p\xE9rdidas del Ibovespa desde la apertura:",
+          "| Empresa | Ticker | Cotizaci\xF3n (Ma\xF1ana) | Variaci\xF3n en la Sesi\xF3n | Motivo de la Oscilaci\xF3n |\n| --- | --- | --- | --- | --- |\n| Vale | VALE3 | R$ 56,99 | -1,72% | Retroceso superior al 3% del mineral de hierro en Dalian |\n| CSN | CSNA3 | R$ 2,73 | -3,53% | Desaceleraci\xF3n de la demanda sider\xFArgica en China |\n| Usiminas | USIM5 | R$ 4,46 | -1,33% | Presi\xF3n sobre precios del acero e insumos met\xE1licos |\n| Ibovespa | IBOV | 164.877 pts | -0,18% | Peso negativo de las grandes mineras del \xEDndice |",
+          "## Presi\xF3n del sector petrolero y cautela macroecon\xF3mica",
+          "Adem\xE1s del descenso del mineral de hierro, el Ibovespa sigue absorbiendo los efectos de las p\xE9rdidas recientes en el sector petrolero. Las cotizaciones internacionales del crudo contin\xFAan sin una direcci\xF3n definida en las \xFAltimas sesiones, divididas entre las tensiones geopol\xEDticas en Medio Oriente y las proyecciones de mayor oferta global para 2027, lo que limita el apetito por acciones como Petrobras (PETR4) y Prio (PRIO3).",
+          "En el frente interno, los inversores mantienen en el radar el tr\xE1mite de las medidas de ajuste fiscal en el Congreso Nacional \u2014incluida la segunda vuelta de la enmienda constitucional (PEC) que limita el crecimiento real del gasto p\xFAblico\u2014 junto con el seguimiento de los indicadores de actividad econ\xF3mica e inflaci\xF3n antes del receso de fin de a\xF1o.",
+          "## Qu\xE9 debe seguir el inversor durante la semana",
+          "Para las pr\xF3ximas sesiones, la direcci\xF3n del Ibovespa depender\xE1 de tres factores centrales:",
+          "\u2022 Estabilizaci\xF3n de las materias primas en China: eventuales se\xF1ales de nuevos est\xEDmulos econ\xF3micos desde Pek\xEDn que logren frenar la ca\xEDda del mineral de hierro por debajo de US$ 90 por tonelada.",
+          "\u2022 Flujo de capital extranjero: con el d\xF3lar negociado en la franja de R$ 5,75 y las tasas de inter\xE9s en Estados Unidos mantenidas en nivel restrictivo por la Reserva Federal, el ingreso de recursos externos en la B3 sigue siendo selectivo.",
+          "\u2022 Avance de la agenda fiscal en Brasilia: la votaci\xF3n final de las propuestas de contenci\xF3n del gasto antes del cierre del a\xF1o legislativo.",
+          "## Nota editorial",
+          "Este art\xEDculo tiene car\xE1cter estrictamente period\xEDstico e informativo, elaborado por el equipo de DinhEuro con base en datos p\xFAblicos de la B3 y de las bolsas internacionales de materias primas. No constituye recomendaci\xF3n de inversi\xF3n."
+        ]
+      }
+    }
+  },
+  {
+    id: "cpi-eua-novembro-dxy-stoxx-600-expectativa-bce-2026",
+    isoDate: "2026-12-11",
+    categories: ["Macro & Bancos Centrais", "Macro & C\xE2mbio", "Mercados & B3"],
+    translations: {
+      pt: {
+        tag: "EUA, Uni\xE3o Europeia & C\xE2mbio",
+        title: "N\xFAcleo da infla\xE7\xE3o nos EUA acelera a 2,9%, leva d\xF3lar acima de 105,7 pontos e derruba bolsas europeias antes do BCE",
+        summary: "Embora o recuo nos pre\xE7os de combust\xEDveis tenha puxado varia\xE7\xE3o mensal de -0,1% no CPI americano de novembro, a taxa cheia permaneceu em 3,7% ao ano e o n\xFAcleo subiu para 2,9%; diante das proje\xE7\xF5es mais duras do Fed para 2027, o \xEDndice DXY superou 105,7 pontos e o STOXX 600 caiu cerca de 2%, aos 634,46 pontos.",
+        dateAuthor: "11/12/2026 \u2022 Reda\xE7\xE3o DinhEuro",
+        source: "Departamento do Trabalho dos EUA (BLS), Federal Reserve (FOMC), Banco Central Europeu e fechamento europeu",
+        readingTime: "6 min",
+        keywords: [
+          "cpi eua novembro 2026 nucleo 2 9",
+          "indice dolar dxy acima de 105 7",
+          "stoxx 600 cai 2 por cento 634 46 pontos",
+          "federal reserve projecao 4 6 2027",
+          "banco central europeu juro 25 pontos base"
+        ],
+        imageAlt: "",
+        fullContent: [
+          "Os mercados financeiros globais encerram esta sexta-feira (11) sob intensa reprecifica\xE7\xE3o de juros, c\xE2mbio e pr\xEAmios de risco ap\xF3s a divulga\xE7\xE3o do \xCDndice de Pre\xE7os ao Consumidor (CPI) dos Estados Unidos referente a novembro pelo Departamento do Trabalho norte-americano. Na compara\xE7\xE3o mensal com ajuste sazonal, o indicador cheio registrou recuo de 0,1% \u2014 sua primeira varia\xE7\xE3o negativa em cinco meses \u2014 beneficiado pela retra\xE7\xE3o expressiva nas cota\xE7\xF5es da gasolina e de energia. Entretanto, a fotografia anual manteve o sinal de alerta ligado para os bancos centrais: a infla\xE7\xE3o cheia acumulada em 12 meses permaneceu estagnada em 3,7%, enquanto o n\xFAcleo do \xEDndice, que exclui alimentos e energia, acelerou para 2,9% ao ano, em linha com as estimativas mais cautelosas diante da resist\xEAncia nos pre\xE7os de habita\xE7\xE3o e servi\xE7os.",
+          "## Proje\xE7\xF5es do Fed e avan\xE7o do d\xF3lar reordenam a liquidez internacional",
+          "O impacto dos n\xFAmeros de pre\xE7os divulgados hoje foi amplificado pelo contexto monet\xE1rio imediato estabelecido em Washington. Em 9 de dezembro, o Comit\xEA Federal de Mercado Aberto (FOMC) do Federal Reserve promoveu uma eleva\xE7\xE3o un\xE2nime de 0,25 ponto percentual em sua taxa b\xE1sica, levando o intervalo de refer\xEAncia para 4,00% a 4,25% ao ano. Mais do que o ajuste corrente, as proje\xE7\xF5es econ\xF4micas atualizadas indicaram que a mediana esperada pelos dirigentes para a taxa dos fundos federais ao final de 2027 subiu para 4,6%, sinalizando ao menos dois novos aumentos de 25 pontos-base ao longo do pr\xF3ximo exerc\xEDcio para reconduzir a infla\xE7\xE3o \xE0 meta de 2%.",
+          "\u2022 Escoramento do \xEDndice DXY: Combinando juros correntes mais elevados e um horizonte restritivo mais longo para 2027, o \xCDndice D\xF3lar (DXY), que compara a moeda americana a uma cesta de seis divisas fortes, ganhou tra\xE7\xE3o consistente e ultrapassou os 105,7 pontos, renovando m\xE1ximas de v\xE1rios meses e comprimindo pares como o euro.",
+          "\u2022 Comportamento dos Treasuries: Ap\xF3s a volatilidade inicial da semana, o rendimento dos t\xEDtulos do Tesouro dos Estados Unidos com vencimento em 10 anos recuou para a regi\xE3o de 4,93% ao ano, refletindo a busca por prote\xE7\xE3o em renda fixa soberana diante da reavalia\xE7\xE3o de m\xFAltiplos em setores de tecnologia e ativos c\xEDclicos.",
+          "\u2022 Persist\xEAncia no componente de servi\xE7os: Analistas de renda fixa destacam que a desacelera\xE7\xE3o pontual de combust\xEDveis n\xE3o elimina o n\xFAcleo r\xEDgido da economia dom\xE9stica americana, mantendo elevada a barreira para qualquer debate sobre flexibiliza\xE7\xE3o monet\xE1ria no curto prazo.",
+          "## Bolsas europeias cedem 2% \xE0s v\xE9speras da decis\xE3o do Banco Central Europeu",
+          "Do outro lado do Atl\xE2ntico, o ambiente de menor apetite global por risco somou-se \xE0 expectativa pela \xFAltima reuni\xE3o de pol\xEDtica monet\xE1ria de 2026 do Banco Central Europeu (BCE). O \xEDndice pan-europeu STOXX Europe 600 recuou cerca de 2% no preg\xE3o desta sexta-feira, encerrando aos 634,46 pontos e atingindo o menor n\xEDvel em duas semanas. A press\xE3o vendedora concentrou-se principalmente em companhias de energia e institui\xE7\xF5es banc\xE1rias, dois segmentos diretamente sens\xEDveis ao custo do cr\xE9dito, \xE0s oscila\xE7\xF5es das commodities e \xE0 desacelera\xE7\xE3o da demanda financeira no bloco.",
+          "Em Frankfurt, o consenso das mesas operacionais j\xE1 precifica amplamente uma nova eleva\xE7\xE3o de 25 pontos-base nas taxas b\xE1sicas do BCE na pr\xF3xima semana. Ainda que leituras anteriores tenham sugerido arrefecimento gradual em dire\xE7\xE3o \xE0 meta de 2% no m\xE9dio prazo, dirigentes europeus mant\xEAm discurso rigoroso quanto aos efeitos indiretos e de segunda ordem provocados por choques anteriores nos custos de energia. Diante desse quadro, casas institucionais passaram a trabalhar com a hip\xF3tese de taxas elevadas por um ciclo prolongado na Zona do Euro, adiando expectativas consistentes de corte de juros para meados ou longo de 2028.",
+          "## An\xE1lise DinhEuro: O peso do diferencial de juros no fechamento de 2026",
+          "Para investidores, tesourarias corporativas e participantes do com\xE9rcio exterior que operam entre Brasil, Uni\xE3o Europeia e Estados Unidos, a sess\xE3o de 11 de dezembro consolida uma mensagem objetiva: o custo global do dinheiro continuar\xE1 elevado na transi\xE7\xE3o para 2027. Na leitura editorial do DinhEuro, tr\xEAs vetores merecem acompanhamento pr\xF3ximo nos pr\xF3ximos dias:",
+          "\u2022 Custo de hedge e paridade EUR/USD: Com o d\xF3lar sustentado acima de 105,7 pontos no DXY e o euro sob press\xE3o antes do an\xFAncio de Frankfurt, oscila\xE7\xF5es na paridade EUR/USD tendem a se transmitir rapidamente para a forma\xE7\xE3o da taxa comercial do euro frente ao real e a outras divisas emergentes.",
+          "\u2022 Seletividade em renda vari\xE1vel internacional: A combina\xE7\xE3o de juros reais altos nos Estados Unidos e aperto adicional na Europa exige maior rigor na an\xE1lise de fluxo de caixa e endividamento de empresas listadas, reduzindo espa\xE7o para expans\xF5es baseadas apenas em liquidez abundante.",
+          "\u2022 Agenda decisiva em Frankfurt: O comunicado do Banco Central Europeu na pr\xF3xima semana servir\xE1 como pe\xE7a complementar \xE0s proje\xE7\xF5es do Federal Reserve, definindo o grau de sincronia monet\xE1ria entre as duas maiores economias ocidentais na entrada de 2027."
+        ]
+      },
+      en: {
+        tag: "USA, European Union & FX",
+        title: "U.S. Core Inflation Ticks Up to 2.9%, Lifting Dollar Past 105.7 and Dragging European Stocks Ahead of the ECB",
+        summary: "While lower gasoline prices pulled November headline U.S. CPI down 0.1% on the month, annual inflation held at 3.7% and core prices climbed to 2.9%; paired with firmer 2027 Federal Reserve rate projections, the DXY topped 105.7 as Europe\u2019s STOXX 600 fell roughly 2% to 634.46 points.",
+        dateAuthor: "Dec 11, 2026 \u2022 DinhEuro Editorial",
+        source: "U.S. Bureau of Labor Statistics (BLS), Federal Reserve (FOMC), European Central Bank, and European market close",
+        readingTime: "6 min",
+        keywords: [
+          "us cpi november 2026 core 2 9 percent",
+          "dollar index dxy above 105 7",
+          "stoxx 600 drops 2 percent 634 46 points",
+          "federal reserve 2027 dot plot 4 6",
+          "ecb december rate decision europe"
+        ],
+        imageAlt: "",
+        fullContent: [
+          "Global financial markets ended Friday (December 11) actively repricing interest-rate paths, currency parities, and equity risk premia after the U.S. Bureau of Labor Statistics released November\u2019s Consumer Price Index (CPI). On a seasonally adjusted monthly basis, headline U.S. CPI dipped 0.1%\u2014marking its first monthly decline in five months\u2014helped by a sharp pullback in gasoline and energy prices. Beneath that relief, however, annual price metrics underscored lingering inflation stickiness: headline inflation over 12 months held steady at 3.7%, while annual core CPI excluding food and energy edged up to 2.9% amid persistent shelter and services costs.",
+          "## Fed Projections and Dollar Momentum Reshape Global Liquidity",
+          "Today\u2019s inflation release carried heightened weight because it followed immediately on the heels of Washington\u2019s latest monetary policy decision. On December 9, the Federal Open Market Committee (FOMC) delivered a unanimous 25-basis-point rate hike, raising its target range to 4.00%\u20134.25% per year. Equally significant, updated Summary of Economic Projections pushed the median federal funds expectation for year-end 2027 up to 4.6%, signaling at least two additional quarter-point hikes next year to steer inflation back toward the 2% target.",
+          "\u2022 U.S. Dollar Index breaks past 105.7: Supported by both higher current rates and a steeper 2027 policy path, the U.S. Dollar Index (DXY) climbed to multi-month highs past 105.7, exerting sustained downward pressure on European and emerging-market currencies.",
+          "\u2022 Sovereign Treasury repricing: Following post-meeting swings earlier in the week, the benchmark 10-year U.S. Treasury yield eased back toward roughly 4.93% as institutional investors balanced resilient economic activity against defensive demand during global equity pullbacks.",
+          "\u2022 Sticky services baseline: Fixed-income strategists note that isolated energy declines do not resolve underlying domestic price inertia, leaving minimal scope for near-term monetary easing in the United States.",
+          "## European Equities Slide 2% Ahead of Final ECB Meeting of 2026",
+          "Across Europe, broader global risk aversion converged with pre-meeting caution ahead of the European Central Bank\u2019s (ECB) final policy decision of the year. The pan-European STOXX Europe 600 index fell roughly 2% on Friday to 634.46 points, touching a two-week low. Selling pressure was concentrated across energy producers and banking stocks, two sectors directly exposed to tighter credit conditions, commodity swings, and slower corporate borrowing demand across the Eurozone.",
+          "In Frankfurt, money-market pricing reflects broad consensus for an additional 25-basis-point interest-rate hike at next week\u2019s mid-December Governing Council meeting. Although prior Eurozone readings pointed toward gradual disinflation toward the ECB\u2019s 2% medium-term goal, policymakers remain wary of indirect second-round price effects stemming from past energy shocks. Consequently, many institutional analysts do not expect an ECB pivot toward rate cuts to materialize until 2028.",
+          "## DinhEuro Analysis: Navigating Interest-Rate Differentials Entering 2027",
+          "For investors, corporate treasuries, and cross-border businesses operating across Brazil, the European Union, and the United States, December 11 delivers a clear message: global capital costs will remain restrictive heading into 2027. In DinhEuro Editorial\u2019s assessment, three themes stand out:",
+          "\u2022 FX hedging and EUR/USD transmission: With the DXY holding above 105.7 and the euro facing pre-ECB volatility, shifts in EUR/USD continue to feed rapidly into commercial euro quotes against the Brazilian real and peer currencies.",
+          "\u2022 Equity valuation discipline: Elevated U.S. real rates combined with tightening in Frankfurt place a premium on balance-sheet quality, recurring cash flow, and lower leverage across global stock markets.",
+          "\u2022 Frankfurt\u2019s upcoming policy signal: Next week\u2019s European Central Bank statement will complement the Federal Reserve\u2019s 2027 dot plot in defining how tightly Western central banks remain aligned during the first half of next year."
+        ]
+      },
+      es: {
+        tag: "EE. UU., Uni\xF3n Europea y Divisas",
+        title: "La inflaci\xF3n subyacente en EE. UU. sube al 2,9%, impulsa al d\xF3lar sobre 105,7 puntos y golpea a las bolsas europeas antes del BCE",
+        summary: "Aunque la ca\xEDda energ\xE9tica gener\xF3 una variaci\xF3n mensual de -0,1% en el IPC estadounidense de noviembre, la tasa anual sigui\xF3 en 3,7% y el n\xFAcleo escal\xF3 a 2,9%; junto con la gu\xEDa m\xE1s restrictiva de la Fed para 2027, el DXY super\xF3 los 105,7 puntos y el STOXX 600 cedi\xF3 un 2% hasta 634,46 puntos.",
+        dateAuthor: "11/12/2026 \u2022 Redacci\xF3n DinhEuro",
+        source: "Oficina de Estad\xEDsticas Laborales de EE. UU. (BLS), Reserva Federal (FOMC), Banco Central Europeo y cierre europeo",
+        readingTime: "6 min",
+        keywords: [
+          "ipc eeuu noviembre 2026 subyacente 2 9",
+          "indice dolar dxy sobre 105 7",
+          "stoxx 600 cae 2 por ciento 634 46 puntos",
+          "reserva federal proyeccion 4 6 2027",
+          "banco central europeo tasas diciembre 2026"
+        ],
+        imageAlt: "",
+        fullContent: [
+          "Los mercados financieros internacionales cerraron este viernes (11) recalculando tasas de inter\xE9s, paridades cambiarias y primas de riesgo tras la publicaci\xF3n del \xCDndice de Precios al Consumidor (IPC) de noviembre en Estados Unidos por parte de la Oficina de Estad\xEDsticas Laborales. En t\xE9rminos mensuales desestacionalizados, el \xEDndice general retrocedi\xF3 un 0,1% \u2014su primera ca\xEDda mensual en cinco meses\u2014 gracias al descenso en los precios de la gasolina y la energ\xEDa. Sin embargo, la lectura interanual mantuvo la cautela en las mesas de dinero: la inflaci\xF3n general se mantuvo en el 3,7% y el componente subyacente, que excluye alimentos y energ\xEDa, repunt\xF3 al 2,9% por la persistencia en vivienda y servicios.",
+          "## Gu\xEDa de la Reserva Federal y fortaleza del d\xF3lar reordenan la liquidez",
+          "El impacto del dato de precios se amplific\xF3 por el marco monetario fijado d\xEDas antes en Washington. El 9 de diciembre, el Comit\xE9 Federal de Mercado Abierto (FOMC) aprob\xF3 por unanimidad un alza de 25 puntos b\xE1sicos hasta el rango de 4,00%\u20134,25% anual. Adem\xE1s, las proyecciones econ\xF3micas actualizadas elevaron la mediana esperada para el cierre de 2027 al 4,6%, lo que sugiere al menos dos subidas adicionales de un cuarto de punto el pr\xF3ximo a\xF1o para devolver la inflaci\xF3n a la meta del 2%.",
+          "\u2022 Avance del \xEDndice DXY por encima de 105,7: Respaldado por tasas vigentes m\xE1s altas y una trayectoria restrictiva prolongada, el \xCDndice D\xF3lar (DXY) escal\xF3 a m\xE1ximos de varios meses superando los 105,7 puntos y presionando al euro y a divisas emergentes.",
+          "\u2022 Ajuste en los bonos del Tesoro: Tras las oscilaciones posteriores a la reuni\xF3n de la Fed, el rendimiento del bono estadounidense a 10 a\xF1os retrocedi\xF3 hacia el 4,93% anual, reflejando demanda defensiva en renta fija soberana ante la correcci\xF3n burs\xE1til global.",
+          "\u2022 Persistencia en servicios: Los analistas de renta fija subrayan que la ca\xEDda puntual de los combustibles no corrige la inercia de precios en la econom\xEDa interna estadounidense, reduciendo el margen para recortes de tasas en el corto plazo.",
+          "## Bolsas europeas retroceden un 2% antes de la decisi\xF3n del BCE",
+          "En Europa, la aversi\xF3n global al riesgo coincidi\xF3 con la cautela previa a la \xFAltima reuni\xF3n de pol\xEDtica monetaria de 2026 del Banco Central Europeo (BCE). El \xEDndice paneuropeo STOXX Europe 600 cedi\xF3 alrededor de un 2% este viernes hasta los 634,46 puntos, alcanzando un m\xEDnimo de dos semanas. Las ventas se concentraron en los sectores energ\xE9tico y bancario, directamente sensibles al endurecimiento del cr\xE9dito, la volatilidad de materias primas y una menor demanda financiera regional.",
+          "En Fr\xE1ncfort, el consenso del mercado descuenta una nueva subida de 25 puntos b\xE1sicos en la cita de mediados de diciembre. Si bien lecturas previas hab\xEDan mostrado moderaci\xF3n hacia el objetivo del 2%, los responsables del BCE mantienen extrema prudencia frente a efectos indirectos y de segunda ronda derivados de choques energ\xE9ticos previos. Por ello, gran parte de los analistas proyecta que un eventual giro hacia recortes de tasas reci\xE9n podr\xEDa concretarse hacia 2028.",
+          "## An\xE1lisis DinhEuro: el peso del diferencial de tasas hacia 2027",
+          "Para inversores, tesorer\xEDas corporativas y operadores de comercio exterior entre Brasil, la Uni\xF3n Europea y Estados Unidos, la jornada del 11 de diciembre confirma que el costo global del financiamiento seguir\xE1 exigente al comenzar 2027. Seg\xFAn la Redacci\xF3n DinhEuro, tres aspectos concentran el foco:",
+          "\u2022 Cobertura cambiaria y cruce EUR/USD: Con el DXY sobre 105,7 puntos y el euro condicionado por la antesala del BCE, los movimientos del par EUR/USD repercuten con rapidez en el euro comercial frente al real y otras monedas regionales.",
+          "\u2022 Selectividad burs\xE1til: Tasas reales elevadas en Estados Unidos y mayor restricci\xF3n en Europa exigen priorizar balances s\xF3lidos, generaci\xF3n de caja recurrente y bajo apalancamiento financiero.",
+          "\u2022 Se\xF1ales desde Fr\xE1ncfort: El comunicado del BCE de la pr\xF3xima semana completar\xE1 el mapa de sincron\xEDa monetaria occidental junto a las proyecciones de la Reserva Federal."
+        ]
+      }
+    }
+  },
+  {
+    id: "real-pressionado-selic-13-75-ipca-novembro-corredor-ue-mercosul-2026",
+    isoDate: "2026-12-11",
+    categories: ["Macro & C\xE2mbio", "Pol\xEDtica & Fiscal", "Macro & Bancos Centrais"],
+    translations: {
+      pt: {
+        tag: "Brasil, Mercosul & Pol\xEDtica Econ\xF4mica",
+        title: "C\xE2mbio no Brasil oscila entre R$ 5,72 e R$ 5,78 com IPCA de novembro a 0,36%, Selic a 13,75% e avan\xE7o de 18% no com\xE9rcio UE\u2013Mercosul",
+        summary: "Acelera\xE7\xE3o da infla\xE7\xE3o mensal para 0,36% e expectativas pr\xF3ximas de 5,1%\u20135,2% sustentam a Selic em 13,75% enquanto o d\xF3lar opera entre R$ 5,72 e R$ 5,78; no com\xE9rcio exterior, os primeiros cinco meses do acordo provis\xF3rio Uni\xE3o Europeia\u2013Mercosul registram expans\xE3o bilateral de cerca de 18%.",
+        dateAuthor: "11/12/2026 \u2022 Reda\xE7\xE3o DinhEuro",
+        source: "Banco Central do Brasil (Copom e Focus), IBGE, B3 e Conselho Comercial Uni\xE3o Europeia\u2013Mercosul",
+        readingTime: "6 min",
+        keywords: [
+          "dolar real 5 72 5 78 dezembro 2026",
+          "ipca novembro 0 36 selic 13 75",
+          "ibovespa 166 5 mil pontos ajuste fiscal",
+          "acordo ue mercosul comercio cresce 18 por cento",
+          "forum empresarial ue mercosul uruguai 2026"
+        ],
+        imageAlt: "",
+        fullContent: [
+          "O ambiente econ\xF4mico brasileiro nesta sexta-feira (11) reflete o encontro de for\xE7as externas e internas que definem o encerramento de 2026. No mercado de c\xE2mbio, o d\xF3lar comercial segue oscilando na faixa entre R$ 5,72 e R$ 5,78, pressionado pela valoriza\xE7\xE3o global da divisa norte-americana ap\xF3s o aperto recente do Federal Reserve, por incertezas geopol\xEDticas sobre cadeias de suprimento e pelas negocia\xE7\xF5es em torno do ajuste fiscal no Congresso Nacional.",
+          "## IPCA de novembro a 0,36% refor\xE7a cautela do Copom com Selic em 13,75%",
+          "Os dados mais recentes de pre\xE7os e atividade ajudam a explicar a postura neutra e vigilante adotada pelo Comit\xEA de Pol\xEDtica Monet\xE1ria (Copom) do Banco Central do Brasil ao manter a taxa b\xE1sica Selic em 13,75% ao ano em sua decis\xE3o de dezembro. O \xCDndice Nacional de Pre\xE7os ao Consumidor Amplo (IPCA) registrou alta mensal de 0,36% em novembro, acelerando frente ao avan\xE7o de 0,14% apurado em outubro. Ao mesmo tempo, as proje\xE7\xF5es consolidadas no mercado para a infla\xE7\xE3o acumulada de 2026 permanecem pr\xF3ximas da faixa de 5,1% a 5,2%, acima do centro da meta institucional.",
+          "\u2022 Equil\xEDbrio entre desacelera\xE7\xE3o e pre\xE7os: Mesmo diante de leituras mais brandas no \xCDndice de Atividade Econ\xF4mica do Banco Central (IBC-Br), a persist\xEAncia das press\xF5es inflacion\xE1rias e a desancoragem das estimativas de m\xE9dio prazo impedem flexibiliza\xE7\xE3o monet\xE1ria imediata.",
+          "\u2022 Reflexo na bolsa brasileira: Na B3, o Ibovespa operou na regi\xE3o entre 166.484 e 166.600 pontos na abertura das negocia\xE7\xF5es, reagindo de forma seletiva ao balan\xE7o entre infla\xE7\xE3o, atividade dom\xE9stica e ajustes em discuss\xE3o para o arcabou\xE7o fiscal e o or\xE7amento federal.",
+          "\u2022 Transmiss\xE3o cambial: Com o d\xF3lar sustentado acima de R$ 5,70, custos de insumos importados e fretes seguem sob monitoramento estreito da autoridade monet\xE1ria.",
+          "## Acordo Uni\xE3o Europeia\u2013Mercosul registra avan\xE7o de 18% no com\xE9rcio bilateral",
+          "Enquanto o front financeiro dom\xE9stico concentra aten\xE7\xF5es na pol\xEDtica fiscal e nos juros altos, os n\xFAmeros preliminares de com\xE9rcio exterior apontam um vetor construtivo relevante para a inser\xE7\xE3o internacional do Mercosul. Ap\xF3s a entrada em aplica\xE7\xE3o provis\xF3ria do Acordo Interino de Com\xE9rcio entre Uni\xE3o Europeia e Mercosul em 1\xBA de maio de 2026, balan\xE7os apresentados em dezembro indicaram expans\xE3o pr\xF3xima de 18% no fluxo comercial bilateral durante os cinco primeiros meses de vig\xEAncia.",
+          "Nos dias 2 e 3 de dezembro, autoridades econ\xF4micas e lideran\xE7as empresariais \u2014 incluindo o comiss\xE1rio europeu de Com\xE9rcio Maro\u0161 \u0160ef\u010Dovi\u010D e representantes de Brasil, Argentina, Paraguai e Uruguai \u2014 reuniram-se no Uruguai para o primeiro F\xF3rum Empresarial e reuni\xE3o do Conselho Comercial Uni\xE3o Europeia\u2013Mercosul. O encontro consolidou grupos de trabalho t\xE9cnicos para acelerar a integra\xE7\xE3o produtiva, mesmo em meio a questionamentos jur\xEDdicos apresentados por Estados-membros espec\xEDficos, como a Pol\xF4nia, perante o Tribunal de Justi\xE7a da Uni\xE3o Europeia.",
+          "## An\xE1lise DinhEuro: O que observar no c\xE2mbio e no com\xE9rcio exterior at\xE9 o fim do ano",
+          "A coexist\xEAncia entre Selic em 13,75%, d\xF3lar entre R$ 5,72 e R$ 5,78 e expans\xE3o comercial no corredor europeu cria cen\xE1rios distintos para investidores, importadores e exportadores brasileiros. Na vis\xE3o da Reda\xE7\xE3o DinhEuro, tr\xEAs pontos sintetizam a leitura pr\xE1tica deste momento:",
+          "\u2022 Disciplina fiscal como catalisador de al\xEDvio cambial: Avan\xE7os objetivos na conten\xE7\xE3o de despesas e na previsibilidade or\xE7ament\xE1ria no Congresso s\xE3o determinantes para reduzir o pr\xEAmio de risco embutido hoje no real e nos juros futuros.",
+          "\u2022 Gest\xE3o de custos em moeda forte: Para empresas e pessoas f\xEDsicas com compromissos em euro ou d\xF3lar, o patamar atual exige aten\xE7\xE3o especial ao spread banc\xE1rio e ao custo efetivo total das remessas internacionais.",
+          "\u2022 Oportunidades no eixo Mercosul\u2013UE: A expans\xE3o inicial de 18% no com\xE9rcio bilateral indica que setores agroindustriais, manufatureiros e de servi\xE7os integrados ao mercado europeu tendem a ganhar peso estrat\xE9gico em 2027."
+        ]
+      },
+      en: {
+        tag: "Brazil, Mercosur & Economic Policy",
+        title: "Brazilian Real Trades in R$ 5.72\u20135.78 Band Amid 0.36% November IPCA, 13.75% Selic, and 18% EU\u2013Mercosur Trade Growth",
+        summary: "Monthly inflation accelerating to 0.36% and 2026 forecasts near 5.1%\u20135.2% keep Brazil\u2019s Selic benchmark at 13.75% while USD/BRL hovers between R$ 5.72 and R$ 5.78; externally, the first five months of provisional EU\u2013Mercosur implementation deliver roughly 18% bilateral trade expansion.",
+        dateAuthor: "Dec 11, 2026 \u2022 DinhEuro Editorial",
+        source: "Central Bank of Brazil (Copom & Focus), IBGE, B3, and EU\u2013Mercosur Trade Council",
+        readingTime: "6 min",
+        keywords: [
+          "usd brl 5 72 5 78 december 2026",
+          "brazil ipca november 0 36 selic 13 75",
+          "ibovespa 166500 points fiscal framework",
+          "eu mercosur trade growth 18 percent",
+          "eu mercosur business forum uruguay 2026"
+        ],
+        imageAlt: "",
+        fullContent: [
+          "Brazil\u2019s macroeconomic landscape on Friday (December 11) reflects the convergence of external monetary tightening and domestic fiscal debates shaping the close of 2026. In foreign exchange trading, the U.S. dollar hovers within the R$ 5.72 to R$ 5.78 range against the Brazilian real, pressured by a broadly stronger greenback globally, geopolitical supply-chain uncertainty, and congressional negotiations surrounding fiscal policy adjustments.",
+          "## November IPCA at 0.36% Reinforces Copom Vigilance at 13.75% Selic",
+          "Recent inflation and activity readings clarify why the Central Bank of Brazil\u2019s Monetary Policy Committee (Copom) maintained its benchmark Selic rate at 13.75% per year with a neutral, vigilant tone at its December meeting. The official IPCA consumer price index climbed 0.36% month-over-month in November, accelerating from 0.14% in October. Meanwhile, consensus full-year 2026 inflation projections in the Focus survey continue running near 5.1%\u20135.2%, well above the central bank\u2019s official target midpoint.",
+          "\u2022 Balancing softer growth against price inertia: Even as economic activity gauges such as the IBC-Br point to domestic moderation, persistent headline pressures and elevated medium-term expectations leave little space for near-term rate reductions.",
+          "\u2022 B3 equity market posture: On Brazil\u2019s exchange, the Ibovespa opened in the 166,484\u2013166,600 point region as institutional desks digested inflation and activity prints alongside legislative discussions over fiscal framework rules and budget adjustments.",
+          "\u2022 Currency pass-through monitoring: With USD/BRL holding above R$ 5.70, imported industrial inputs and logistics costs remain key variables under central bank scrutiny.",
+          "## EU\u2013Mercosur Interim Pact Delivers 18% Bilateral Trade Growth",
+          "While domestic fixed-income and FX markets focus on fiscal discipline and high borrowing costs, external trade figures highlight constructive momentum across the transatlantic corridor. Following the provisional application of the EU\u2013Mercosur Partnership Agreement and Interim Trade Agreement on May 1, 2026, initial reporting released this month indicated that bilateral trade grew by roughly 18% during the first five months of implementation.",
+          "On December 2\u20133, senior trade officials and business leaders\u2014including EU Trade Commissioner Maro\u0161 \u0160ef\u010Dovi\u010D alongside delegates from Brazil, Argentina, Paraguay, and Uruguay\u2014convened in Uruguay for the first EU\u2013Mercosur Business Forum and Trade Council meeting. The summit advanced operational coordination across customs and supply chains even as individual member states, notably Poland, pursue legal challenges before the Court of Justice of the European Union (CJEU).",
+          "## DinhEuro Analysis: Currency and Trade Priorities Heading Into 2027",
+          "The pairing of a 13.75% Selic rate, USD/BRL trading between R$ 5.72 and R$ 5.78, and brisk EU\u2013Mercosur trade expansion creates divergent dynamics for Brazilian investors, importers, and exporters. In DinhEuro Editorial\u2019s view, three takeaways define the outlook:",
+          "\u2022 Fiscal clarity as the primary catalyst for FX relief: Credible congressional progress on expenditure discipline remains essential to compressing sovereign risk premia embedded in the real and long-dated DI futures.",
+          "\u2022 Disciplined foreign-exchange cost control: At current exchange levels, comparing bank spreads and total effective transfer costs remains crucial for businesses and individuals settling euro or dollar commitments.",
+          "\u2022 Strategic upside along the EU\u2013Mercosur axis: Early 18% trade expansion signals tangible commercial opportunity across agribusiness, industrial value chains, and cross-border services entering 2027."
+        ]
+      },
+      es: {
+        tag: "Brasil, Mercosur y Pol\xEDtica Econ\xF3mica",
+        title: "El real brasile\xF1o oscila entre R$ 5,72 y R$ 5,78 con IPCA de noviembre del 0,36%, Selic en 13,75% y alza del 18% en el comercio UE\u2013Mercosur",
+        summary: "La aceleraci\xF3n inflacionaria mensual al 0,36% y expectativas en torno al 5,1%\u20135,2% sostienen la tasa Selic en 13,75% mientras el d\xF3lar cotiza entre R$ 5,72 y R$ 5,78; en el frente externo, los primeros cinco meses del acuerdo provisional UE\u2013Mercosur arrojan un avance comercial cercano al 18%.",
+        dateAuthor: "11/12/2026 \u2022 Redacci\xF3n DinhEuro",
+        source: "Banco Central de Brasil (Copom y Focus), IBGE, B3 y Consejo Comercial UE\u2013Mercosur",
+        readingTime: "6 min",
+        keywords: [
+          "dolar real 5 72 5 78 diciembre 2026",
+          "ipca noviembre 0 36 selic 13 75 brasil",
+          "ibovespa 166500 puntos ajuste fiscal",
+          "acuerdo ue mercosur comercio crece 18 por ciento",
+          "foro empresarial ue mercosur uruguay 2026"
+        ],
+        imageAlt: "",
+        fullContent: [
+          "El escenario econ\xF3mico brasile\xF1o de este viernes (11) refleja la convergencia de factores externos e internos que marcan el cierre de 2026. En el mercado cambiario, el d\xF3lar comercial oscila entre R$ 5,72 y R$ 5,78 frente al real brasile\xF1o, presionado por el fortalecimiento global de la divisa estadounidense, incertidumbres geopol\xEDticas en cadenas de suministro y negociaciones legislativas en torno al ajuste fiscal en el Congreso Nacional.",
+          "## El IPCA de noviembre al 0,36% sostiene la cautela del Copom con Selic en 13,75%",
+          "Los \xFAltimos registros de precios y actividad explican la postura neutral y vigilante adoptada por el Comit\xE9 de Pol\xEDtica Monetaria (Copom) del Banco Central de Brasil al mantener la tasa b\xE1sica Selic en 13,75% anual en su cita de diciembre. El \xEDndice oficial IPCA avanz\xF3 un 0,36% mensual en noviembre, aceler\xE1ndose frente al 0,14% de octubre. Paralelamente, las proyecciones consolidadas para todo 2026 se ubican cerca del 5,1%\u20135,2%, por encima del centro de la meta oficial.",
+          "\u2022 Equilibrio entre moderaci\xF3n econ\xF3mica e inflaci\xF3n: Pese a lecturas m\xE1s suaves en el indicador de actividad IBC-Br, la persistencia inflacionaria y expectativas elevadas a mediano plazo limitan el margen para recortes de tasas en el corto plazo.",
+          "\u2022 Desempe\xF1o de la bolsa brasile\xF1a: En la B3, el Ibovespa inici\xF3 la sesi\xF3n en la zona de 166.484 a 166.600 puntos, asimilando los datos de precios y actividad junto con el tr\xE1mite de ajustes al marco fiscal y presupuestario.",
+          "\u2022 Vigilancia sobre el traspaso cambiario: Con el d\xF3lar sostenido por encima de R$ 5,70, los costos de insumos importados y fletes siguen bajo estrecho seguimiento monetario.",
+          "## El acuerdo Uni\xF3n Europea\u2013Mercosur registra un avance del 18% en el comercio bilateral",
+          "Mientras el frente financiero local concentra la atenci\xF3n en las cuentas p\xFAblicas y tasas restrictivas, las cifras de comercio exterior muestran un impulso favorable para el bloque sudamericano. Tras la entrada en aplicaci\xF3n provisional del Acuerdo Comercial Interino UE\u2013Mercosur el 1 de mayo de 2026, los reportes divulgados en diciembre se\xF1alan que el intercambio bilateral creci\xF3 alrededor de un 18% durante los cinco primeros meses de vigencia.",
+          "Los d\xEDas 2 y 3 de diciembre, autoridades comerciales y l\xEDderes empresariales \u2014entre ellos el comisario europeo de Comercio Maro\u0161 \u0160ef\u010Dovi\u010D y delegaciones de Brasil, Argentina, Paraguay y Uruguay\u2014 celebraron en Uruguay el primer Foro Empresarial y reuni\xF3n del Consejo Comercial UE\u2013Mercosur. El encuentro reforz\xF3 la coordinaci\xF3n aduanera y log\xEDstica pese a recursos jur\xEDdicos presentados por pa\xEDses como Polonia ante el Tribunal de Justicia de la Uni\xF3n Europea.",
+          "## An\xE1lisis DinhEuro: claves cambiarias y comerciales rumbo a 2027",
+          "La combinaci\xF3n de una Selic en 13,75%, un tipo de cambio entre R$ 5,72 y R$ 5,78 y el dinamismo del comercio UE\u2013Mercosur plantea desaf\xEDos y oportunidades diferenciadas para inversores y empresas. Seg\xFAn la Redacci\xF3n DinhEuro, tres ejes resumen el panorama:",
+          "\u2022 Previsibilidad fiscal como llave de alivio cambiario: Avances concretos en la contenci\xF3n del gasto en el Congreso resultan clave para comprimir las primas de riesgo en el real y en las tasas futuras.",
+          "\u2022 Control de costos en divisas fuertes: En los niveles actuales, comparar spreads bancarios y el valor efectivo total sigue siendo decisivo en pagos y remesas en euros o d\xF3lares.",
+          "\u2022 Proyecci\xF3n en el eje Mercosur\u2013UE: La expansi\xF3n inicial del 18% en el comercio bilateral respalda oportunidades de crecimiento para cadenas agroindustriales, manufactureras y de servicios en 2027."
+        ]
+      }
+    }
+  },
   {
     id: "mercados-america-latina-copom-selic-ibovespa-mexico-colombia-2026",
     isoDate: "2026-12-09",
