@@ -154,7 +154,13 @@ function detectTopicBucket(article: PublishedNewsArticle): TopicBucket {
   ) {
     return 'fx_trade';
   }
-  if (id.includes('b3-commodities')) return 'b3_commodities';
+  if (
+    id.includes('b3-commodities') ||
+    id.includes('ibovespa-queda-165-mil-pontos') ||
+    id.includes('minerio-ferro')
+  ) {
+    return 'b3_commodities';
+  }
   if (id.includes('drex')) return 'digital_drex';
   if (
     id.includes('mercosul-ue') ||
@@ -182,6 +188,81 @@ export function getArticleFaqs(
   article: PublishedNewsArticle,
   lang: SupportedLanguage
 ): ArticleFaqItem[] {
+  if (article.id === 'ibovespa-queda-165-mil-pontos-vale-minerio-ferro') {
+    if (lang === 'en') {
+      return [
+        {
+          question: 'Why did the Ibovespa fall below 165,000 points today?',
+          answer:
+            'The Ibovespa slipped below 165,000 points mainly due to steep declines in Vale (VALE3) and Brazilian steelmakers, which carry heavy weight in the benchmark index and reacted to falling iron ore prices in China.',
+        },
+        {
+          question: 'What caused iron ore futures to drop in China?',
+          answer:
+            'Iron ore futures declined in Dalian and Singapore due to sluggish steel demand in China’s construction sector and the start of seasonal annual blast-furnace maintenance at local steel mills.',
+        },
+        {
+          question: 'How does the oil sector affect the Ibovespa?',
+          answer:
+            'Oil producers, led by Petrobras, account for a substantial share of the Ibovespa’s weighting. When crude prices soften or face global supply uncertainty, those shares weigh on the broader Brazilian index.',
+        },
+        {
+          question: 'Where can readers track Ibovespa, Vale, USD/BRL, and commodities live?',
+          answer:
+            'In DinhEuro’s Markets hub and Charts terminal, readers can follow B3 equities, USD/BRL, EUR/BRL, and global commodities in real time for informational and educational study.',
+        },
+      ];
+    }
+
+    if (lang === 'es') {
+      return [
+        {
+          question: '¿Por qué cayó el Ibovespa por debajo de los 165 mil puntos hoy?',
+          answer:
+            'El Ibovespa retrocedió bajo los 165 mil puntos presionado principalmente por la caída de las acciones de Vale (VALE3) y las siderúrgicas, que tienen un peso relevante en el índice y reaccionaron al retroceso del mineral de hierro en China.',
+        },
+        {
+          question: '¿Qué provocó la caída del mineral de hierro en China?',
+          answer:
+            'Los futuros del mineral de hierro cayeron en Dalian y Singapur ante la débil demanda de acero en la construcción civil china y el inicio del período anual de mantenimiento de altos hornos en las siderúrgicas locales.',
+        },
+        {
+          question: '¿Cómo afecta el sector petrolero al desempeño del Ibovespa?',
+          answer:
+            'Las petroleras, encabezadas por Petrobras, representan una porción importante del Ibovespa. Cuando el precio del crudo cae o enfrenta dudas sobre la oferta global, estas acciones presionan al índice brasileño.',
+        },
+        {
+          question: '¿Dónde seguir en vivo el Ibovespa, Vale, dólar y materias primas?',
+          answer:
+            'En la sección Mercados y en el Terminal de Gráficos de DinhEuro puedes consultar cotizaciones de la B3, USD/BRL, EUR/BRL y commodities globales en tiempo real con fines informativos.',
+        },
+      ];
+    }
+
+    return [
+      {
+        question: 'Por que o Ibovespa caiu abaixo dos 165 mil pontos hoje?',
+        answer:
+          'O Ibovespa recuou abaixo dos 165 mil pontos pressionado principalmente pela desvalorização das ações da Vale (VALE3) e das siderúrgicas, que possuem grande peso na composição do índice e reagiram à queda do minério de ferro na China.',
+      },
+      {
+        question: 'O que causou a queda do minério de ferro na China?',
+        answer:
+          'Os contratos futuros do minério de ferro caíram em Dalian e Cingapura devido à fraca demanda por aço na construção civil chinesa e ao início das manutenções anuais dos altos-fornos nas siderúrgicas locais.',
+      },
+      {
+        question: 'Como o setor de petróleo afeta o Ibovespa?',
+        answer:
+          'Empresas petrolíferas, lideradas pela Petrobras, representam uma fatia relevante do Ibovespa. Quando o preço do barril oscila para baixo ou enfrenta incertezas sobre oferta global, essas ações recuam e puxam o índice brasileiro para baixo.',
+      },
+      {
+        question: 'Onde acompanhar Ibovespa, Vale, dólar e commodities em tempo real?',
+        answer:
+          'Na aba Mercados e no Terminal de Gráficos do DinhEuro você acompanha ações da B3, USD/BRL, EUR/BRL e commodities globais em tempo real, com finalidade estritamente informativa e educacional.',
+      },
+    ];
+  }
+
   const loc = article.translations[lang];
   const topic = detectTopicBucket(article);
 

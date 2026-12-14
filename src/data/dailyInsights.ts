@@ -3,7 +3,9 @@ import type { SupportedLanguage } from '../i18n/translations';
 export interface DailyInsightLocalized {
   tag: string;
   title: string;
+  seoTitle?: string;
   summary: string;
+  seoDescription?: string;
   dateAuthor: string;
   source: string;
   imageAlt: string;
@@ -59,6 +61,99 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 };
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
+  {
+    id: 'ibovespa-queda-165-mil-pontos-vale-minerio-ferro',
+    isoDate: '2026-12-14',
+    translations: {
+      pt: {
+        tag: 'Mercados & Bolsa Brasileira',
+        title:
+          'Ibovespa opera em queda abaixo dos 165 mil pontos pressionado por Vale e minério de ferro',
+        seoTitle: 'Ibovespa cai abaixo dos 165 mil pontos com Vale e minério de ferro',
+        summary:
+          'O Ibovespa opera em queda nesta segunda-feira (14), trabalhando abaixo do patamar psicológico dos 165 mil pontos. O desempenho negativo da bolsa brasileira reflete a forte desvalorização das ações da Vale (VALE3) e das siderúrgicas, que acompanham o terceiro recuo seguido dos contratos futuros do minério de ferro na China, além da cautela persistente com o setor petrolífero e o cenário fiscal doméstico.',
+        seoDescription:
+          'Ibovespa opera em queda abaixo dos 165 mil pontos nesta segunda-feira (14), pressionado pelo recuo da Vale, baixa do minério de ferro na China e setor petrolífero.',
+        dateAuthor: '14/12/2026 • Redação DinhEuro',
+        source:
+          'B3 (Brasil, Bolsa, Balcão), Bolsa de Commodities de Dalian (DCE), Bolsa de Cingapura (SGX), Congresso Nacional e Federal Reserve',
+        readingTime: '5 min',
+        keywords: [
+          'ibovespa queda 165 mil pontos',
+          'vale vale3 minerio de ferro dalian cingapura',
+          'csna3 usim5 siderurgicas b3',
+          'petrobras petr4 prio3 petroleo',
+          'ajuste fiscal pec dolar 5 75',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'O principal índice da bolsa de valores brasileira (B3) iniciou a semana sob pressão vendedora. Nos primeiros negócios desta segunda-feira (14), o Ibovespa recuava cerca de 0,18%, operando aos 164.877 pontos e perdendo o suporte dos 165 mil pontos registrado no fechamento anterior.',
+          '## Queda do minério de ferro na China derruba Vale e siderúrgicas',
+          'Os contratos futuros do minério de ferro recuaram pelo terceiro pregão consecutivo em Dalian (-3,05%, a 619 iuanes ou US$ 92,65/t) e Cingapura (-2,24%, a US$ 85,55/t, menor patamar desde novembro de 2022), puxando para baixo Vale (VALE3, -1,72% a R$ 56,99), CSN (CSNA3, -3,53% a R$ 2,73) e Usiminas (USIM5, -1,33% a R$ 4,46).',
+          '## Petróleo e agenda fiscal mantêm cautela na B3',
+          'Além do recuo das mineradoras, incertezas no petróleo sobre oferta global em 2027 limitam Petrobras (PETR4) e Prio (PRIO3), enquanto o mercado acompanha a tramitação do ajuste fiscal no Congresso e o dólar na faixa de R$ 5,75.',
+        ],
+      },
+      en: {
+        tag: 'Markets & Brazilian Equities',
+        title:
+          'Ibovespa Trades Lower Below 165,000 Points Pressured by Vale and Iron Ore',
+        seoTitle: 'Ibovespa Drops Below 165,000 Points on Vale and Iron Ore Decline',
+        summary:
+          'Brazil’s benchmark Ibovespa trades lower this Monday (December 14), slipping below the psychological 165,000-point mark. Weakness across São Paulo equities reflects sharp declines in Vale (VALE3) and steelmakers following a third straight drop in Chinese iron ore futures, alongside caution over oil producers and domestic fiscal policy.',
+        seoDescription:
+          'Ibovespa trades lower below 165,000 points on Monday (Dec 14), pressured by Vale losses, falling iron ore futures in China, and oil-sector caution.',
+        dateAuthor: 'Dec 14, 2026 • DinhEuro Editorial',
+        source:
+          'B3 Exchange, Dalian Commodity Exchange (DCE), Singapore Exchange (SGX), National Congress of Brazil, and Federal Reserve',
+        readingTime: '5 min',
+        keywords: [
+          'ibovespa below 165000 points',
+          'vale vale3 iron ore dalian singapore',
+          'csna3 usim5 brazilian steelmakers b3',
+          'petrobras petr4 prio3 oil sector',
+          'brazil fiscal adjustment usd brl 5 75',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'Brazil’s main equity benchmark (B3) opened the week under selling pressure. In early Monday trading (December 14), the Ibovespa fell roughly 0.18% to 164,877 points, slipping below the 165,000-point support level held at the prior close.',
+          '## Iron Ore Slide in China Pulls Down Vale and Steelmakers',
+          'Iron ore futures declined for a third straight session in Dalian (-3.05% to 619 yuan, roughly US$ 92.65/t) and Singapore (-2.24% to US$ 85.55/t, the lowest level since November 2022), dragging Vale (VALE3, -1.72% to R$ 56.99), CSN (CSNA3, -3.53% to R$ 2.73), and Usiminas (USIM5, -1.33% to R$ 4.46).',
+          '## Oil Sector and Fiscal Agenda Keep B3 Cautious',
+          'Alongside mining losses, mixed crude signals around 2027 global supply weigh on Petrobras (PETR4) and Prio (PRIO3), while investors track fiscal adjustment votes in Congress and USD/BRL near R$ 5.75.',
+        ],
+      },
+      es: {
+        tag: 'Mercados y Bolsa Brasileña',
+        title:
+          'El Ibovespa opera a la baja bajo los 165 mil puntos presionado por Vale y el mineral de hierro',
+        seoTitle: 'El Ibovespa cae bajo los 165 mil puntos por Vale y mineral de hierro',
+        summary:
+          'El Ibovespa opera con pérdidas este lunes (14), por debajo del umbral psicológico de los 165 mil puntos. El desempeño negativo refleja la caída de Vale (VALE3) y las siderúrgicas tras el tercer retroceso seguido del mineral de hierro en China, junto con la cautela sobre el sector petrolero y el escenario fiscal interno.',
+        seoDescription:
+          'El Ibovespa opera a la baja bajo los 165 mil puntos este lunes (14), presionado por el retroceso de Vale, la caída del mineral de hierro en China y el sector petrolero.',
+        dateAuthor: '14/12/2026 • Redacción DinhEuro',
+        source:
+          'B3 (Bolsa de Brasil), Bolsa de Materias Primas de Dalian (DCE), Bolsa de Singapur (SGX), Congreso Nacional y Reserva Federal',
+        readingTime: '5 min',
+        keywords: [
+          'ibovespa cae bajo 165 mil puntos',
+          'vale vale3 mineral de hierro dalian singapur',
+          'csna3 usim5 siderurgicas b3',
+          'petrobras petr4 prio3 petroleo',
+          'ajuste fiscal brasil dolar 5 75',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'El principal índice bursátil de Brasil (B3) inició la semana bajo presión vendedora. En las primeras operaciones de este lunes (14), el Ibovespa cedía cerca de 0,18% hasta los 164.877 puntos, perdiendo el soporte de los 165 mil puntos del cierre previo.',
+          '## La caída del mineral de hierro en China arrastra a Vale y siderúrgicas',
+          'Los futuros del mineral de hierro retrocedieron por tercera sesión seguida en Dalian (-3,05% a 619 yuanes, unos US$ 92,65/t) y Singapur (-2,24% a US$ 85,55/t, mínimo desde noviembre de 2022), golpeando a Vale (VALE3, -1,72% a R$ 56,99), CSN (CSNA3, -3,53% a R$ 2,73) y Usiminas (USIM5, -1,33% a R$ 4,46).',
+          '## Presión petrolera y cautela fiscal en la B3',
+          'Además del retroceso minero, las proyecciones de oferta global de crudo para 2027 limitan a Petrobras (PETR4) y Prio (PRIO3), mientras el mercado sigue el ajuste fiscal en el Congreso y el dólar en torno a R$ 5,75.',
+        ],
+      },
+    },
+  },
   {
     id: 'volatilidade-ia-semicondutores-wall-street-nasdaq-broadcom-micron-nvidia-2026',
     isoDate: '2026-12-13',

@@ -48466,76 +48466,82 @@ var DAILY_EDITORIAL_SEED_BATCH = [
 // src/data/dailyInsights.ts
 var DAILY_INSIGHTS_ITEMS = [
   {
-    id: "volatilidade-ia-semicondutores-wall-street-nasdaq-broadcom-micron-nvidia-2026",
-    isoDate: "2026-12-13",
+    id: "ibovespa-queda-165-mil-pontos-vale-minerio-ferro",
+    isoDate: "2026-12-14",
     translations: {
       pt: {
-        tag: "Mercados Globais & Tecnologia",
-        title: "Volatilidade no setor de intelig\xEAncia artificial e semicondutores domina Wall Street; Nasdaq sobe 1,1%",
-        summary: "Ap\xF3s forte press\xE3o provocada pelo atraso no relat\xF3rio trimestral da Nvidia, alertas de multas por controles de exporta\xE7\xE3o e pausas em entregas para data centers, o setor reagiu na sexta-feira (11) com altas de 8,72% na Broadcom e 6,62% na Micron, impulsionando o Nasdaq em 1,09% aos 23.587,96 pontos.",
-        dateAuthor: "13/12/2026 \u2022 Reda\xE7\xE3o DinhEuro",
-        source: "Securities and Exchange Commission (SEC), resultados corporativos (Broadcom e Nvidia), Federal Reserve e fechamento do Nasdaq",
-        readingTime: "6 min",
+        tag: "Mercados & Bolsa Brasileira",
+        title: "Ibovespa opera em queda abaixo dos 165 mil pontos pressionado por Vale e min\xE9rio de ferro",
+        seoTitle: "Ibovespa cai abaixo dos 165 mil pontos com Vale e min\xE9rio de ferro",
+        summary: "O Ibovespa opera em queda nesta segunda-feira (14), trabalhando abaixo do patamar psicol\xF3gico dos 165 mil pontos. O desempenho negativo da bolsa brasileira reflete a forte desvaloriza\xE7\xE3o das a\xE7\xF5es da Vale (VALE3) e das sider\xFArgicas, que acompanham o terceiro recuo seguido dos contratos futuros do min\xE9rio de ferro na China, al\xE9m da cautela persistente com o setor petrol\xEDfero e o cen\xE1rio fiscal dom\xE9stico.",
+        seoDescription: "Ibovespa opera em queda abaixo dos 165 mil pontos nesta segunda-feira (14), pressionado pelo recuo da Vale, baixa do min\xE9rio de ferro na China e setor petrol\xEDfero.",
+        dateAuthor: "14/12/2026 \u2022 Reda\xE7\xE3o DinhEuro",
+        source: "B3 (Brasil, Bolsa, Balc\xE3o), Bolsa de Commodities de Dalian (DCE), Bolsa de Cingapura (SGX), Congresso Nacional e Federal Reserve",
+        readingTime: "5 min",
         keywords: [
-          "volatilidade ia semicondutores wall street 2026",
-          "nasdaq sobe 1 1 por cento broadcom micron",
-          "nvidia relatorio 10 q sec controles exportacao",
-          "pausas data centers sudeste asiatico chips",
-          "balanco micron 17 dezembro ppi eua 2026"
+          "ibovespa queda 165 mil pontos",
+          "vale vale3 minerio de ferro dalian cingapura",
+          "csna3 usim5 siderurgicas b3",
+          "petrobras petr4 prio3 petroleo",
+          "ajuste fiscal pec dolar 5 75"
         ],
         imageAlt: "",
         fullContent: [
-          "A semana em Wall Street foi marcada por intensa oscila\xE7\xE3o entre realiza\xE7\xE3o de lucros, riscos regulat\xF3rios e resili\xEAncia da demanda por infraestrutura de dados. O atraso no protocolo do Formul\xE1rio 10-Q da Nvidia junto \xE0 SEC, somado ao alerta sobre controles internos de divulga\xE7\xE3o ineficazes e investiga\xE7\xE3o envolvendo exporta\xE7\xF5es para Taiwan, pressionou o segmento entre segunda e quinta-feira.",
-          "## Pausas em data centers e juros do Fed ampliam cautela",
-          "Remessas de servidores com aceleradores de intelig\xEAncia artificial para mercados do Sudeste Asi\xE1tico \u2014 como Singapura, Mal\xE1sia, Tail\xE2ndia e Indon\xE9sia \u2014 passaram por suspens\xF5es preventivas e revis\xF5es alfandeg\xE1rias de at\xE9 oito semanas. Em paralelo, a taxa b\xE1sica do Federal Reserve em 4,25% ao ano refor\xE7ou o debate sobre o retorno financeiro dos investimentos bilion\xE1rios em IA.",
-          "## Rali de recupera\xE7\xE3o em Broadcom, Micron e ASML sustenta o Nasdaq",
-          "Na sexta-feira (11), o Nasdaq Composite avan\xE7ou 1,09% aos 23.587,96 pontos (fechando a semana ainda em -2,48%), liderado por Broadcom (+8,72%, ap\xF3s faturar US$ 22,3 bilh\xF5es em ASICs de IA no 4\xBA trimestre e elevar proje\xE7\xF5es para 2027), Micron (+6,62%), ASML (+5,30%) e Nvidia (~+1,6%). Na agenda \xE0 frente, investidores monitoram o balan\xE7o da Micron em 17 de dezembro e novos dados do PPI."
+          "O principal \xEDndice da bolsa de valores brasileira (B3) iniciou a semana sob press\xE3o vendedora. Nos primeiros neg\xF3cios desta segunda-feira (14), o Ibovespa recuava cerca de 0,18%, operando aos 164.877 pontos e perdendo o suporte dos 165 mil pontos registrado no fechamento anterior.",
+          "## Queda do min\xE9rio de ferro na China derruba Vale e sider\xFArgicas",
+          "Os contratos futuros do min\xE9rio de ferro recuaram pelo terceiro preg\xE3o consecutivo em Dalian (-3,05%, a 619 iuanes ou US$ 92,65/t) e Cingapura (-2,24%, a US$ 85,55/t, menor patamar desde novembro de 2022), puxando para baixo Vale (VALE3, -1,72% a R$ 56,99), CSN (CSNA3, -3,53% a R$ 2,73) e Usiminas (USIM5, -1,33% a R$ 4,46).",
+          "## Petr\xF3leo e agenda fiscal mant\xEAm cautela na B3",
+          "Al\xE9m do recuo das mineradoras, incertezas no petr\xF3leo sobre oferta global em 2027 limitam Petrobras (PETR4) e Prio (PRIO3), enquanto o mercado acompanha a tramita\xE7\xE3o do ajuste fiscal no Congresso e o d\xF3lar na faixa de R$ 5,75."
         ]
       },
       en: {
-        tag: "Global Markets & Technology",
-        title: "AI and Semiconductor Volatility Dominates Wall Street; Nasdaq Gains 1.1%",
-        summary: "Following steep pressure from Nvidia\u2019s delayed Form 10-Q filing, export-control penalty warnings, and data-center shipment pauses, chipmakers rebounded on Friday (December 11) with Broadcom surging 8.72% and Micron rising 6.62%, lifting the Nasdaq Composite 1.09% to 23,587.96.",
-        dateAuthor: "Dec 13, 2026 \u2022 DinhEuro Editorial",
-        source: "U.S. Securities and Exchange Commission (SEC), Broadcom and Nvidia corporate filings, Federal Reserve, and Nasdaq market close",
-        readingTime: "6 min",
+        tag: "Markets & Brazilian Equities",
+        title: "Ibovespa Trades Lower Below 165,000 Points Pressured by Vale and Iron Ore",
+        seoTitle: "Ibovespa Drops Below 165,000 Points on Vale and Iron Ore Decline",
+        summary: "Brazil\u2019s benchmark Ibovespa trades lower this Monday (December 14), slipping below the psychological 165,000-point mark. Weakness across S\xE3o Paulo equities reflects sharp declines in Vale (VALE3) and steelmakers following a third straight drop in Chinese iron ore futures, alongside caution over oil producers and domestic fiscal policy.",
+        seoDescription: "Ibovespa trades lower below 165,000 points on Monday (Dec 14), pressured by Vale losses, falling iron ore futures in China, and oil-sector caution.",
+        dateAuthor: "Dec 14, 2026 \u2022 DinhEuro Editorial",
+        source: "B3 Exchange, Dalian Commodity Exchange (DCE), Singapore Exchange (SGX), National Congress of Brazil, and Federal Reserve",
+        readingTime: "5 min",
         keywords: [
-          "ai semiconductor volatility wall street 2026",
-          "nasdaq rises 1 1 broadcom micron rally",
-          "nvidia 10 q delay sec export control taiwan",
-          "southeast asia data center server pauses",
-          "micron earnings december 17 us ppi 2026"
+          "ibovespa below 165000 points",
+          "vale vale3 iron ore dalian singapore",
+          "csna3 usim5 brazilian steelmakers b3",
+          "petrobras petr4 prio3 oil sector",
+          "brazil fiscal adjustment usd brl 5 75"
         ],
         imageAlt: "",
         fullContent: [
-          "Wall Street experienced sharp swings between profit-taking, regulatory risks, and resilient compute-infrastructure demand. Pressure built earlier in the week after Nvidia delayed its quarterly Form 10-Q filing with the SEC, disclosed ineffective internal disclosure controls, and flagged potential U.S. penalties linked to an export-control inquiry involving a customer in Taiwan.",
-          "## Data-Center Delays Meet Restrictive Fed Rates",
-          "To comply with U.S. licensing oversight, AI-server shipments bound for Southeast Asian hubs\u2014including Singapore, Malaysia, Thailand, and Indonesia\u2014faced preventive pauses and customs reviews lasting up to eight weeks. Combined with the Federal Reserve\u2019s 4.25% policy rate, markets closely scrutinized payback timelines on massive AI capital expenditure.",
-          "## Broadcom and Micron Lead Friday\u2019s 1.1% Nasdaq Rebound",
-          "Despite a 2.48% weekly decline, the Nasdaq Composite rose 1.09% on Friday (December 11) to 23,587.96 points as Broadcom jumped 8.72% on US$ 22.3 billion in Q4 AI custom-chip revenue and stronger FY2027 guidance, alongside Micron (+6.62%), ASML (+5.30%), and Nvidia (~+1.6%). Attention now turns to Micron\u2019s December 17 earnings report and upcoming U.S. PPI data."
+          "Brazil\u2019s main equity benchmark (B3) opened the week under selling pressure. In early Monday trading (December 14), the Ibovespa fell roughly 0.18% to 164,877 points, slipping below the 165,000-point support level held at the prior close.",
+          "## Iron Ore Slide in China Pulls Down Vale and Steelmakers",
+          "Iron ore futures declined for a third straight session in Dalian (-3.05% to 619 yuan, roughly US$ 92.65/t) and Singapore (-2.24% to US$ 85.55/t, the lowest level since November 2022), dragging Vale (VALE3, -1.72% to R$ 56.99), CSN (CSNA3, -3.53% to R$ 2.73), and Usiminas (USIM5, -1.33% to R$ 4.46).",
+          "## Oil Sector and Fiscal Agenda Keep B3 Cautious",
+          "Alongside mining losses, mixed crude signals around 2027 global supply weigh on Petrobras (PETR4) and Prio (PRIO3), while investors track fiscal adjustment votes in Congress and USD/BRL near R$ 5.75."
         ]
       },
       es: {
-        tag: "Mercados Globales y Tecnolog\xEDa",
-        title: "La volatilidad en inteligencia artificial y semiconductores domina Wall Street; el Nasdaq sube un 1,1%",
-        summary: "Tras la presi\xF3n causada por el retraso del informe trimestral de Nvidia, alertas de sanciones por controles de exportaci\xF3n y pausas en env\xEDos a centros de datos, el sector rebot\xF3 el viernes (11) con alzas del 8,72% en Broadcom y 6,62% en Micron, impulsando al Nasdaq un 1,09% hasta 23.587,96 puntos.",
-        dateAuthor: "13/12/2026 \u2022 Redacci\xF3n DinhEuro",
-        source: "Comisi\xF3n de Bolsa y Valores de EE. UU. (SEC), reportes de Broadcom y Nvidia, Reserva Federal y cierre del Nasdaq",
-        readingTime: "6 min",
+        tag: "Mercados y Bolsa Brasile\xF1a",
+        title: "El Ibovespa opera a la baja bajo los 165 mil puntos presionado por Vale y el mineral de hierro",
+        seoTitle: "El Ibovespa cae bajo los 165 mil puntos por Vale y mineral de hierro",
+        summary: "El Ibovespa opera con p\xE9rdidas este lunes (14), por debajo del umbral psicol\xF3gico de los 165 mil puntos. El desempe\xF1o negativo refleja la ca\xEDda de Vale (VALE3) y las sider\xFArgicas tras el tercer retroceso seguido del mineral de hierro en China, junto con la cautela sobre el sector petrolero y el escenario fiscal interno.",
+        seoDescription: "El Ibovespa opera a la baja bajo los 165 mil puntos este lunes (14), presionado por el retroceso de Vale, la ca\xEDda del mineral de hierro en China y el sector petrolero.",
+        dateAuthor: "14/12/2026 \u2022 Redacci\xF3n DinhEuro",
+        source: "B3 (Bolsa de Brasil), Bolsa de Materias Primas de Dalian (DCE), Bolsa de Singapur (SGX), Congreso Nacional y Reserva Federal",
+        readingTime: "5 min",
         keywords: [
-          "volatilidad ia semiconductores wall street 2026",
-          "nasdaq sube 1 1 broadcom micron asml",
-          "nvidia informe 10 q sec controles exportacion",
-          "pausas centros de datos sudeste asiatico",
-          "resultados micron 17 diciembre ppi eeuu"
+          "ibovespa cae bajo 165 mil puntos",
+          "vale vale3 mineral de hierro dalian singapur",
+          "csna3 usim5 siderurgicas b3",
+          "petrobras petr4 prio3 petroleo",
+          "ajuste fiscal brasil dolar 5 75"
         ],
         imageAlt: "",
         fullContent: [
-          "La semana burs\xE1til en Nueva York estuvo marcada por fuertes vaivenes entre toma de ganancias, riesgos regulatorios y s\xF3lida demanda de infraestructura digital. Las ca\xEDdas iniciales respondieron al retraso de Nvidia en la presentaci\xF3n de su Formulario 10-Q ante la SEC, advertencias sobre controles internos ineficaces y pesquisas sobre env\xEDos restringidos vinculados a Taiw\xE1n.",
-          "## Pausas log\xEDsticas y tasa de la Fed en 4,25%",
-          "Con el fin de verificar licencias de exportaci\xF3n, despachos de servidores con aceleradores de IA hacia Singapur, Malasia, Tailandia e Indonesia enfrentaron pausas preventivas y revisiones aduaneras de hasta ocho semanas. Junto con la tasa de referencia de la Reserva Federal en 4,25%, el escenario reabri\xF3 el debate sobre el retorno financiero de las inversiones en IA.",
-          "## Broadcom y Micron lideran el rebote del Nasdaq",
-          "Aunque cerr\xF3 la semana con retroceso del 2,48%, el Nasdaq Composite avanz\xF3 un 1,09% el viernes (11) hasta 23.587,96 puntos gracias a Broadcom (+8,72%, tras facturar US$ 22,3 mil millones en chips de IA en el cuarto trimestre y elevar su gu\xEDa 2027), Micron (+6,62%), ASML (+5,30%) y Nvidia (~+1,6%). El mercado aguarda ahora los resultados de Micron el 17 de diciembre y el \xEDndice PPI."
+          "El principal \xEDndice burs\xE1til de Brasil (B3) inici\xF3 la semana bajo presi\xF3n vendedora. En las primeras operaciones de este lunes (14), el Ibovespa ced\xEDa cerca de 0,18% hasta los 164.877 puntos, perdiendo el soporte de los 165 mil puntos del cierre previo.",
+          "## La ca\xEDda del mineral de hierro en China arrastra a Vale y sider\xFArgicas",
+          "Los futuros del mineral de hierro retrocedieron por tercera sesi\xF3n seguida en Dalian (-3,05% a 619 yuanes, unos US$ 92,65/t) y Singapur (-2,24% a US$ 85,55/t, m\xEDnimo desde noviembre de 2022), golpeando a Vale (VALE3, -1,72% a R$ 56,99), CSN (CSNA3, -3,53% a R$ 2,73) y Usiminas (USIM5, -1,33% a R$ 4,46).",
+          "## Presi\xF3n petrolera y cautela fiscal en la B3",
+          "Adem\xE1s del retroceso minero, las proyecciones de oferta global de crudo para 2027 limitan a Petrobras (PETR4) y Prio (PRIO3), mientras el mercado sigue el ajuste fiscal en el Congreso y el d\xF3lar en torno a R$ 5,75."
         ]
       }
     }
@@ -51918,116 +51924,122 @@ var DAILY_INSIGHTS_ITEMS = [
 // src/data/newsEditorialArticles.ts
 var NEWS_EDITORIAL_ARTICLES = [
   {
-    id: "volatilidade-ia-semicondutores-wall-street-nasdaq-broadcom-micron-nvidia-2026",
-    isoDate: "2026-12-13",
-    categories: ["Mercados & B3", "Macro & Bancos Centrais"],
+    id: "ibovespa-queda-165-mil-pontos-vale-minerio-ferro",
+    isoDate: "2026-12-14",
+    categories: ["Mercados & B3", "Macro & C\xE2mbio", "Pol\xEDtica & Fiscal"],
     translations: {
       pt: {
-        tag: "Mercados Globais & Tecnologia",
-        title: "Volatilidade no setor de intelig\xEAncia artificial e semicondutores domina Wall Street; Nasdaq sobe 1,1%",
-        summary: "A volatilidade no setor de intelig\xEAncia artificial e semicondutores marcou a semana em Wall Street. Ap\xF3s forte press\xE3o provocada pelo atraso no relat\xF3rio trimestral da Nvidia, alertas de multas por controles de exporta\xE7\xE3o e pausas em entregas para data centers, o setor reagiu na sexta-feira (11) com altas superiores a 6% na Broadcom e na Micron, impulsionando o \xEDndice Nasdaq em 1,1%.",
-        dateAuthor: "13/12/2026 \u2022 Reda\xE7\xE3o DinhEuro",
-        source: "Securities and Exchange Commission (SEC), demonstra\xE7\xF5es financeiras da Broadcom e da Nvidia, Federal Reserve e fechamento do Nasdaq",
-        readingTime: "6 min",
+        tag: "Mercados & Bolsa Brasileira",
+        title: "Ibovespa opera em queda abaixo dos 165 mil pontos pressionado por Vale e min\xE9rio de ferro",
+        seoTitle: "Ibovespa cai abaixo dos 165 mil pontos com Vale e min\xE9rio de ferro",
+        summary: "O Ibovespa opera em queda nesta segunda-feira (14), trabalhando abaixo do patamar psicol\xF3gico dos 165 mil pontos. O desempenho negativo da bolsa brasileira reflete a forte desvaloriza\xE7\xE3o das a\xE7\xF5es da Vale (VALE3) e das sider\xFArgicas, que acompanham o terceiro recuo seguido dos contratos futuros do min\xE9rio de ferro na China, al\xE9m da cautela persistente com o setor petrol\xEDfero e o cen\xE1rio fiscal dom\xE9stico.",
+        seoDescription: "Ibovespa opera em queda abaixo dos 165 mil pontos nesta segunda-feira (14), pressionado pelo recuo da Vale, baixa do min\xE9rio de ferro na China e setor petrol\xEDfero.",
+        dateAuthor: "14/12/2026 \u2022 Reda\xE7\xE3o DinhEuro",
+        source: "B3 (Brasil, Bolsa, Balc\xE3o), Bolsa de Commodities de Dalian (DCE), Bolsa de Cingapura (SGX), Congresso Nacional e Federal Reserve",
+        readingTime: "5 min",
         keywords: [
-          "volatilidade ia semicondutores wall street 2026",
-          "nasdaq sobe 1 1 por cento 23587 pontos",
-          "broadcom avgo 8 72 por cento micron mu 6 62",
-          "nvidia 10 q sec controles exportacao taiwan",
-          "balanco micron 17 dezembro ppi federal reserve"
+          "ibovespa queda 165 mil pontos",
+          "vale vale3 minerio de ferro dalian cingapura",
+          "csna3 usim5 siderurgicas b3",
+          "petrobras petr4 prio3 petroleo",
+          "ajuste fiscal pec dolar 5 75"
         ],
         imageAlt: "",
         fullContent: [
-          "O mercado financeiro norte-americano encerrou uma das semanas mais turbulentas de dezembro de 2026 sob forte disputa entre a realiza\xE7\xE3o de lucros, riscos regulat\xF3rios e a resili\xEAncia da demanda por infraestrutura de dados. As a\xE7\xF5es de tecnologia enfrentaram oscila\xE7\xF5es acentuadas ao longo dos preg\xF5es, refletindo a cautela dos investidores globais diante de entraves operacionais e fiscais nas principais fabricantes de chips dos Estados Unidos.",
-          "No fechamento de sexta-feira (11), contudo, o apetite ao risco retornou com for\xE7a ao segmento de hardware. O movimento de recupera\xE7\xE3o levou o Nasdaq Composite a avan\xE7ar 1,09%, encerrando aos 23.587,96 pontos. O rali foi sustentado pela disparada da Broadcom (+8,72%) e da Micron Technology (+6,62%), enquanto a Nvidia reverteu perdas anteriores e registrou valoriza\xE7\xE3o aproximada de 1,6%.",
-          "## O que provocou a queda das a\xE7\xF5es de IA e semicondutores na semana?",
-          "A onda vendedora que dominou Wall Street entre segunda e quinta-feira teve como principal catalisador os desdobramentos regulat\xF3rios envolvendo a Nvidia (NVDA), principal term\xF4metro global da cadeia de intelig\xEAncia artificial. A companhia protocolou com atraso seu relat\xF3rio trimestral oficial (Formul\xE1rio 10-Q) junto \xE0 Securities and Exchange Commission (SEC), ap\xF3s utilizar o prazo regulamentar adicional para concluir revis\xF5es internas de conformidade.",
-          "\u2022 Risco de multas e controles de exporta\xE7\xE3o na Nvidia: No documento financeiro enviado ao regulador norte-americano, a fabricante reconheceu que seus controles internos de divulga\xE7\xE3o permanecem ineficazes e alertou o mercado para a possibilidade real de enfrentar multas e penalidades relevantes por parte do governo dos Estados Unidos. A investiga\xE7\xE3o em andamento apura o envio de processadores sujeitos a restri\xE7\xF5es comerciais para um cliente n\xE3o identificado em Taiwan, levantando questionamentos sobre o cumprimento rigoroso das regras americanas de controle de exporta\xE7\xE3o de semicondutores.",
-          "\u2022 Pausas log\xEDsticas e impacto na constru\xE7\xE3o de data centers: Al\xE9m da frente cont\xE1bil e regulat\xF3ria, investidores reagiram \xE0 desacelera\xE7\xE3o tempor\xE1ria na cadeia de suprimentos de servidores. Para assegurar conformidade com as diretrizes de licenciamento impostas por Washington, remessas de servidores equipados com aceleradores de IA passaram por suspens\xF5es preventivas de envio para mercados estrat\xE9gicos do Sudeste Asi\xE1tico \u2014 incluindo Singapura, Mal\xE1sia, Tail\xE2ndia e Indon\xE9sia \u2014, al\xE9m de revis\xF5es alfandeg\xE1rias que podem se estender por at\xE9 oito semanas.",
-          "Na pr\xE1tica, o bloqueio tempor\xE1rio afeta o cronograma de ativa\xE7\xE3o de novos data centers rec\xE9m-constru\xEDdos nessas regi\xF5es, j\xE1 que as autoridades dos EUA buscam auditar quem ter\xE1 acesso final \xE0 capacidade computacional dessas infraestruturas. Somado ao aperto monet\xE1rio recente do Federal Reserve (Fed), que elevou a taxa b\xE1sica de juros americana para 4,25% ao ano em meio \xE0 infla\xE7\xE3o persistente, o cen\xE1rio ampliou o debate em Wall Street sobre o tempo de retorno financeiro dos investimentos bilion\xE1rios em IA.",
-          "## Rali de recupera\xE7\xE3o: por que Broadcom e Micron dispararam mais de 6%?",
-          "Apesar de o Nasdaq acumular queda semanal de 2,48%, o preg\xE3o de sexta-feira demonstrou que o capital institucional continua direcionado para empresas que comprovam carteira de pedidos contratada e margens s\xF3lidas em infraestrutura de processamento. O destaque absoluto do dia foi a Broadcom (AVGO), que apresentou balan\xE7o trimestral acima das expectativas e elevou sua proje\xE7\xE3o de receita ligada a chips personalizados de intelig\xEAncia artificial (ASICs) para o ano fiscal de 2027, ap\xF3s faturar US$ 22,3 bilh\xF5es no segmento apenas no quarto trimestre. O otimismo contagiou fornecedoras de mem\xF3rias de alta largura de banda (HBM) e equipamentos de litografia.",
-          "\u2022 Broadcom Inc. (AVGO): +8,72% na sexta-feira, impulsionada pela eleva\xE7\xE3o na proje\xE7\xE3o de receitas com chips personalizados de IA para 2027 ap\xF3s desempenho trimestral robusto.",
-          "\u2022 Micron Technology (MU): +6,62% no preg\xE3o, sustentada pela forte demanda corporativa por mem\xF3rias DRAM e HBM essenciais para servidores de alto desempenho.",
-          "\u2022 ASML Holding (ASML): +5,30%, acompanhando a recupera\xE7\xE3o t\xE9cnica no setor europeu e global de m\xE1quinas avan\xE7adas de litografia para fabrica\xE7\xE3o de chips.",
-          "\u2022 Nvidia Corp. (NVDA): avan\xE7o aproximado de +1,6%, refletindo al\xEDvio pontual do mercado ap\xF3s a entrega oficial do relat\xF3rio trimestral atrasado \xE0 SEC.",
-          "## O que esperar da pr\xF3xima semana nos mercados financeiros?",
-          "Com os investidores divididos entre a euforia tecnol\xF3gica e a disciplina imposta pelos juros elevados do Fed, a agenda da pr\xF3xima semana concentra dois testes cruciais para o rumo das bolsas americanas e dos ativos globais, incluindo reflexos no c\xE2mbio e nos \xEDndices da Am\xE9rica Latina e da Europa:",
-          "\u2022 Balan\xE7o da Micron (17 de dezembro): O mercado aguardar\xE1 os n\xFAmeros trimestrais da fabricante de mem\xF3rias na quinta-feira para confirmar se a escassez de oferta em mem\xF3rias HBM segue garantindo poder de precifica\xE7\xE3o e expans\xE3o de receita em 2027.",
-          "\u2022 Dados de infla\xE7\xE3o (PPI) nos EUA: Novos indicadores de pre\xE7os ao produtor definir\xE3o se a press\xE3o inflacion\xE1ria continua restringindo o espa\xE7o para cortes de juros pelo Federal Reserve, fator determinante para o apetite a risco no setor de tecnologia.",
-          "Para leitores e investidores que acompanham mercados internacionais, a li\xE7\xE3o da semana \xE9 objetiva: o ciclo de investimentos em intelig\xEAncia artificial segue estruturalmente s\xF3lido, mas passa por uma transi\xE7\xE3o importante em que governan\xE7a regulat\xF3ria, conformidade geopol\xEDtica e gera\xE7\xE3o efetiva de caixa pesam tanto quanto a inova\xE7\xE3o tecnol\xF3gica. Aviso editorial: este conte\xFAdo possui car\xE1ter estritamente informativo e anal\xEDtico, sem constituir recomenda\xE7\xE3o de compra, venda ou aloca\xE7\xE3o de ativos financeiros."
+          "O principal \xEDndice da bolsa de valores brasileira (B3) iniciou a semana sob press\xE3o vendedora. Nos primeiros neg\xF3cios desta segunda-feira (14), o Ibovespa recuava cerca de 0,18%, operando aos 164.877 pontos e perdendo o suporte dos 165 mil pontos registrado no fechamento anterior.",
+          "O movimento reflete a elevada depend\xEAncia da carteira te\xF3rica do \xEDndice em rela\xE7\xE3o \xE0s empresas exportadoras de commodities met\xE1licas e energ\xE9ticas, que concentram o maior peso nas negocia\xE7\xF5es da B3.",
+          "## Queda do min\xE9rio de ferro na China derruba Vale e sider\xFArgicas",
+          "O principal vetor de baixa do preg\xE3o vem da \xC1sia. Os contratos futuros do min\xE9rio de ferro recuaram pelo terceiro preg\xE3o consecutivo nesta segunda-feira, pressionados pela fraca demanda por a\xE7o no setor de constru\xE7\xE3o civil chin\xEAs e pelo in\xEDcio do per\xEDodo sazonal de manuten\xE7\xE3o anual dos altos-fornos nas usinas sider\xFArgicas do pa\xEDs.",
+          "Na Bolsa de Commodities de Dalian (DCE), na China, o contrato mais negociado de min\xE9rio de ferro fechou em queda de 3,05%, cotado a 619 iuanes (cerca de US$ 92,65 por tonelada). J\xE1 na Bolsa de Cingapura, a refer\xEAncia da commodity recuou 2,24%, atingindo US$ 85,55 por tonelada \u2014 o menor patamar desde novembro de 2022.",
+          "## Impacto direto nas a\xE7\xF5es da B3 nesta segunda-feira (14/12)",
+          "Com a commodity em baixa no exterior, os pap\xE9is das mineradoras e sider\xFArgicas lideraram a ponta negativa do Ibovespa logo na abertura:",
+          "| Empresa | Ticker | Cota\xE7\xE3o (Manh\xE3) | Varia\xE7\xE3o no Preg\xE3o | Motivo da Oscila\xE7\xE3o |\n| --- | --- | --- | --- | --- |\n| Vale | VALE3 | R$ 56,99 | -1,72% | Recuo de mais de 3% do min\xE9rio de ferro em Dalian |\n| CSN | CSNA3 | R$ 2,73 | -3,53% | Desacelera\xE7\xE3o da demanda sider\xFArgica na China |\n| Usiminas | USIM5 | R$ 4,46 | -1,33% | Press\xE3o sobre pre\xE7os do a\xE7o e insumos met\xE1licos |\n| Ibovespa | IBOV | 164.877 pts | -0,18% | Peso negativo das blue chips de minera\xE7\xE3o |",
+          "## Press\xE3o do setor petrol\xEDfero e cautela macroecon\xF4mica",
+          "Al\xE9m do recuo do min\xE9rio de ferro, o Ibovespa ainda absorve os reflexos das perdas recentes registradas no setor petrol\xEDfero. As cota\xE7\xF5es internacionais do petr\xF3leo seguem sem dire\xE7\xE3o \xFAnica nas \xFAltimas sess\xF5es, divididas entre as tens\xF5es geopol\xEDticas no Oriente M\xE9dio e as proje\xE7\xF5es de aumento na oferta global da commodity para 2027, o que limita o apetite por a\xE7\xF5es como Petrobras (PETR4) e Prio (PRIO3).",
+          "No ambiente dom\xE9stico, os investidores mant\xEAm no radar a tramita\xE7\xE3o das medidas de ajuste fiscal no Congresso Nacional \u2014 incluindo o segundo turno da PEC que limita o crescimento real das despesas p\xFAblicas \u2014 e o acompanhamento dos indicadores de atividade econ\xF4mica e infla\xE7\xE3o antes do recesso de fim de ano.",
+          "## O que o investidor deve acompanhar na semana",
+          "Para as pr\xF3ximas sess\xF5es, a dire\xE7\xE3o do Ibovespa depender\xE1 de tr\xEAs fatores centrais:",
+          "\u2022 Estabiliza\xE7\xE3o das commodities na China: eventuais sinaliza\xE7\xF5es de novos est\xEDmulos econ\xF4micos por Pequim que possam frear a queda do min\xE9rio de ferro abaixo de US$ 90 por tonelada.",
+          "\u2022 Fluxo de capital estrangeiro: com o d\xF3lar negociado na faixa de R$ 5,75 e os juros nos Estados Unidos mantidos em patamar restritivo pelo Federal Reserve, a entrada de recursos externos na B3 segue seletiva.",
+          "\u2022 Andamento da agenda fiscal em Bras\xEDlia: a vota\xE7\xE3o final das propostas de conten\xE7\xE3o de gastos antes do encerramento do ano legislativo.",
+          "## Nota editorial",
+          "Este artigo tem car\xE1ter estritamente jornal\xEDstico e informativo, elaborado pela equipe do DinhEuro com base em dados p\xFAblicos da B3 e das bolsas internacionais de commodities. N\xE3o constitui recomenda\xE7\xE3o de investimento."
         ]
       },
       en: {
-        tag: "Global Markets & Technology",
-        title: "AI and Semiconductor Volatility Dominates Wall Street; Nasdaq Gains 1.1%",
-        summary: "Volatility across artificial intelligence and semiconductor stocks defined the week on Wall Street. Following sharp selling pressure tied to Nvidia\u2019s delayed quarterly filing, export-control penalty warnings, and data-center delivery pauses, chipmakers rallied on Friday (December 11) with gains above 6% for Broadcom and Micron, lifting the Nasdaq Composite by 1.1%.",
-        dateAuthor: "Dec 13, 2026 \u2022 DinhEuro Editorial",
-        source: "U.S. Securities and Exchange Commission (SEC), Broadcom and Nvidia corporate filings, Federal Reserve, and Nasdaq close",
-        readingTime: "6 min",
+        tag: "Markets & Brazilian Equities",
+        title: "Ibovespa Trades Lower Below 165,000 Points Pressured by Vale and Iron Ore",
+        seoTitle: "Ibovespa Drops Below 165,000 Points on Vale and Iron Ore Decline",
+        summary: "Brazil\u2019s benchmark Ibovespa trades lower this Monday (December 14), slipping below the psychological 165,000-point mark. Weakness across S\xE3o Paulo equities reflects sharp declines in Vale (VALE3) and steelmakers following a third straight drop in Chinese iron ore futures, alongside caution over oil producers and domestic fiscal policy.",
+        seoDescription: "Ibovespa trades lower below 165,000 points on Monday (Dec 14), pressured by Vale losses, falling iron ore futures in China, and oil-sector caution.",
+        dateAuthor: "Dec 14, 2026 \u2022 DinhEuro Editorial",
+        source: "B3 Exchange, Dalian Commodity Exchange (DCE), Singapore Exchange (SGX), National Congress of Brazil, and Federal Reserve",
+        readingTime: "5 min",
         keywords: [
-          "ai semiconductor volatility wall street 2026",
-          "nasdaq gains 1 1 percent 23587 points",
-          "broadcom avgo 8 72 micron mu 6 62",
-          "nvidia 10 q delay sec export control taiwan",
-          "micron earnings december 17 us ppi federal reserve"
+          "ibovespa below 165000 points",
+          "vale vale3 iron ore dalian singapore",
+          "csna3 usim5 brazilian steelmakers b3",
+          "petrobras petr4 prio3 oil sector",
+          "brazil fiscal adjustment usd brl 5 75"
         ],
         imageAlt: "",
         fullContent: [
-          "U.S. equity markets closed one of the most turbulent weeks of December 2026 caught between profit-taking, regulatory headwinds, and resilient demand for compute infrastructure. Technology shares swung sharply across sessions as global investors digested operational and compliance hurdles at leading American chipmakers.",
-          "By Friday\u2019s close (December 11), however, institutional risk appetite returned forcefully to semiconductor hardware. The rebound carried the Nasdaq Composite 1.09% higher to 23,587.96 points. Gains were anchored by sharp advances in Broadcom (+8.72%) and Micron Technology (+6.62%), while Nvidia reversed part of its weekly decline to finish roughly 1.6% higher.",
-          "## What Triggered the Weekly Sell-Off in AI and Chip Stocks?",
-          "The selling wave that weighed on Wall Street between Monday and Thursday centered on regulatory developments surrounding Nvidia (NVDA), the global bellwether for artificial intelligence hardware. The company filed its quarterly Form 10-Q report late with the U.S. Securities and Exchange Commission (SEC) after using the regulatory extension window to complete internal compliance reviews.",
-          "\u2022 Nvidia export-control penalty risk: In its filing with the U.S. securities regulator, Nvidia acknowledged that its internal disclosure controls remain ineffective and warned investors of material risk from potential fines and penalties from the U.S. government. An active inquiry is examining shipments of restricted processors to an unidentified customer in Taiwan, raising scrutiny over adherence to U.S. semiconductor export regulations.",
-          "\u2022 Logistics pauses and data-center buildout delays: Alongside accounting and compliance disclosures, investors reacted to temporary disruptions across server supply chains. To ensure compliance with Washington\u2019s licensing rules, shipments of AI-accelerator servers bound for strategic Southeast Asian hubs\u2014including Singapore, Malaysia, Thailand, and Indonesia\u2014faced preventive pauses and customs inspections that may run up to eight weeks.",
-          "In practical terms, these temporary holds slow the activation schedule of newly built regional data centers as U.S. authorities audit end-user access to high-performance computing capacity. Combined with the Federal Reserve\u2019s recent policy tightening, which lifted the benchmark U.S. rate to 4.25% per year amid sticky inflation, the backdrop intensified Wall Street\u2019s debate over payback horizons on multi-billion-dollar AI capital spending.",
-          "## Friday\u2019s Recovery Rally: Why Broadcom and Micron Jumped Over 6%",
-          "Even though the Nasdaq still finished the week down 2.48%, Friday\u2019s session signaled that institutional capital remains committed to companies demonstrating contracted order backlogs and durable infrastructure margins. Broadcom (AVGO) led the market after reporting quarterly results above consensus and raising its fiscal 2027 outlook for custom AI accelerators (ASICs), following US$ 22.3 billion in fourth-quarter segment revenue. Optimism spread quickly to high-bandwidth memory (HBM) and lithography equipment suppliers.",
-          "\u2022 Broadcom Inc. (AVGO): +8.72% on Friday after lifting its 2027 AI custom-chip revenue forecast on the back of strong quarterly execution.",
-          "\u2022 Micron Technology (MU): +6.62%, backed by robust enterprise demand for DRAM and HBM chips used across high-density AI servers.",
-          "\u2022 ASML Holding (ASML): +5.30%, reflecting a technical rebound across advanced semiconductor lithography toolmakers.",
-          "\u2022 Nvidia Corp. (NVDA): roughly +1.6%, capturing modest market relief once the delayed quarterly Form 10-Q was formally submitted to the SEC.",
-          "## What Markets Are Watching in the Week Ahead",
-          "With investors balancing long-term AI adoption against higher-for-longer Federal Reserve rates, next week\u2019s calendar brings two pivotal catalysts for U.S. tech valuations, global currency pairs, and cross-border equity flows:",
-          "\u2022 Micron quarterly earnings (December 17): Thursday\u2019s release will test whether tight HBM supply continues to support pricing power and revenue expansion heading into 2027.",
-          "\u2022 U.S. Producer Price Index (PPI): Upcoming wholesale inflation figures will shape expectations over whether persistent price pressures constrain future Fed easing, a key variable for long-duration technology stocks.",
-          "For global market participants, the week\u2019s takeaway is clear: the structural buildout of AI infrastructure remains intact, yet regulatory governance, geopolitical compliance, and verified cash-flow generation now carry equal weight alongside hardware innovation. Editorial notice: this analysis is strictly informational and educational and does not constitute investment advice or an asset recommendation."
+          "Brazil\u2019s main equity benchmark (B3) opened the week under selling pressure. In early Monday trading (December 14), the Ibovespa fell roughly 0.18%, trading at 164,877 points and losing the 165,000-point support level recorded at the previous session\u2019s close.",
+          "The move reflects the heavy concentration of the index\u2019s theoretical portfolio in metallic and energy commodity exporters, which account for the largest share of daily trading volume on the B3.",
+          "## Iron Ore Slide in China Drags Down Vale and Steelmakers",
+          "The main downward catalyst comes from Asia. Iron ore futures fell for a third consecutive session on Monday, weighed down by subdued steel demand across China\u2019s construction sector and the start of the seasonal annual maintenance period for blast furnaces at Chinese steel mills.",
+          "On China\u2019s Dalian Commodity Exchange (DCE), the most-traded iron ore contract closed down 3.05% at 619 yuan (roughly US$ 92.65 per metric ton). Meanwhile, on the Singapore Exchange, the benchmark contract declined 2.24% to US$ 85.55 per metric ton\u2014its lowest level since November 2022.",
+          "## Direct Impact on B3 Equities This Monday (Dec 14)",
+          "With the raw material trading lower overseas, mining and steelmaking shares led losses on the Ibovespa right from the opening bell:",
+          "| Company | Ticker | Morning Quote | Session Change | Primary Driver |\n| --- | --- | --- | --- | --- |\n| Vale | VALE3 | R$ 56.99 | -1.72% | Drop of over 3% in Dalian iron ore futures |\n| CSN | CSNA3 | R$ 2.73 | -3.53% | Slowing steel demand across China |\n| Usiminas | USIM5 | R$ 4.46 | -1.33% | Pressure on steel prices and metallic inputs |\n| Ibovespa | IBOV | 164,877 pts | -0.18% | Negative index weight from mining blue chips |",
+          "## Oil-Sector Pressure and Macroeconomic Caution",
+          "Beyond lower iron ore prices, the Ibovespa continues to absorb recent losses across oil producers. International crude oil benchmarks remain directionless in recent sessions, caught between geopolitical tensions in the Middle East and projections of rising global supply in 2027, curbing investor appetite for shares such as Petrobras (PETR4) and Prio (PRIO3).",
+          "On the domestic front, market participants keep close watch on legislative progress for fiscal adjustment measures in the National Congress\u2014including the second-round vote on the constitutional amendment (PEC) capping real public spending growth\u2014alongside economic activity and inflation releases ahead of the year-end parliamentary recess.",
+          "## What Investors Should Watch This Week",
+          "Over the coming sessions, the Ibovespa\u2019s trajectory will hinge on three central factors:",
+          "\u2022 Stabilization of commodities in China: any signals of fresh economic stimulus from Beijing capable of halting iron ore\u2019s slide below US$ 90 per metric ton.",
+          "\u2022 Foreign capital inflows: with the U.S. dollar trading around R$ 5.75 and U.S. interest rates held in restrictive territory by the Federal Reserve, international inflows into the B3 remain highly selective.",
+          "\u2022 Progress on Bras\xEDlia\u2019s fiscal agenda: the final floor votes on expenditure-containment proposals before the legislative calendar closes for the year.",
+          "## Editorial Note",
+          "This article is strictly journalistic and informational in scope, prepared by the DinhEuro team using public B3 and international commodity exchange records. It does not constitute investment advice or a recommendation."
         ]
       },
       es: {
-        tag: "Mercados Globales y Tecnolog\xEDa",
-        title: "La volatilidad en inteligencia artificial y semiconductores domina Wall Street; el Nasdaq sube un 1,1%",
-        summary: "La volatilidad en el sector de inteligencia artificial y semiconductores marc\xF3 la semana en Wall Street. Tras la fuerte presi\xF3n provocada por el retraso del informe trimestral de Nvidia, alertas de sanciones por controles de exportaci\xF3n y pausas en entregas a centros de datos, el sector reaccion\xF3 el viernes (11) con alzas superiores al 6% en Broadcom y Micron, impulsando al Nasdaq un 1,1%.",
-        dateAuthor: "13/12/2026 \u2022 Redacci\xF3n DinhEuro",
-        source: "Comisi\xF3n de Bolsa y Valores de EE. UU. (SEC), reportes financieros de Broadcom y Nvidia, Reserva Federal y cierre del Nasdaq",
-        readingTime: "6 min",
+        tag: "Mercados y Bolsa Brasile\xF1a",
+        title: "El Ibovespa opera a la baja bajo los 165 mil puntos presionado por Vale y el mineral de hierro",
+        seoTitle: "El Ibovespa cae bajo los 165 mil puntos por Vale y mineral de hierro",
+        summary: "El Ibovespa opera con p\xE9rdidas este lunes (14), por debajo del umbral psicol\xF3gico de los 165 mil puntos. El desempe\xF1o negativo refleja la ca\xEDda de Vale (VALE3) y las sider\xFArgicas tras el tercer retroceso seguido del mineral de hierro en China, junto con la cautela sobre el sector petrolero y el escenario fiscal interno.",
+        seoDescription: "El Ibovespa opera a la baja bajo los 165 mil puntos este lunes (14), presionado por el retroceso de Vale, la ca\xEDda del mineral de hierro en China y el sector petrolero.",
+        dateAuthor: "14/12/2026 \u2022 Redacci\xF3n DinhEuro",
+        source: "B3 (Bolsa de Brasil), Bolsa de Materias Primas de Dalian (DCE), Bolsa de Singapur (SGX), Congreso Nacional y Reserva Federal",
+        readingTime: "5 min",
         keywords: [
-          "volatilidad ia semiconductores wall street 2026",
-          "nasdaq sube 1 1 por ciento 23587 puntos",
-          "broadcom avgo 8 72 micron mu 6 62",
-          "nvidia 10 q sec controles exportacion taiwan",
-          "resultados micron 17 diciembre ppi reserva federal"
+          "ibovespa cae bajo 165 mil puntos",
+          "vale vale3 mineral de hierro dalian singapur",
+          "csna3 usim5 siderurgicas b3",
+          "petrobras petr4 prio3 petroleo",
+          "ajuste fiscal brasil dolar 5 75"
         ],
         imageAlt: "",
         fullContent: [
-          "El mercado financiero estadounidense cerr\xF3 una de las semanas m\xE1s turbulentas de diciembre de 2026 bajo una intensa disputa entre la toma de ganancias, riesgos regulatorios y la solidez de la demanda de infraestructura digital. Las acciones tecnol\xF3gicas registraron oscilaciones pronunciadas a lo largo de las ruedas, reflejando la cautela de los inversores internacionales frente a tropiezos operativos y regulatorios en los principales fabricantes de chips de Estados Unidos.",
-          "Al cierre del viernes (11), sin embargo, el apetito por el riesgo regres\xF3 con fuerza al segmento de hardware. El movimiento de recuperaci\xF3n llev\xF3 al \xEDndice Nasdaq Composite a avanzar un 1,09%, cerrando en 23.587,96 puntos. El repunte estuvo respaldado por las subas de Broadcom (+8,72%) y Micron Technology (+6,62%), mientras Nvidia revirti\xF3 p\xE9rdidas previas y anot\xF3 una mejora cercana al 1,6%.",
-          "## \xBFQu\xE9 provoc\xF3 la ca\xEDda semanal de las acciones de IA y semiconductores?",
-          "La ola vendedora que domin\xF3 Wall Street entre lunes y jueves tuvo como principal catalizador las novedades regulatorias en torno a Nvidia (NVDA), principal term\xF3metro global de la cadena de inteligencia artificial. La compa\xF1\xEDa present\xF3 con retraso su informe trimestral oficial (Formulario 10-Q) ante la Securities and Exchange Commission (SEC), tras utilizar el plazo reglamentario adicional para concluir revisiones internas de cumplimiento.",
-          "\u2022 Riesgo de multas y controles de exportaci\xF3n en Nvidia: En el documento financiero enviado al regulador estadounidense, el fabricante reconoci\xF3 que sus controles internos de divulgaci\xF3n siguen siendo ineficaces y advirti\xF3 al mercado sobre la posibilidad real de enfrentar multas y sanciones relevantes por parte del gobierno de Estados Unidos. La investigaci\xF3n en curso analiza el env\xEDo de procesadores sujetos a restricciones comerciales hacia un cliente no identificado en Taiw\xE1n, reavivando dudas sobre el cumplimiento estricto de las normas de exportaci\xF3n tecnol\xF3gica.",
-          "\u2022 Pausas log\xEDsticas e impacto en la construcci\xF3n de centros de datos: M\xE1s all\xE1 del frente contable y regulatorio, los inversores reaccionaron a la desaceleraci\xF3n temporal en la cadena de suministro de servidores. Para garantizar el cumplimiento de las directrices de licenciamiento impuestas por Washington, embarques de servidores equipados con aceleradores de IA sufrieron suspensiones preventivas hacia mercados estrat\xE9gicos del Sudeste Asi\xE1tico \u2014entre ellos Singapur, Malasia, Tailandia e Indonesia\u2014, adem\xE1s de revisiones aduaneras que pueden extenderse hasta ocho semanas.",
-          "En la pr\xE1ctica, el freno temporal altera el cronograma de activaci\xF3n de nuevos centros de datos reci\xE9n construidos en esas regiones, ya que las autoridades de EE. UU. buscan auditar qui\xE9n tendr\xE1 acceso final a dicha capacidad computacional. Sumado al reciente endurecimiento monetario de la Reserva Federal (Fed), que llev\xF3 la tasa b\xE1sica al 4,25% anual ante una inflaci\xF3n persistente, el escenario ampli\xF3 el debate en Wall Street sobre los plazos de retorno financiero de las inversiones multimillonarias en IA.",
-          "## Rebote de recuperaci\xF3n: \xBFpor qu\xE9 Broadcom y Micron subieron m\xE1s de un 6%?",
-          "Pese a que el Nasdaq acumul\xF3 una ca\xEDda semanal del 2,48%, la jornada del viernes confirm\xF3 que el capital institucional sigue priorizando empresas con cartera de pedidos contratada y m\xE1rgenes s\xF3lidos en infraestructura de procesamiento. El gran protagonista fue Broadcom (AVGO), que report\xF3 cifras trimestrales superiores a lo previsto y elev\xF3 su proyecci\xF3n de ingresos vinculados a chips personalizados de inteligencia artificial (ASIC) para el ejercicio fiscal 2027, tras facturar US$ 22.300 millones en el segmento durante el cuarto trimestre. El impulso se traslad\xF3 a proveedores de memorias de alto ancho de banda (HBM) y equipos de litograf\xEDa.",
-          "\u2022 Broadcom Inc. (AVGO): +8,72% el viernes, impulsada por la mejora en su previsi\xF3n de ingresos por chips personalizados de IA para 2027.",
-          "\u2022 Micron Technology (MU): +6,62%, respaldada por la firme demanda corporativa de memorias DRAM y HBM para servidores de alto rendimiento.",
-          "\u2022 ASML Holding (ASML): +5,30%, acompa\xF1ando el rebote t\xE9cnico en el sector de maquinaria avanzada de litograf\xEDa para semiconductores.",
-          "\u2022 Nvidia Corp. (NVDA): alza aproximada del +1,6%, reflejando alivio moderado tras la presentaci\xF3n formal del informe trimestral ante la SEC.",
-          "## Qu\xE9 observar la pr\xF3xima semana en los mercados",
-          "Con los operadores divididos entre el potencial de la computaci\xF3n avanzada y la disciplina impuesta por las tasas altas de la Reserva Federal, la agenda pr\xF3xima concentra dos referencias clave para la renta variable estadounidense y el apetito global por activos de riesgo:",
-          "\u2022 Resultados de Micron (17 de diciembre): El jueves, los inversores evaluar\xE1n si la escasez de oferta en memorias HBM sigue sosteniendo el poder de fijaci\xF3n de precios y el crecimiento de ingresos hacia 2027.",
-          "\u2022 Datos de inflaci\xF3n al productor (PPI) en EE. UU.: Las nuevas cifras mayoristas ayudar\xE1n a medir si las presiones de precios contin\xFAan limitando el margen de la Fed para flexibilizar su pol\xEDtica monetaria.",
-          "Para los participantes de mercados internacionales, la semana deja una conclusi\xF3n n\xEDtida: el ciclo de inversi\xF3n en inteligencia artificial mantiene bases estructurales firmes, pero atraviesa una etapa en la que la gobernanza regulatoria, el cumplimiento geopol\xEDtico y la generaci\xF3n de caja pesan tanto como la innovaci\xF3n tecnol\xF3gica. Aviso editorial: este an\xE1lisis tiene car\xE1cter estrictamente informativo y educativo, sin constituir recomendaci\xF3n de inversi\xF3n ni oferta de activos financieros."
+          "El principal \xEDndice de la bolsa de valores brasile\xF1a (B3) inici\xF3 la semana bajo presi\xF3n vendedora. En las primeras operaciones de este lunes (14), el Ibovespa retroced\xEDa cerca de 0,18%, ubic\xE1ndose en los 164.877 puntos y perdiendo el soporte de los 165 mil puntos registrado en el cierre anterior.",
+          "El movimiento refleja la elevada dependencia de la cartera te\xF3rica del \xEDndice respecto de las empresas exportadoras de materias primas met\xE1licas y energ\xE9ticas, que concentran el mayor peso en las negociaciones de la B3.",
+          "## La ca\xEDda del mineral de hierro en China derrumba a Vale y sider\xFArgicas",
+          "El principal vector bajista de la jornada proviene de Asia. Los contratos futuros del mineral de hierro retrocedieron por tercera sesi\xF3n consecutiva este lunes, presionados por la d\xE9bil demanda de acero en la construcci\xF3n civil china y por el inicio del per\xEDodo estacional de mantenimiento anual de altos hornos en las sider\xFArgicas del pa\xEDs.",
+          "En la Bolsa de Materias Primas de Dalian (DCE), en China, el contrato m\xE1s negociado de mineral de hierro cerr\xF3 con una baja del 3,05%, cotizado en 619 yuanes (unos US$ 92,65 por tonelada). En tanto, en la Bolsa de Singapur, la referencia cay\xF3 un 2,24%, alcanzando US$ 85,55 por tonelada \u2014su menor nivel desde noviembre de 2022\u2014.",
+          "## Impacto directo en las acciones de la B3 este lunes (14/12)",
+          "Con la materia prima a la baja en el exterior, los papeles de las mineras y sider\xFArgicas lideraron las p\xE9rdidas del Ibovespa desde la apertura:",
+          "| Empresa | Ticker | Cotizaci\xF3n (Ma\xF1ana) | Variaci\xF3n en la Sesi\xF3n | Motivo de la Oscilaci\xF3n |\n| --- | --- | --- | --- | --- |\n| Vale | VALE3 | R$ 56,99 | -1,72% | Retroceso superior al 3% del mineral de hierro en Dalian |\n| CSN | CSNA3 | R$ 2,73 | -3,53% | Desaceleraci\xF3n de la demanda sider\xFArgica en China |\n| Usiminas | USIM5 | R$ 4,46 | -1,33% | Presi\xF3n sobre precios del acero e insumos met\xE1licos |\n| Ibovespa | IBOV | 164.877 pts | -0,18% | Peso negativo de las grandes mineras del \xEDndice |",
+          "## Presi\xF3n del sector petrolero y cautela macroecon\xF3mica",
+          "Adem\xE1s del descenso del mineral de hierro, el Ibovespa sigue absorbiendo los efectos de las p\xE9rdidas recientes en el sector petrolero. Las cotizaciones internacionales del crudo contin\xFAan sin una direcci\xF3n definida en las \xFAltimas sesiones, divididas entre las tensiones geopol\xEDticas en Medio Oriente y las proyecciones de mayor oferta global para 2027, lo que limita el apetito por acciones como Petrobras (PETR4) y Prio (PRIO3).",
+          "En el frente interno, los inversores mantienen en el radar el tr\xE1mite de las medidas de ajuste fiscal en el Congreso Nacional \u2014incluida la segunda vuelta de la enmienda constitucional (PEC) que limita el crecimiento real del gasto p\xFAblico\u2014 junto con el seguimiento de los indicadores de actividad econ\xF3mica e inflaci\xF3n antes del receso de fin de a\xF1o.",
+          "## Qu\xE9 debe seguir el inversor durante la semana",
+          "Para las pr\xF3ximas sesiones, la direcci\xF3n del Ibovespa depender\xE1 de tres factores centrales:",
+          "\u2022 Estabilizaci\xF3n de las materias primas en China: eventuales se\xF1ales de nuevos est\xEDmulos econ\xF3micos desde Pek\xEDn que logren frenar la ca\xEDda del mineral de hierro por debajo de US$ 90 por tonelada.",
+          "\u2022 Flujo de capital extranjero: con el d\xF3lar negociado en la franja de R$ 5,75 y las tasas de inter\xE9s en Estados Unidos mantenidas en nivel restrictivo por la Reserva Federal, el ingreso de recursos externos en la B3 sigue siendo selectivo.",
+          "\u2022 Avance de la agenda fiscal en Brasilia: la votaci\xF3n final de las propuestas de contenci\xF3n del gasto antes del cierre del a\xF1o legislativo.",
+          "## Nota editorial",
+          "Este art\xEDculo tiene car\xE1cter estrictamente period\xEDstico e informativo, elaborado por el equipo de DinhEuro con base en datos p\xFAblicos de la B3 y de las bolsas internacionales de materias primas. No constituye recomendaci\xF3n de inversi\xF3n."
         ]
       }
     }
@@ -56659,33 +56671,25 @@ async function generateDailyEditorialBatch(targetDate = getSaoPauloIsoDate(), op
   const runGeneration = async () => {
     const freshStore = readEditorialStore(storePath);
     const generator = options?.generatorFn || fetchRealDailyArticlesWithSearch;
-    try {
-      const rawArticles = await generator(targetDate);
-      const existingSlugs = getAllExistingSlugs(freshStore.items);
-      const generatedItems = rawArticles.slice(0, 3).map((entry) => buildItemFromRawGenerated(entry, targetDate, existingSlugs));
-      if (generatedItems.length === 0) {
-        return {
-          generatedCount: 0,
-          state: freshStore,
-          skippedReason: "empty_batch"
-        };
-      }
-      const nextState = {
-        lastGeneratedDate: targetDate,
-        items: [...generatedItems, ...freshStore.items]
-      };
-      writeEditorialStore(nextState, storePath);
-      return {
-        generatedCount: generatedItems.length,
-        state: nextState
-      };
-    } catch {
+    const rawArticles = await generator(targetDate);
+    const existingSlugs = getAllExistingSlugs(freshStore.items);
+    const generatedItems = rawArticles.slice(0, 3).map((entry) => buildItemFromRawGenerated(entry, targetDate, existingSlugs));
+    if (generatedItems.length === 0) {
       return {
         generatedCount: 0,
         state: freshStore,
-        skippedReason: "research_unavailable"
+        skippedReason: "empty_batch"
       };
     }
+    const nextState = {
+      lastGeneratedDate: targetDate,
+      items: [...generatedItems, ...freshStore.items]
+    };
+    writeEditorialStore(nextState, storePath);
+    return {
+      generatedCount: generatedItems.length,
+      state: nextState
+    };
   };
   if (dailyGenerationLock) {
     return dailyGenerationLock;
@@ -56696,7 +56700,18 @@ async function generateDailyEditorialBatch(targetDate = getSaoPauloIsoDate(), op
   return dailyGenerationLock;
 }
 async function ensureDailyBatchForToday(storePath = DEFAULT_STORE_PATH) {
-  return readEditorialStore(storePath);
+  const current = readEditorialStore(storePath);
+  const today = getSaoPauloIsoDate();
+  if (process.env.NODE_ENV === "test" || current.lastGeneratedDate === today || current.items.some((item) => item.batchDate === today)) {
+    return current;
+  }
+  try {
+    const result = await generateDailyEditorialBatch(today, { storePath });
+    return result.state;
+  } catch (err) {
+    console.warn("[DinhEuro Reda\xE7\xE3o] Pauta di\xE1ria mantida com o lote local:", err);
+    return current;
+  }
 }
 function createManualEditorialDraft(input, storePath = DEFAULT_STORE_PATH) {
   const store = readEditorialStore(storePath);

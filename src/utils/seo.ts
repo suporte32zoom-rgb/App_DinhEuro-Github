@@ -1085,8 +1085,8 @@ export function syncArticleHeadMetadata(
 
   const loc = article.translations[lang] || article.translations.pt;
   const entry: RouteSeoEntry = {
-    title: `${loc.title} | DinhEuro`,
-    description: loc.summary,
+    title: `${loc.seoTitle || loc.title} | DinhEuro`,
+    description: loc.seoDescription || loc.summary,
     keywords: (loc.keywords && loc.keywords.length > 0 ? loc.keywords : [loc.tag, 'DinhEuro']).join(', '),
   };
 
