@@ -13,6 +13,136 @@ export interface NewsEditorialArticle extends DailyInsightItem {
 
 export const NEWS_EDITORIAL_ARTICLES: NewsEditorialArticle[] = [
   {
+    id: 'mercado-europa-stoxx-600-quinta-queda-libra-minima-2026',
+    isoDate: '2026-12-16',
+    categories: ['Macro & Bancos Centrais', 'Macro & Câmbio', 'Mercados & B3'],
+    translations: {
+      pt: {
+        tag: 'Mercados Internacionais & Europa',
+        title:
+          'Mercado da Europa hoje: STOXX 600 caminha para quinta queda e libra atinge mínima de 20 meses',
+        seoTitle: 'STOXX 600 caminha para quinta queda e libra cai em 20 meses',
+        summary:
+          'As bolsas europeias caminham para sua quinta queda consecutiva nesta quarta-feira (16), com o índice pan-europeu STOXX 600 recuando cerca de 0,6% e operando nas mínimas de quase três semanas. O movimento reflete a desaceleração da atividade econômica na Zona do Euro, dúvidas sobre o retorno dos investimentos em inteligência artificial e a cautela antes das decisões de política monetária, enquanto os títulos curtos avançam e a libra esterlina atinge a mínima em 20 meses após dados de inflação no Reino Unido.',
+        seoDescription:
+          'Bolsas europeias recuam com desaceleração na Zona do Euro e dúvidas sobre IA; títulos curtos avançam ante o BCE e libra atinge mínima de 20 meses.',
+        dateAuthor: '16/12/2026 • Redação DinhEuro',
+        source:
+          'Fechamento parcial do STOXX 600, indicadores de atividade da Zona do Euro, Banco Central Europeu (BCE) e Banco da Inglaterra (BoE)',
+        readingTime: '5 min',
+        keywords: [
+          'stoxx 600 quinta queda europa',
+          'zona do euro atividade dezembro 2026',
+          'titulos curtos bce juros europa',
+          'libra esterlina minima 20 meses boe',
+          'mercados europeus inteligencia artificial',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'Os mercados financeiros da Europa atravessam uma quarta-feira marcada pela aversão ao risco e pela revisão de expectativas macroeconômicas. A combinação de indicadores mais fracos de atividade no bloco europeu e a proximidade das reuniões de política monetária dos principais bancos centrais do continente levou investidores a reduzirem exposição em renda variável e buscarem proteção em títulos públicos de curto prazo.',
+          '## Bolsas europeias caminham para quinta queda consecutiva',
+          'O índice pan-europeu STOXX 600 recua cerca de 0,6% nesta quarta-feira, encaminhando-se para a quinta sessão seguida de perdas e renovando as mínimas de quase três semanas. A pressão vendedora atinge diversos setores de forma ampla, com destaque para empresas de tecnologia e bens industriais.',
+          'Dois fatores principais explicam o recuo nas praças acionárias da região:',
+          '• Revisão sobre inteligência artificial: investidores europeus acompanham o movimento global de maior seletividade com empresas ligadas à IA, questionando o prazo de retorno financeiro dos pesados investimentos em infraestrutura tecnológica.',
+          '• Cautela pré-bancos centrais: o mercado evita assumir riscos antes das decisões de juros na Europa, avaliando o equilíbrio delicado entre estagnação econômica e controle inflacionário.',
+          '## Atividade econômica da Zona do Euro desacelera em dezembro',
+          'No campo macroeconômico, os dados divulgados hoje confirmam que a atividade econômica da Zona do Euro desacelerou em dezembro. O enfraquecimento do ritmo de negócios reforça o diagnóstico de perda de tração na indústria e nos serviços do bloco no encerramento de 2026, pressionando as projeções de crescimento para o início de 2027.',
+          '## Títulos curtos avançam com reavaliação de juros do BCE',
+          'Diante dos sinais de esfriamento da economia europeia, o mercado de renda fixa passou a reprecificar a trajetória futura das taxas de juros na região. Os títulos soberanos de curto prazo avançam (com consequente queda nos seus rendimentos), refletindo a leitura de que o Banco Central Europeu (BCE) terá menos espaço para manter uma postura excessivamente restritiva diante da desaceleração da atividade na Zona do Euro.',
+          '## Libra esterlina atinge mínima de 20 meses após inflação estável no Reino Unido',
+          'No mercado cambial, o destaque negativo fica com a libra esterlina, que atingiu sua menor cotação em 20 meses. A desvalorização da moeda britânica ocorreu após a divulgação de dados mostrando inflação estável no Reino Unido.',
+          'Com os preços dando sinais de acomodação e a economia britânica enfrentando desafios de crescimento, investidores aumentaram as apostas de que o Banco da Inglaterra (BoE) poderá adotar uma postura mais branda na condução dos juros nos próximos meses, reduzindo a atratividade da libra frente a outras moedas globais.',
+          '## Panorama dos mercados na Europa nesta quarta-feira (16/12)',
+          '| Ativo / Indicador | Desempenho Hoje | Principal Vetor do Mercado |\n| --- | --- | --- |\n| Índice STOXX 600 | Queda (~ -0,6%) | Quinta perda seguida; dúvidas sobre retorno em IA e cautela com juros |\n| Atividade na Zona do Euro | Desaceleração | Perda de fôlego econômico em dezembro pressiona ativos de risco |\n| Títulos Curtos Europeus | Alta nos preços | Reavaliação da trajetória de juros do Banco Central Europeu (BCE) |\n| Libra Esterlina | Mínima de 20 meses | Inflação estável no Reino Unido amplia apostas de postura mais branda do BoE |',
+          '## Nota editorial',
+          'Este artigo tem caráter estritamente jornalístico e informativo, elaborado pela equipe do DinhEuro com base em dados públicos das bolsas europeias, indicadores macroeconômicos da Zona do Euro e comunicados de bancos centrais. Não constitui recomendação de investimento.',
+        ],
+      },
+      en: {
+        tag: 'International Markets & Europe',
+        title:
+          'European Markets Today: STOXX 600 Heads for Fifth Straight Drop as Pound Hits 20-Month Low',
+        seoTitle: 'STOXX 600 Eyes Fifth Straight Loss as Pound Hits 20-Month Low',
+        summary:
+          'European equities are heading for a fifth straight loss this Wednesday (December 16), with the pan-European STOXX 600 down roughly 0.6% near three-week lows. The pullback reflects slowing Eurozone business activity, doubts over returns on AI investments, and caution ahead of central bank rate decisions, while short-dated bonds advance and sterling hits a 20-month low after UK inflation data.',
+        seoDescription:
+          'European equities slide on Eurozone slowdown and AI return concerns, short-dated sovereign bonds rally ahead of the ECB, and sterling hits a 20-month low.',
+        dateAuthor: 'Dec 16, 2026 • DinhEuro Editorial',
+        source:
+          'Pan-European STOXX 600 trading, Eurozone activity data, European Central Bank (ECB), and Bank of England (BoE)',
+        readingTime: '5 min',
+        keywords: [
+          'stoxx 600 fifth straight decline',
+          'eurozone economic slowdown december 2026',
+          'short dated european bonds ecb',
+          'british pound 20 month low boe',
+          'european markets ai caution',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'European financial markets are navigating a Wednesday session defined by risk aversion and macroeconomic repricing. A combination of softer regional activity indicators and approaching central bank policy meetings across Europe prompted investors to trim equity exposure and rotate into short-dated sovereign bonds.',
+          '## European Equities Head for Fifth Consecutive Loss',
+          'The pan-European STOXX 600 is sliding roughly 0.6% on Wednesday, tracking toward a fifth straight session of declines and testing nearly three-week lows. Selling pressure spans multiple sectors broadly, with notable weakness in technology firms and industrial capital goods.',
+          'Two primary factors explain the pullback across European exchanges:',
+          '• AI investment reassessment: European investors are mirroring global selectivity toward artificial intelligence names, questioning the payback horizon on heavy capital expenditure in computing infrastructure.',
+          '• Pre-central bank caution: market participants are avoiding directional risk ahead of European interest-rate decisions, weighing the delicate balance between sluggish growth and inflation control.',
+          '## Eurozone Economic Activity Slows in December',
+          'On the macroeconomic front, data released today confirmed that Eurozone economic activity slowed in December. Softer business momentum reinforces evidence of waning traction across manufacturing and services as 2026 draws to a close, weighing on early-2027 growth projections.',
+          '## Short-Dated Bonds Rally as Markets Reprice ECB Path',
+          'Faced with signs of a cooling European economy, fixed-income desks have repriced the forward interest-rate trajectory across the currency bloc. Short-dated sovereign bonds are advancing—pushing yields lower—on expectations that the European Central Bank (ECB) will have less room to maintain overly restrictive rates amid slower Eurozone activity.',
+          '## Pound Sterling Hits 20-Month Low After Steady UK Inflation',
+          'In foreign exchange markets, the British pound stood out to the downside, sliding to its weakest level in 20 months. The drop in sterling followed fresh data showing headline inflation holding steady in the United Kingdom.',
+          'With consumer price pressures showing signs of stabilizing while the UK economy confronts growth headwinds, traders increased bets that the Bank of England (BoE) could adopt a softer monetary policy stance in the months ahead, diminishing sterling’s yield appeal against major global currencies.',
+          '## European Market Snapshot This Wednesday (Dec 16)',
+          '| Asset / Indicator | Performance Today | Primary Market Driver |\n| --- | --- | --- |\n| STOXX 600 Index | Down (~ -0.6%) | Fifth straight loss; AI return doubts and interest-rate caution |\n| Eurozone Activity | Slowing | Cooling December momentum weighs on European risk assets |\n| Short-Dated European Bonds | Prices higher | Repricing of European Central Bank (ECB) policy trajectory |\n| Pound Sterling | 20-month low | Steady UK inflation fuels bets on softer Bank of England stance |',
+          '## Editorial Note',
+          'This article is strictly journalistic and informational in scope, prepared by the DinhEuro team from public European equity pricing, Eurozone macroeconomic indicators, and central bank disclosures. It does not constitute investment advice or a recommendation.',
+        ],
+      },
+      es: {
+        tag: 'Mercados Internacionales y Europa',
+        title:
+          'Mercados de Europa hoy: el STOXX 600 se encamina a su quinta caída y la libra toca mínimos de 20 meses',
+        seoTitle: 'STOXX 600 suma cinco caídas y la libra toca mínimo de 20 meses',
+        summary:
+          'Las bolsas europeas se encaminan a su quinta caída consecutiva este miércoles (16), con el índice paneuropeo STOXX 600 retrocediendo cerca de un 0,6% en mínimos de casi tres semanas. El movimiento refleja la desaceleración económica de la Eurozona, dudas sobre el retorno de la inversión en IA y cautela ante los bancos centrales, mientras suben los bonos cortos y la libra esterlina cae a mínimos de 20 meses tras datos de inflación en Reino Unido.',
+        seoDescription:
+          'Las bolsas europeas retroceden por desaceleración de la Eurozona y cautela en IA; bonos cortos suben ante el BCE y la libra esterlina cae a mínimos de 20 meses.',
+        dateAuthor: '16/12/2026 • Redacción DinhEuro',
+        source:
+          'Cotización del índice STOXX 600, datos de actividad de la Eurozona, Banco Central Europeo (BCE) y Banco de Inglaterra (BoE)',
+        readingTime: '5 min',
+        keywords: [
+          'stoxx 600 quinta caida europa',
+          'eurozona desaceleracion diciembre 2026',
+          'bonos cortos europeos bce',
+          'libra esterlina minimo 20 meses boe',
+          'mercados europeos inteligencia artificial',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'Los mercados financieros de Europa atraviesan un miércoles marcado por la aversión al riesgo y el reajuste de expectativas macroeconómicas. La combinación de indicadores más débiles de actividad en el bloque europeo y la cercanía de las reuniones monetarias de los principales bancos centrales llevó a los inversores a reducir exposición en renta variable y buscar resguardo en deuda soberana de corto plazo.',
+          '## Las bolsas europeas se encaminan a su quinta caída consecutiva',
+          'El índice paneuropeo STOXX 600 retrocede cerca de un 0,6% este miércoles, perfilándose hacia su quinta jornada seguida en rojo y renovando mínimos de casi tres semanas. La presión vendedora alcanza de forma amplia a múltiples sectores, con descensos destacados en tecnología y bienes industriales.',
+          'Dos factores centrales explican el retroceso bursátil en la región:',
+          '• Revisión sobre inteligencia artificial: los inversores europeos siguen la mayor selectividad global hacia empresas vinculadas a la IA, cuestionando el plazo de retorno financiero de las fuertes inversiones en infraestructura tecnológica.',
+          '• Cautela previa a los bancos centrales: el mercado evita asumir riesgos antes de las decisiones de tasas en Europa, evaluando el delicado equilibrio entre estancamiento económico y control inflacionario.',
+          '## La actividad económica de la Eurozona se desacelera en diciembre',
+          'En el plano macroeconómico, los datos publicados hoy confirman que la actividad económica de la Eurozona perdió ritmo en diciembre. El menor dinamismo comercial refuerza el diagnóstico de enfriamiento en industria y servicios al cierre de 2026, presionando las previsiones de crecimiento para comienzos de 2027.',
+          '## Bonos cortos avanzan con reevaluación de tasas del BCE',
+          'Ante las señales de desaceleración en la economía europea, el mercado de renta fija reajustó la trayectoria esperada para las tasas de interés. Los bonos soberanos de corto plazo suben en precio (con descenso de sus rendimientos), reflejando la lectura de que el Banco Central Europeo (BCE) dispondrá de menor margen para sostener una postura excesivamente restrictiva.',
+          '## La libra esterlina toca mínimos de 20 meses tras inflación estable en Reino Unido',
+          'En el mercado cambiario, la nota negativa recae sobre la libra esterlina, que cayó hasta su menor cotización en 20 meses. El debilitamiento de la divisa británica se produjo tras conocerse cifras de inflación estable en el Reino Unido.',
+          'Con los precios mostrando señales de estabilización mientras la economía británica afronta retos de crecimiento, los operadores reforzaron apuestas a que el Banco de Inglaterra (BoE) adopte un tono más moderado en los próximos meses, reduciendo el atractivo de la libra frente a otras monedas globales.',
+          '## Panorama de los mercados en Europa este miércoles (16/12)',
+          '| Activo / Indicador | Desempeño Hoy | Principal Vector del Mercado |\n| --- | --- | --- |\n| Índice STOXX 600 | Caída (~ -0,6%) | Quinta pérdida seguida; dudas sobre retorno en IA y cautela monetaria |\n| Actividad en la Eurozona | Desaceleración | Pérdida de impulso económico en diciembre presiona activos de riesgo |\n| Bonos Cortos Europeos | Alza en precios | Reajuste de expectativas de tasas del Banco Central Europeo (BCE) |\n| Libra Esterlina | Mínimo de 20 meses | Inflación estable en Reino Unido impulsa apuestas por tono más suave del BoE |',
+          '## Nota editorial',
+          'Este artículo tiene carácter estrictamente periodístico e informativo, elaborado por el equipo de DinhEuro con base en datos públicos bursátiles europeos, indicadores de la Eurozona y comunicados de bancos centrales. No constituye recomendación de inversión.',
+        ],
+      },
+    },
+  },
+  {
     id: 'mercado-eua-futuros-tecnologia-treasuries-ouro-3700-2026',
     isoDate: '2026-12-16',
     categories: ['Mercados & B3', 'Macro & Câmbio', 'Macro & Bancos Centrais'],

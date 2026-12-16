@@ -62,6 +62,99 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'mercado-europa-stoxx-600-quinta-queda-libra-minima-2026',
+    isoDate: '2026-12-16',
+    translations: {
+      pt: {
+        tag: 'Mercados Internacionais & Europa',
+        title:
+          'Mercado da Europa hoje: STOXX 600 caminha para quinta queda e libra atinge mínima de 20 meses',
+        seoTitle: 'STOXX 600 caminha para quinta queda e libra cai em 20 meses',
+        summary:
+          'As bolsas europeias caminham para sua quinta queda consecutiva nesta quarta-feira (16), com o índice pan-europeu STOXX 600 recuando cerca de 0,6% e operando nas mínimas de quase três semanas. O movimento reflete a desaceleração da atividade econômica na Zona do Euro, dúvidas sobre o retorno dos investimentos em inteligência artificial e a cautela antes das decisões de política monetária, enquanto os títulos curtos avançam e a libra esterlina atinge a mínima em 20 meses após dados de inflação no Reino Unido.',
+        seoDescription:
+          'Bolsas europeias recuam com desaceleração na Zona do Euro e dúvidas sobre IA; títulos curtos avançam ante o BCE e libra atinge mínima de 20 meses.',
+        dateAuthor: '16/12/2026 • Redação DinhEuro',
+        source:
+          'Fechamento parcial do STOXX 600, indicadores de atividade da Zona do Euro, Banco Central Europeu (BCE) e Banco da Inglaterra (BoE)',
+        readingTime: '5 min',
+        keywords: [
+          'stoxx 600 quinta queda europa',
+          'zona do euro atividade dezembro 2026',
+          'titulos curtos bce juros europa',
+          'libra esterlina minima 20 meses boe',
+          'mercados europeus inteligencia artificial',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'Os mercados financeiros da Europa atravessam uma quarta-feira (16) marcada pela aversão ao risco, com o índice pan-europeu STOXX 600 recuando cerca de 0,6% e caminhando para a quinta queda consecutiva diante de dúvidas sobre investimentos em IA e cautela pré-bancos centrais.',
+          '## Zona do Euro desacelera e impulsiona títulos curtos',
+          'Dados divulgados hoje confirmam perda de tração na economia da Zona do Euro em dezembro, levando os títulos soberanos curtos a avançarem diante da reavaliação sobre o espaço do Banco Central Europeu (BCE) para manter juros restritivos.',
+          '## Libra esterlina atinge mínima de 20 meses',
+          'Após dados de inflação estável no Reino Unido, investidores reforçaram apostas de postura mais branda do Banco da Inglaterra (BoE), levando a libra à menor cotação em 20 meses.',
+        ],
+      },
+      en: {
+        tag: 'International Markets & Europe',
+        title:
+          'European Markets Today: STOXX 600 Heads for Fifth Straight Drop as Pound Hits 20-Month Low',
+        seoTitle: 'STOXX 600 Eyes Fifth Straight Loss as Pound Hits 20-Month Low',
+        summary:
+          'European equities are heading for a fifth straight loss this Wednesday (December 16), with the pan-European STOXX 600 down roughly 0.6% near three-week lows. The pullback reflects slowing Eurozone business activity, doubts over returns on AI investments, and caution ahead of central bank rate decisions, while short-dated bonds advance and sterling hits a 20-month low after UK inflation data.',
+        seoDescription:
+          'European equities slide on Eurozone slowdown and AI return concerns, short-dated sovereign bonds rally ahead of the ECB, and sterling hits a 20-month low.',
+        dateAuthor: 'Dec 16, 2026 • DinhEuro Editorial',
+        source:
+          'Pan-European STOXX 600 trading, Eurozone activity data, European Central Bank (ECB), and Bank of England (BoE)',
+        readingTime: '5 min',
+        keywords: [
+          'stoxx 600 fifth straight decline',
+          'eurozone economic slowdown december 2026',
+          'short dated european bonds ecb',
+          'british pound 20 month low boe',
+          'european markets ai caution',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'European financial markets face heightened risk aversion on Wednesday (December 16), as the STOXX 600 drops roughly 0.6% toward a fifth consecutive decline amid AI valuation scrutiny and central bank caution.',
+          '## Eurozone Slowdown Lifts Short-Dated Bonds',
+          'Fresh December data confirmed softer business momentum across the Eurozone, driving gains in short-dated sovereign bonds as traders reassess how restrictive the European Central Bank (ECB) can remain.',
+          '## Sterling Drops to 20-Month Low on Flat UK Inflation',
+          'Steady UK inflation readings boosted expectations that the Bank of England (BoE) may adopt a softer policy stance ahead, sending the pound to its weakest level in 20 months.',
+        ],
+      },
+      es: {
+        tag: 'Mercados Internacionales y Europa',
+        title:
+          'Mercados de Europa hoy: el STOXX 600 se encamina a su quinta caída y la libra toca mínimos de 20 meses',
+        seoTitle: 'STOXX 600 suma cinco caídas y la libra toca mínimo de 20 meses',
+        summary:
+          'Las bolsas europeas se encaminan a su quinta caída consecutiva este miércoles (16), con el índice paneuropeo STOXX 600 retrocediendo cerca de un 0,6% en mínimos de casi tres semanas. El movimiento refleja la desaceleración económica de la Eurozona, dudas sobre el retorno de la inversión en IA y cautela ante los bancos centrales, mientras suben los bonos cortos y la libra esterlina cae a mínimos de 20 meses tras datos de inflación en Reino Unido.',
+        seoDescription:
+          'Las bolsas europeas retroceden por desaceleración de la Eurozona y cautela en IA; bonos cortos suben ante el BCE y la libra esterlina cae a mínimos de 20 meses.',
+        dateAuthor: '16/12/2026 • Redacción DinhEuro',
+        source:
+          'Cotización del índice STOXX 600, datos de actividad de la Eurozona, Banco Central Europeo (BCE) y Banco de Inglaterra (BoE)',
+        readingTime: '5 min',
+        keywords: [
+          'stoxx 600 quinta caida europa',
+          'eurozona desaceleracion diciembre 2026',
+          'bonos cortos europeos bce',
+          'libra esterlina minimo 20 meses boe',
+          'mercados europeos inteligencia artificial',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'Los mercados financieros europeos transitan un miércoles (16) marcado por la aversión al riesgo, con el STOXX 600 cediendo cerca de un 0,6% hacia su quinta pérdida seguida por dudas sobre IA y cautela monetaria.',
+          '## Desaceleración en la Eurozona impulsa bonos cortos',
+          'Los datos de diciembre confirmaron menor dinamismo económico en la Eurozona, favoreciendo a la deuda soberana de corto plazo ante la revisión de expectativas para el Banco Central Europeo (BCE).',
+          '## La libra esterlina cae a mínimos de 20 meses',
+          'Tras lecturas de inflación estable en Reino Unido, el mercado aumentó apuestas por un tono más flexible del Banco de Inglaterra (BoE), llevando a la libra a su menor nivel en 20 meses.',
+        ],
+      },
+    },
+  },
+  {
     id: 'mercado-eua-futuros-tecnologia-treasuries-ouro-3700-2026',
     isoDate: '2026-12-16',
     translations: {

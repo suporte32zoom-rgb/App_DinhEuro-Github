@@ -188,6 +188,81 @@ export function getArticleFaqs(
   article: PublishedNewsArticle,
   lang: SupportedLanguage
 ): ArticleFaqItem[] {
+  if (article.id === 'mercado-europa-stoxx-600-quinta-queda-libra-minima-2026') {
+    if (lang === 'en') {
+      return [
+        {
+          question: 'Why is the STOXX 600 heading for a fifth straight loss?',
+          answer:
+            'The pan-European STOXX 600 fell roughly 0.6% toward three-week lows due to slowing Eurozone business activity in December, investor scrutiny over AI investment returns, and caution ahead of European central bank rate decisions.',
+        },
+        {
+          question: 'Why are short-dated European sovereign bonds advancing ahead of the ECB?',
+          answer:
+            'Cooling Eurozone economic indicators prompted bond traders to price in less room for the European Central Bank (ECB) to maintain overly restrictive rates, pushing short-term bond prices up and yields lower.',
+        },
+        {
+          question: 'What pushed the British pound sterling to a 20-month low?',
+          answer:
+            'Steady UK inflation readings combined with domestic growth challenges increased market expectations that the Bank of England (BoE) may adopt a softer interest-rate stance over coming months.',
+        },
+        {
+          question: 'Where can readers monitor European equities, EUR/BRL, and GBP live on DinhEuro?',
+          answer:
+            'In DinhEuro’s Markets hub, Currency Converter, and Charts terminal, readers can track European indices, EUR/BRL, GBP, and bond-linked macro context in real time for informational study.',
+        },
+      ];
+    }
+
+    if (lang === 'es') {
+      return [
+        {
+          question: '¿Por qué el índice STOXX 600 se encamina a su quinta caída consecutiva?',
+          answer:
+            'El STOXX 600 cede cerca de un 0,6% hasta mínimos de casi tres semanas por la desaceleración económica de la Eurozona en diciembre, dudas sobre el retorno en IA y cautela antes de las reuniones monetarias.',
+        },
+        {
+          question: '¿Por qué suben los bonos soberanos cortos europeos antes del BCE?',
+          answer:
+            'El enfriamiento económico en la Eurozona llevó al mercado de renta fija a descontar menor margen para que el Banco Central Europeo (BCE) mantenga tasas excesivamente restrictivas.',
+        },
+        {
+          question: '¿Qué llevó a la libra esterlina a su mínimo en 20 meses?',
+          answer:
+            'Las cifras de inflación estable en Reino Unido junto con retos de crecimiento impulsaron apuestas de una postura monetaria más moderada del Banco de Inglaterra (BoE).',
+        },
+        {
+          question: '¿Dónde seguir índices europeos, EUR/BRL y libra esterlina en vivo en DinhEuro?',
+          answer:
+            'En Mercados, el Conversor Universal y el Terminal de Gráficos de DinhEuro puedes consultar bolsas europeas y tipos de cambio en tiempo real con fines informativos.',
+        },
+      ];
+    }
+
+    return [
+      {
+        question: 'Por que o índice STOXX 600 caminha para a quinta queda consecutiva?',
+        answer:
+          'O STOXX 600 recua cerca de 0,6% às mínimas de quase três semanas pressionado pela desaceleração econômica da Zona do Euro em dezembro, dúvidas sobre retorno em IA e cautela antes das decisões de juros.',
+      },
+      {
+        question: 'Por que os títulos soberanos curtos avançam antes da decisão do BCE?',
+        answer:
+          'Os sinais de esfriamento econômico na Zona do Euro levaram a renda fixa a reavaliar a trajetória do Banco Central Europeu (BCE), com menor espaço para juros excessivamente restritivos.',
+      },
+      {
+        question: 'O que derrubou a libra esterlina para a mínima de 20 meses?',
+        answer:
+          'Dados de inflação estável no Reino Unido e desafios de crescimento ampliaram as apostas de uma postura mais branda do Banco da Inglaterra (BoE) nos próximos meses.',
+      },
+      {
+        question: 'Onde acompanhar bolsas europeias, euro e libra ao vivo no DinhEuro?',
+        answer:
+          'Nas abas Mercados, Conversor Universal e Gráficos do DinhEuro você acompanha índices da Europa, EUR/BRL e pares cambiais em tempo real para fins informativos e educacionais.',
+      },
+    ];
+  }
+
   if (article.id === 'mercado-eua-futuros-tecnologia-treasuries-ouro-3700-2026') {
     if (lang === 'en') {
       return [
