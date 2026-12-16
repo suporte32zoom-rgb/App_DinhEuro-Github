@@ -62,6 +62,99 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'banco-central-chile-eleva-juros-4-75-pressoes-inflacionarias-2026',
+    isoDate: '2026-12-16',
+    translations: {
+      pt: {
+        tag: 'Economia Internacional & América Latina',
+        title:
+          'Banco Central do Chile eleva taxa básica de juros para 4,75% ao ano diante de pressões inflacionárias',
+        seoTitle: 'Banco Central do Chile sobe juros para 4,75% ao ano com inflação',
+        summary:
+          'O conselho do Banco Central do Chile elevou sua taxa básica de juros (Tasa de Política Monetaria — TPM) em 25 pontos-base, levando o juro referencial do país para 4,75% ao ano. A decisão responde à persistência das pressões inflacionárias nas economias andinas e veio acompanhada da publicação do Relatório de Política Monetária (IPoM) de dezembro, que atualizou as projeções de inflação e crescimento econômico para o Chile.',
+        seoDescription:
+          'Banco Central do Chile eleva a taxa básica TPM em 25 bps para 4,75% ao ano e publica o IPoM de dezembro com projeções para inflação, câmbio e América Latina.',
+        dateAuthor: '16/12/2026 • Redação DinhEuro',
+        source:
+          'Banco Central do Chile (Comunicado TPM e Relatório IPoM de dezembro de 2026) e Banco Central do Brasil',
+        readingTime: '5 min',
+        keywords: [
+          'banco central do chile juros 4 75',
+          'tpm chile dezembro 2026 ipom',
+          'inflacao economia andina peso chileno cobre',
+          'politica monetaria america latina selic',
+          'economia internacional dezembro 2026',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'O Banco Central do Chile (BCCh) confirmou as expectativas do mercado financeiro latino-americano e anunciou o aumento de 0,25 ponto percentual (25 pontos-base) na taxa básica de juros do país, que passou de 4,50% para 4,75% ao ano.',
+          '## Por que o Banco Central do Chile subiu os juros para 4,75%?',
+          'A decisão reflete a persistência inflacionária em energia, tarifas e serviços, além de pressões cambiais ligadas aos juros elevados nos Estados Unidos e à volatilidade do cobre, dificultando a convergência à meta oficial de 3,0%.',
+          '## Relatório IPoM e impacto na América Latina e no Brasil',
+          'Junto do Relatório de Política Monetária (IPoM) de dezembro, a alta chilena reforça a postura prudente dos bancos centrais latino-americanos — incluindo o Banco Central do Brasil com a Selic em 13,75% — diante de inflação resiliente e cautela fiscal.',
+        ],
+      },
+      en: {
+        tag: 'International Economy & Latin America',
+        title:
+          'Central Bank of Chile Raises Policy Rate to 4.75% per Year Amid Inflationary Pressures',
+        seoTitle: 'Central Bank of Chile Hikes Rate to 4.75% Amid Inflation Pressure',
+        summary:
+          'The Central Bank of Chile’s board raised its Monetary Policy Rate (TPM) by 25 basis points to 4.75% per year. The move addresses persistent inflation across Andean economies and coincided with the release of December’s Monetary Policy Report (IPoM), updating inflation and growth projections for Chile.',
+        seoDescription:
+          'Central Bank of Chile raises its benchmark TPM rate by 25 bps to 4.75% per year and releases its December Monetary Policy Report (IPoM) updating inflation outlooks.',
+        dateAuthor: 'Dec 16, 2026 • DinhEuro Editorial',
+        source:
+          'Central Bank of Chile (TPM Statement and December 2026 IPoM Report) and Central Bank of Brazil',
+        readingTime: '5 min',
+        keywords: [
+          'central bank of chile rate 4 75',
+          'chile tpm december 2026 ipom',
+          'andean inflation chilean peso copper',
+          'latin america monetary policy selic',
+          'international economy december 2026',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'The Central Bank of Chile (BCCh) met Latin American market expectations by raising its benchmark policy rate by 25 basis points, lifting it from 4.50% to 4.75% per year.',
+          '## Why Chile’s Central Bank Lifted Rates to 4.75%',
+          'Persistent pass-through from energy, regulated tariffs, and services kept consumer inflation above pace for the 3.0% target, while high U.S. interest rates and copper volatility required a wider rate differential to support the Chilean peso.',
+          '## December IPoM and Regional Implications for Brazil',
+          'Accompanied by the December Monetary Policy Report (IPoM), the hike underscores cautious monetary stewardship across Latin America—including Brazil’s Selic at 13.75%—limiting room for aggressive cuts in early 2027.',
+        ],
+      },
+      es: {
+        tag: 'Economía Internacional y América Latina',
+        title:
+          'Banco Central de Chile eleva la tasa de interés de referencia a 4,75% anual ante presiones inflacionarias',
+        seoTitle: 'Banco Central de Chile sube tasa a 4,75% anual por inflación',
+        summary:
+          'El consejo del Banco Central de Chile elevó su Tasa de Política Monetaria (TPM) en 25 puntos base, llevándola al 4,75% anual. La medida responde a la persistencia de presiones inflacionarias en las economías andinas y coincidió con la publicación del Informe de Política Monetaria (IPoM) de diciembre, que actualizó las proyecciones de inflación y crecimiento.',
+        seoDescription:
+          'El Banco Central de Chile eleva su tasa TPM en 25 pb hasta 4,75% anual y publica el IPoM de diciembre con proyecciones de inflación y crecimiento regional.',
+        dateAuthor: '16/12/2026 • Redacción DinhEuro',
+        source:
+          'Banco Central de Chile (Comunicado TPM e Informe IPoM de diciembre de 2026) y Banco Central de Brasil',
+        readingTime: '5 min',
+        keywords: [
+          'banco central de chile tasa 4 75',
+          'tpm chile diciembre 2026 ipom',
+          'inflacion andina peso chileno cobre',
+          'politica monetaria america latina selic',
+          'economia internacional diciembre 2026',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'El Banco Central de Chile (BCCh) confirmó las expectativas del mercado financiero latinoamericano al anunciar un alza de 25 puntos base en su tasa de referencia, pasando de 4,50% a 4,75% anual.',
+          '## Por qué el Banco Central de Chile subió la tasa al 4,75%',
+          'El traspaso de costos en energía, tarifas reguladas y servicios mantuvo el IPC por encima del ritmo deseado hacia la meta del 3,0%, mientras tasas altas en EE. UU. y la volatilidad del cobre exigieron mayor diferencial para el peso chileno.',
+          '## Informe IPoM de diciembre e impacto en América Latina y Brasil',
+          'Junto al IPoM de diciembre, la decisión chilena refuerza la cautela de los bancos centrales latinoamericanos —incluida la Selic brasileña en 13,75%— ante una inflación resiliente al inicio de 2027.',
+        ],
+      },
+    },
+  },
+  {
     id: 'ibovespa-recua-162-mil-pontos-ata-copom-commodities-2026',
     isoDate: '2026-12-16',
     translations: {

@@ -188,6 +188,81 @@ export function getArticleFaqs(
   article: PublishedNewsArticle,
   lang: SupportedLanguage
 ): ArticleFaqItem[] {
+  if (article.id === 'banco-central-chile-eleva-juros-4-75-pressoes-inflacionarias-2026') {
+    if (lang === 'en') {
+      return [
+        {
+          question: 'Why did the Central Bank of Chile raise its TPM rate to 4.75% per year?',
+          answer:
+            'The board hiked the Monetary Policy Rate by 25 basis points to contain persistent inflation in energy, regulated tariffs, and services while maintaining a wider rate differential amid high U.S. rates and copper price volatility.',
+        },
+        {
+          question: 'What does Chile’s December Monetary Policy Report (IPoM) show?',
+          answer:
+            'The quarterly IPoM updates the central bank’s official projections for GDP growth, labor conditions, and inflation, pointing to a more gradual return toward the 3.0% consumer inflation target.',
+        },
+        {
+          question: 'How does Chile’s rate hike relate to Brazil’s Selic and Latin America?',
+          answer:
+            'Investors treat Chile’s central bank as a regional benchmark for monetary credibility; its move reinforces that Latin American policymakers, including Brazil with its Selic at 13.75%, face sticky inflation that limits aggressive early-2027 cuts.',
+        },
+        {
+          question: 'Where can readers monitor Latin American FX rates and central bank policy on DinhEuro?',
+          answer:
+            'In DinhEuro’s Monetary Policy, Markets, and News & Macro sections, readers can follow regional currency trends, commodity prices, and interest-rate comparisons in real time for informational study.',
+        },
+      ];
+    }
+
+    if (lang === 'es') {
+      return [
+        {
+          question: '¿Por qué el Banco Central de Chile elevó la tasa TPM al 4,75% anual?',
+          answer:
+            'El consejo aplicó un alza de 25 puntos base ante la persistencia inflacionaria en energía, tarifas reguladas y servicios, y para sostener el diferencial cambiario frente a tasas altas en EE. UU. y la volatilidad del cobre.',
+        },
+        {
+          question: '¿Qué analiza el Informe de Política Monetaria (IPoM) de diciembre?',
+          answer:
+            'El IPoM trimestral actualiza las proyecciones oficiales sobre actividad económica, empleo y precios, proyectando una convergencia más gradual de la inflación hacia la meta del 3,0%.',
+        },
+        {
+          question: '¿Qué señal envía esta decisión para América Latina y la tasa Selic de Brasil?',
+          answer:
+            'Al ser considerado un termómetro de credibilidad regional, el ajuste en Chile refuerza la expectativa de cautela entre bancos centrales latinoamericanos, incluido Brasil con la Selic en 13,75%, reduciendo el margen para bajas rápidas al inicio de 2027.',
+        },
+        {
+          question: '¿Dónde seguir tasas de interés, divisas latinoamericanas y commodities en DinhEuro?',
+          answer:
+            'En las secciones Política Monetaria, Mercados y Noticias & Macro de DinhEuro puedes consultar cotizaciones regionales, materias primas y comparativos de tasas con fines educativos.',
+        },
+      ];
+    }
+
+    return [
+      {
+        question: 'Por que o Banco Central do Chile elevou a taxa TPM para 4,75% ao ano?',
+        answer:
+          'O conselho aplicou alta de 25 pontos-base diante da persistência da inflação em energia, tarifas reguladas e serviços, além da necessidade de sustentar o diferencial de juros frente aos EUA e à volatilidade do cobre.',
+      },
+      {
+        question: 'O que mostra o Relatório de Política Monetária (IPoM) de dezembro?',
+        answer:
+          'O relatório trimestral IPoM atualiza as projeções oficiais para atividade econômica, mercado de trabalho e preços no Chile, indicando uma convergência mais gradual da inflação rumo à meta de 3,0%.',
+      },
+      {
+        question: 'Como a alta dos juros no Chile impacta a leitura sobre a Selic e a América Latina?',
+        answer:
+          'Por ser referência de credibilidade monetária na região, a alta chilena reforça a avaliação de que bancos centrais latino-americanos — incluindo o Brasil com a Selic em 13,75% — terão espaço limitado para cortes rápidos no início de 2027.',
+      },
+      {
+        question: 'Onde acompanhar juros globais, câmbio e commodities da América Latina no DinhEuro?',
+        answer:
+          'Nas abas Política Monetária, Mercados e Notícias & Macro do DinhEuro você consulta indicadores regionais, câmbio e commodities em tempo real para fins informativos e educacionais.',
+      },
+    ];
+  }
+
   if (article.id === 'ibovespa-recua-162-mil-pontos-ata-copom-commodities-2026') {
     if (lang === 'en') {
       return [

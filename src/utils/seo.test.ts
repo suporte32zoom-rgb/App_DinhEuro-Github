@@ -161,7 +161,10 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   );
   assert.ok(source.includes('export const MAX_DAILY_INSIGHTS = 12;'));
   const idMatches = source.match(/^\s+id:\s*'[^']+',/gm) || [];
-  assert.equal(idMatches.length, 47);
+  assert.equal(idMatches.length, 48);
+  assert.ok(
+    source.includes("id: 'banco-central-chile-eleva-juros-4-75-pressoes-inflacionarias-2026'")
+  );
   assert.ok(
     source.includes("id: 'ibovespa-recua-162-mil-pontos-ata-copom-commodities-2026'")
   );
@@ -176,19 +179,23 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   const { DAILY_INSIGHTS_ITEMS } = await import('../data/dailyInsights.ts');
   assert.equal(
     DAILY_INSIGHTS_ITEMS[0]?.id,
-    'ibovespa-recua-162-mil-pontos-ata-copom-commodities-2026'
+    'banco-central-chile-eleva-juros-4-75-pressoes-inflacionarias-2026'
   );
   assert.equal(
     DAILY_INSIGHTS_ITEMS[1]?.id,
-    'ibovespa-queda-165-mil-pontos-vale-minerio-ferro'
+    'ibovespa-recua-162-mil-pontos-ata-copom-commodities-2026'
   );
   assert.equal(
     DAILY_INSIGHTS_ITEMS[2]?.id,
+    'ibovespa-queda-165-mil-pontos-vale-minerio-ferro'
+  );
+  assert.equal(
+    DAILY_INSIGHTS_ITEMS[3]?.id,
     'volatilidade-ia-semicondutores-wall-street-nasdaq-broadcom-micron-nvidia-2026'
   );
-  assert.equal(DAILY_INSIGHTS_ITEMS[3]?.id, 'cpi-eua-novembro-dxy-stoxx-600-expectativa-bce-2026');
+  assert.equal(DAILY_INSIGHTS_ITEMS[4]?.id, 'cpi-eua-novembro-dxy-stoxx-600-expectativa-bce-2026');
   assert.equal(
-    DAILY_INSIGHTS_ITEMS[4]?.id,
+    DAILY_INSIGHTS_ITEMS[5]?.id,
     'real-pressionado-selic-13-75-ipca-novembro-corredor-ue-mercosul-2026'
   );
   assert.equal(DAILY_INSIGHTS_ITEMS[0]?.imageUrl, undefined);
@@ -196,6 +203,7 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   assert.equal(DAILY_INSIGHTS_ITEMS[2]?.imageUrl, undefined);
   assert.equal(DAILY_INSIGHTS_ITEMS[3]?.imageUrl, undefined);
   assert.equal(DAILY_INSIGHTS_ITEMS[4]?.imageUrl, undefined);
+  assert.equal(DAILY_INSIGHTS_ITEMS[5]?.imageUrl, undefined);
   assert.ok(source.includes("id: 'mercados-america-latina-copom-selic-ibovespa-mexico-colombia-2026'"));
   assert.ok(source.includes("imageUrl: '/assets/aistudio/image_54e38a1a.png'"));
   assert.ok(source.includes("id: 'fed-eleva-juros-4-25-sinaliza-2027-wall-street-estabilidade-2026'"));
@@ -304,12 +312,13 @@ test('APEC 2026 and ALADI 2026 editorial insights preserve prior items up to 12 
   assert.ok(newsViewSource.includes('tNews.editorialCriteria.title'));
 
   const { NEWS_EDITORIAL_ARTICLES } = await import('../data/newsEditorialArticles.ts');
-  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 44);
+  assert.equal(NEWS_EDITORIAL_ARTICLES.length, 45);
   assert.equal(
     NEWS_EDITORIAL_ARTICLES[0]?.id,
-    'ibovespa-recua-162-mil-pontos-ata-copom-commodities-2026'
+    'banco-central-chile-eleva-juros-4-75-pressoes-inflacionarias-2026'
   );
   const expectedNewsIds = [
+    'banco-central-chile-eleva-juros-4-75-pressoes-inflacionarias-2026',
     'ibovespa-recua-162-mil-pontos-ata-copom-commodities-2026',
     'ibovespa-queda-165-mil-pontos-vale-minerio-ferro',
     'volatilidade-ia-semicondutores-wall-street-nasdaq-broadcom-micron-nvidia-2026',
@@ -1220,7 +1229,11 @@ test('dedicated /noticias/:slug article pages replace modal triggers with full-p
   const { extractNewsArticleSlug } = await import('../context/MarketContext.tsx');
   const { syncArticleHeadMetadata } = await import('./seo.ts');
 
-  assert.equal(PUBLISHED_ARTICLES.length, 51);
+  assert.equal(PUBLISHED_ARTICLES.length, 52);
+  assert.equal(
+    extractNewsArticleSlug('/noticias/banco-central-chile-eleva-juros-4-75-pressoes-inflacionarias-2026/'),
+    'banco-central-chile-eleva-juros-4-75-pressoes-inflacionarias-2026'
+  );
   assert.equal(
     extractNewsArticleSlug('/noticias/ibovespa-recua-162-mil-pontos-ata-copom-commodities-2026/'),
     'ibovespa-recua-162-mil-pontos-ata-copom-commodities-2026'
