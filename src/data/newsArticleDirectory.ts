@@ -188,6 +188,81 @@ export function getArticleFaqs(
   article: PublishedNewsArticle,
   lang: SupportedLanguage
 ): ArticleFaqItem[] {
+  if (article.id === 'ibovespa-recua-162-mil-pontos-ata-copom-commodities-2026') {
+    if (lang === 'en') {
+      return [
+        {
+          question: 'Why did the Ibovespa close down 0.66% at 162,465 points?',
+          answer:
+            'The Ibovespa logged its fourth straight decline, dragged down by major Brazilian bank stocks and commodity exporters after the Central Bank’s Copom minutes reinforced keeping the Selic rate at 13.75% per year for longer alongside weaker international oil prices.',
+        },
+        {
+          question: 'Why did Copom reinforce holding the Selic rate at 13.75% per year?',
+          answer:
+            'In its minutes, the Monetary Policy Committee emphasized that bringing inflation back to target requires firmness and patience, citing fiscal uncertainties around public debt and a challenging external environment with high global interest rates.',
+        },
+        {
+          question: 'Why do high Selic rates pressure bank and retail stocks?',
+          answer:
+            'Keeping the Selic at 13.75% increases credit costs, slows economic activity, and heightens delinquency risk across loan books, prompting profit-taking in major banks while raising the relative appeal of fixed income.',
+        },
+        {
+          question: 'Where can readers monitor Ibovespa, Selic, USD/BRL, and oil live?',
+          answer:
+            'In DinhEuro’s Markets hub, Monetary Policy section, and Charts terminal, readers can follow B3 equities, FX rates, and international commodities in real time for educational and informational study.',
+        },
+      ];
+    }
+
+    if (lang === 'es') {
+      return [
+        {
+          question: '¿Por qué cayó el Ibovespa un 0,66% hasta los 162.465 puntos?',
+          answer:
+            'El Ibovespa sumó su cuarta pérdida consecutiva arrastrado por grandes bancos y exportadoras de commodities después de que el acta del Copom reforzara la Selic en 13,75% anual por más tiempo junto con el retroceso del petróleo.',
+        },
+        {
+          question: '¿Por qué el Copom insistió en mantener la tasa Selic en 13,75% anual?',
+          answer:
+            'El comité destacó en el acta que la convergencia de la inflación exige firmeza ante la incertidumbre fiscal sobre las cuentas públicas y un entorno externo desafiante con tasas elevadas en las principales economías.',
+        },
+        {
+          question: '¿Cómo afectan las tasas altas a los bancos y a la renta variable?',
+          answer:
+            'Una Selic prolongada en 13,75% encarece el crédito, modera la actividad económica y eleva el riesgo de morosidad bancaria, favoreciendo la toma de ganancias en bolsa y aumentando el atractivo de la renta fija.',
+        },
+        {
+          question: '¿Dónde seguir en vivo el Ibovespa, la Selic, el dólar y el petróleo?',
+          answer:
+            'En Mercados, Política Monetaria y el Terminal de Gráficos de DinhEuro puedes monitorear cotizaciones de la B3, divisas y commodities internacionales en tiempo real con fines informativos.',
+        },
+      ];
+    }
+
+    return [
+      {
+        question: 'Por que o Ibovespa fechou em queda de 0,66% aos 162.465 pontos?',
+        answer:
+          'O Ibovespa engatou a quarta perda consecutiva pressionado por grandes bancos e exportadoras de commodities após a ata do Copom reforçar a Selic em 13,75% ao ano por período prolongado e diante do recuo do petróleo no exterior.',
+      },
+      {
+        question: 'Quais preocupações levaram o Copom a manter a Selic em 13,75% ao ano?',
+        answer:
+          'Na ata, o Banco Central destacou a necessidade de firmeza para levar a inflação à meta diante das incertezas fiscais sobre a trajetória da dívida pública e do cenário externo desafiador com juros altos nas economias desenvolvidas.',
+      },
+      {
+        question: 'Por que juros altos pressionam ações de grandes bancos na B3?',
+        answer:
+          'O prolongamento da Selic em 13,75% ao ano encarece o crédito, desacelera a atividade econômica e eleva o risco de inadimplência nas carteiras de empréstimos, favorecendo a realização de lucros nos bancos e a atratividade da renda fixa.',
+      },
+      {
+        question: 'Onde acompanhar Ibovespa, Selic, dólar e petróleo ao vivo no DinhEuro?',
+        answer:
+          'Nas abas Mercados, Política Monetária e Gráficos do DinhEuro você acompanha cotações da B3, câmbio e commodities em tempo real, com foco estritamente informativo e educacional.',
+      },
+    ];
+  }
+
   if (article.id === 'ibovespa-queda-165-mil-pontos-vale-minerio-ferro') {
     if (lang === 'en') {
       return [

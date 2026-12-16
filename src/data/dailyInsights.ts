@@ -62,6 +62,99 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'ibovespa-recua-162-mil-pontos-ata-copom-commodities-2026',
+    isoDate: '2026-12-16',
+    translations: {
+      pt: {
+        tag: 'Mercados & Política Monetária',
+        title:
+          'Ibovespa recua 0,66% aos 162.465 pontos com ata do Copom e pressão sobre commodities',
+        seoTitle: 'Ibovespa recua aos 162.465 pontos após ata do Copom e commodities',
+        summary:
+          'O Ibovespa encerrou em queda de 0,66%, fechando aos 162.465 pontos e engatando sua quarta perda consecutiva na B3. O recuo foi puxado pela desvalorização das ações de grandes bancos e de empresas ligadas a commodities, como o petróleo, após a divulgação da ata do Copom, na qual o Banco Central reforçou a manutenção da taxa Selic em 13,75% ao ano por um período prolongado.',
+        seoDescription:
+          'Ibovespa fecha em queda de 0,66% aos 162.465 pontos após ata do Copom reforçar Selic a 13,75% ao ano e queda do petróleo pressionar commodities.',
+        dateAuthor: '16/12/2026 • Redação DinhEuro',
+        source:
+          'Banco Central do Brasil (Ata do Copom), B3 (Brasil, Bolsa, Balcão) e mercado internacional de commodities',
+        readingTime: '5 min',
+        keywords: [
+          'ibovespa recua 162465 pontos',
+          'ata do copom selic 13 75',
+          'grandes bancos b3 juros altos',
+          'petroleo commodities ibovespa',
+          'cautela fiscal banco central brasil',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'O mercado financeiro brasileiro encerrou a última sessão sob forte aversão ao risco, acumulando quatro pregões seguidos no campo negativo. O Ibovespa recuou 0,66%, encerrando aos 162.465 pontos.',
+          '## O recado da ata do Copom: Selic em 13,75% ao ano por mais tempo',
+          'Na ata da última reunião, o Banco Central adotou tom firme ao avaliar o balanço de riscos para a inflação, reforçando a manutenção da taxa Selic em 13,75% ao ano diante de incertezas fiscais e do cenário externo desafiador.',
+          '## Pressão sobre grandes bancos, petróleo e commodities',
+          'Com juros restritivos elevando o custo do crédito e o risco de inadimplência, os grandes bancos registraram realização de lucros, enquanto a queda do petróleo internacional pesou sobre as exportadoras de commodities na B3.',
+        ],
+      },
+      en: {
+        tag: 'Markets & Monetary Policy',
+        title:
+          'Ibovespa Falls 0.66% to 162,465 Points on Copom Minutes and Commodity Pressure',
+        seoTitle: 'Ibovespa Drops to 162,465 Points on Copom Minutes and Commodities',
+        summary:
+          'Brazil’s Ibovespa declined 0.66% to close at 162,465 points, marking its fourth consecutive loss on the B3. Selling was led by major banks and commodity exporters such as oil producers after the Central Bank’s Copom minutes reinforced keeping the Selic policy rate at 13.75% per year for an extended period.',
+        seoDescription:
+          'Ibovespa falls 0.66% to 162,465 points after Copom minutes reinforce Selic at 13.75% and weaker crude oil prices weigh on B3 commodity shares.',
+        dateAuthor: 'Dec 16, 2026 • DinhEuro Editorial',
+        source:
+          'Central Bank of Brazil (Copom Minutes), B3 Exchange, and international commodity markets',
+        readingTime: '5 min',
+        keywords: [
+          'ibovespa 162465 points',
+          'copom minutes selic 13 75',
+          'brazilian banks high interest rates',
+          'oil commodities b3 pressure',
+          'brazil fiscal uncertainty central bank',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'Brazilian equities ended the latest session under heightened risk aversion, logging a fourth straight decline as the benchmark Ibovespa fell 0.66% to close at 162,465 points.',
+          '## Copom Minutes Signal Selic at 13.75% for Longer',
+          'In the minutes of its latest policy meeting, the Central Bank of Brazil struck a firm tone on inflation risks, underscoring the need to hold the Selic benchmark rate at 13.75% amid fiscal uncertainty and challenging global financial conditions.',
+          '## Major Banks and Oil Exporters Lead B3 Losses',
+          'Prolonged restrictive rates raise credit costs and delinquency risks, weighing on major bank shares, while softer international crude oil prices dragged down commodity exporters on the São Paulo exchange.',
+        ],
+      },
+      es: {
+        tag: 'Mercados y Política Monetaria',
+        title:
+          'El Ibovespa retrocede 0,66% hasta los 162.465 puntos tras acta del Copom y presión en commodities',
+        seoTitle: 'El Ibovespa cae a 162.465 puntos tras acta del Copom y commodities',
+        summary:
+          'El Ibovespa cerró con una baja del 0,66%, en los 162.465 puntos, acumulando su cuarta caída consecutiva en la B3. El retroceso fue impulsado por grandes bancos y exportadoras de materias primas, como el petróleo, tras el acta del Copom en la que el Banco Central reafirmó la tasa Selic en 13,75% anual por un período prolongado.',
+        seoDescription:
+          'El Ibovespa cae 0,66% a 162.465 puntos tras el acta del Copom con la Selic en 13,75% y el retroceso del petróleo en el mercado global.',
+        dateAuthor: '16/12/2026 • Redacción DinhEuro',
+        source:
+          'Banco Central de Brasil (Acta del Copom), B3 (Bolsa de Brasil) y mercados internacionales de materias primas',
+        readingTime: '5 min',
+        keywords: [
+          'ibovespa cae 162465 puntos',
+          'acta copom selic 13 75',
+          'bancos brasil tasas altas b3',
+          'petroleo commodities ibovespa',
+          'cautela fiscal banco central brasil',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'El mercado financiero brasileño cerró la última sesión con fuerte aversión al riesgo, acumulando cuatro jornadas seguidas en terreno negativo, con el Ibovespa cayendo 0,66% hasta los 162.465 puntos.',
+          '## Mensaje del acta del Copom: Selic en 13,75% anual por más tiempo',
+          'En el acta de su última reunión, el Banco Central adoptó un tono firme frente a los riesgos inflacionarios, reforzando la permanencia de la tasa Selic en 13,75% ante la incertidumbre fiscal y un entorno externo exigente.',
+          '## Presión sobre grandes bancos y sector petrolero en la B3',
+          'Las tasas restrictivas encarecen el crédito y elevan el riesgo de morosidad, afectando a las entidades bancarias, mientras el retroceso del crudo presionó a las exportadoras de commodities.',
+        ],
+      },
+    },
+  },
+  {
     id: 'ibovespa-queda-165-mil-pontos-vale-minerio-ferro',
     isoDate: '2026-12-14',
     translations: {
