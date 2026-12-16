@@ -62,6 +62,99 @@ export const DAILY_INSIGHTS_UI_COPY: Record<
 
 export const DAILY_INSIGHTS_ITEMS: DailyInsightItem[] = [
   {
+    id: 'mercado-eua-futuros-tecnologia-treasuries-ouro-3700-2026',
+    isoDate: '2026-12-16',
+    translations: {
+      pt: {
+        tag: 'Mercados Globais & Wall Street',
+        title:
+          'Mercado dos EUA hoje: futuros avançam com tecnologia, Treasuries estabilizam e ouro testa US$ 3.700',
+        seoTitle: 'Futuros dos EUA sobem com tecnologia e ouro testa US$ 3.700',
+        summary:
+          'Os índices futuros dos Estados Unidos operam em alta nesta manhã, impulsionados pela recuperação das ações de tecnologia após perdas recentes em Wall Street. Enquanto os rendimentos dos Treasuries se estabilizam antes da divulgação dos dados de vendas no varejo, o ouro avança e volta a testar a resistência próxima de US$ 3.700 por onça-troy, apoiado pela busca por proteção e pela realização de lucros no dólar.',
+        seoDescription:
+          'Índices futuros de Wall Street avançam com tecnologia, rendimentos dos Treasuries se estabilizam antes do varejo e ouro testa US$ 3.700 por onça-troy.',
+        dateAuthor: '16/12/2026 • Redação DinhEuro',
+        source:
+          'Mercados futuros de Nova York (Nasdaq 100, S&P 500 e Dow Jones), Tesouro dos EUA e cotações internacionais do ouro',
+        readingTime: '5 min',
+        keywords: [
+          'futuros eua nasdaq sp500 tecnologia',
+          'treasuries vendas no varejo fed',
+          'ouro testa 3700 onca troy',
+          'wall street dezembro 2026 dolar',
+          'mercados globais safe haven',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'O mercado financeiro norte-americano iniciou a quarta-feira (16) em compasso de ajuste e cautela seletiva. Os contratos futuros ligados a Nasdaq 100, S&P 500 e Dow Jones operam em alta, liderados pela recuperação das ações de tecnologia e semicondutores.',
+          '## Treasuries estáveis antes das vendas no varejo',
+          'Os rendimentos dos títulos do Tesouro dos EUA operam próximos da estabilidade enquanto investidores aguardam o relatório oficial de vendas no varejo, indicador central para calibrar as expectativas em torno dos juros do Federal Reserve.',
+          '## Ouro testa resistência próxima a US$ 3.700',
+          'No mercado de commodities metálicas, o ouro avança apoiado pela busca por proteção (safe haven) e pela realização de lucros no dólar, embora encontre resistência diante dos juros reais elevados nos Estados Unidos.',
+        ],
+      },
+      en: {
+        tag: 'Global Markets & Wall Street',
+        title:
+          'U.S. Markets Today: Futures Rise on Tech Recovery, Treasuries Steady, and Gold Tests $3,700',
+        seoTitle: 'U.S. Futures Rise on Tech Rebound While Gold Tests $3,700',
+        summary:
+          'U.S. stock index futures trade higher this morning, lifted by a rebound in technology shares following recent Wall Street losses. While Treasury yields stabilize ahead of retail sales data, gold advances to retest resistance near US$ 3,700 per troy ounce, supported by safe-haven demand and profit-taking in the U.S. dollar.',
+        seoDescription:
+          'Wall Street futures gain on technology shares, U.S. Treasury yields steady ahead of retail sales data, and spot gold tests US$ 3,700 per troy ounce.',
+        dateAuthor: 'Dec 16, 2026 • DinhEuro Editorial',
+        source:
+          'New York equity futures (Nasdaq 100, S&P 500, and Dow Jones), U.S. Treasury market, and global bullion benchmarks',
+        readingTime: '5 min',
+        keywords: [
+          'us stock futures nasdaq sp500 tech',
+          'treasury yields retail sales fed',
+          'gold tests 3700 troy ounce',
+          'wall street december 2026 dollar',
+          'global markets safe haven',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'U.S. financial markets opened Wednesday (December 16) in selective consolidation mode, with futures tied to the Nasdaq 100, S&P 500, and Dow Jones trading higher on a rebound across technology and semiconductor shares.',
+          '## Treasury Yields Hold Steady Ahead of Retail Sales',
+          'U.S. Treasury yields are hovering near flat levels as bond investors await official retail sales figures—a key gauge of consumer resilience and future Federal Reserve policy.',
+          '## Gold Retests US$ 3,700 Resistance',
+          'Bullion prices moved higher toward US$ 3,700 per troy ounce on safe-haven demand and mild dollar profit-taking, though upside remains tempered by elevated real interest rates in the United States.',
+        ],
+      },
+      es: {
+        tag: 'Mercados Globales y Wall Street',
+        title:
+          'Mercados de EE. UU. hoy: futuros avanzan con tecnología, Treasuries se estabilizan y el oro prueba US$ 3.700',
+        seoTitle: 'Futuros de EE. UU. suben con tecnología y oro prueba US$ 3.700',
+        summary:
+          'Los futuros bursátiles de Estados Unidos operan al alza esta mañana, impulsados por la recuperación de las acciones tecnológicas tras pérdidas recientes en Wall Street. Mientras los rendimientos de los Treasuries se estabilizan antes de las ventas minoristas, el oro avanza y vuelve a probar la resistencia cercana a US$ 3.700 por onza troy.',
+        seoDescription:
+          'Los futuros de Wall Street avanzan con acciones tecnológicas, los Treasuries se estabilizan antes de ventas minoristas y el oro prueba US$ 3.700 por onza troy.',
+        dateAuthor: '16/12/2026 • Redacción DinhEuro',
+        source:
+          'Futuros de Nueva York (Nasdaq 100, S&P 500 y Dow Jones), Tesoro de EE. UU. y cotizaciones internacionales del oro',
+        readingTime: '5 min',
+        keywords: [
+          'futuros eeuu nasdaq sp500 tecnologia',
+          'treasuries ventas minoristas fed',
+          'oro prueba 3700 onza troy',
+          'wall street diciembre 2026 dolar',
+          'mercados globales refugio',
+        ],
+        imageAlt: '',
+        fullContent: [
+          'El mercado financiero estadounidense inició el miércoles (16) con ajustes selectivos, con los futuros del Nasdaq 100, S&P 500 y Dow Jones en alza gracias al repunte técnico de tecnología y semiconductores.',
+          '## Treasuries estables antes de ventas minoristas',
+          'Los rendimientos de los bonos del Tesoro estadounidense operan próximos a la estabilidad mientras los operadores aguardan el dato oficial de ventas minoristas para calibrar las tasas de la Reserva Federal.',
+          '## El oro vuelve a probar los US$ 3.700',
+          'El metal precioso avanza apoyado en la búsqueda de refugio y la toma de ganancias en el dólar, aunque las tasas reales altas en EE. UU. moderan subidas más rápidas.',
+        ],
+      },
+    },
+  },
+  {
     id: 'banco-central-chile-eleva-juros-4-75-pressoes-inflacionarias-2026',
     isoDate: '2026-12-16',
     translations: {

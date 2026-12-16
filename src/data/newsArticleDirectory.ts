@@ -188,6 +188,81 @@ export function getArticleFaqs(
   article: PublishedNewsArticle,
   lang: SupportedLanguage
 ): ArticleFaqItem[] {
+  if (article.id === 'mercado-eua-futuros-tecnologia-treasuries-ouro-3700-2026') {
+    if (lang === 'en') {
+      return [
+        {
+          question: 'Why are U.S. stock index futures advancing today?',
+          answer:
+            'Futures tied to the Nasdaq 100, S&P 500, and Dow Jones are moving higher led by a technical rebound in technology and semiconductor shares following recent profit-taking on Wall Street.',
+        },
+        {
+          question: 'Why do Treasury yields react closely to U.S. retail sales data?',
+          answer:
+            'Retail sales measure household consumption strength, helping traders gauge whether the Federal Reserve will maintain restrictive interest rates longer or see room for yields to ease.',
+        },
+        {
+          question: 'What is lifting gold toward US$ 3,700 per troy ounce?',
+          answer:
+            'Gold is supported by institutional safe-haven positioning amid equity volatility and mild profit-taking in the U.S. dollar, though high real U.S. yields cap faster gains.',
+        },
+        {
+          question: 'Where can readers track Wall Street indices, USD, and gold live on DinhEuro?',
+          answer:
+            'In DinhEuro’s Markets hub and Charts terminal, readers can monitor U.S. equities, global indices, gold prices, and FX pairs in real time for informational and educational study.',
+        },
+      ];
+    }
+
+    if (lang === 'es') {
+      return [
+        {
+          question: '¿Por qué avanzan hoy los futuros bursátiles de Estados Unidos?',
+          answer:
+            'Los futuros del Nasdaq 100, S&P 500 y Dow Jones operan al alza liderados por un rebote técnico en acciones de tecnología y semiconductores tras las tomas de ganancias recientes en Wall Street.',
+        },
+        {
+          question: '¿Por qué los rendimientos de los Treasuries siguen de cerca las ventas minoristas?',
+          answer:
+            'El dato de ventas minoristas mide el impulso del consumo familiar en EE. UU. y orienta las expectativas sobre si la Reserva Federal mantendrá tasas restrictivas por más tiempo.',
+        },
+        {
+          question: '¿Qué impulsa al oro hacia la resistencia de US$ 3.700 por onza troy?',
+          answer:
+            'El metal precioso se apoya en la búsqueda de refugio ante la volatilidad bursátil y un leve retroceso del dólar, aunque tasas reales altas moderan avances más rápidos.',
+        },
+        {
+          question: '¿Dónde seguir índices de Wall Street, dólar y oro en vivo en DinhEuro?',
+          answer:
+            'En Mercados y el Terminal de Gráficos de DinhEuro puedes consultar cotizaciones de acciones estadounidenses, divisas y materias primas en tiempo real con fines informativos.',
+        },
+      ];
+    }
+
+    return [
+      {
+        question: 'Por que os índices futuros dos EUA avançam nesta manhã?',
+        answer:
+          'Os contratos futuros do Nasdaq 100, S&P 500 e Dow Jones sobem impulsionados pela recuperação técnica das ações de tecnologia e semicondutores após sessões recentes de realização de lucros em Wall Street.',
+      },
+      {
+        question: 'Por que os rendimentos dos Treasuries acompanham de perto as vendas no varejo?',
+        answer:
+          'O relatório de vendas no varejo mede a força do consumo das famílias americanas e ajuda o mercado a calibrar se o Federal Reserve manterá juros elevados por mais tempo ou se há espaço para alívio nos rendimentos.',
+      },
+      {
+        question: 'O que leva o ouro a testar a resistência próxima de US$ 3.700 por onça-troy?',
+        answer:
+          'O avanço do ouro combina busca por proteção (safe haven) após a volatilidade em Wall Street e realização de lucros no dólar, encontrando limite nos juros reais elevados nos Estados Unidos.',
+      },
+      {
+        question: 'Onde acompanhar Wall Street, dólar e ouro ao vivo no DinhEuro?',
+        answer:
+          'Nas abas Mercados e Gráficos do DinhEuro você acompanha índices norte-americanos, ações de tecnologia, cotações do ouro e pares cambiais em tempo real para fins informativos.',
+      },
+    ];
+  }
+
   if (article.id === 'banco-central-chile-eleva-juros-4-75-pressoes-inflacionarias-2026') {
     if (lang === 'en') {
       return [
